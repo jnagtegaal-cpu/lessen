@@ -1,0 +1,250 @@
+{
+ "id": "g7-8-wo-geschiedenis-ruimtevaart",
+ "titel": "De geschiedenis van de ruimtevaart (presentaties en tijdbalk)",
+ "groep": "7-8",
+ "vak": "Wereldoriëntatie",
+ "blok": "Het zonnestelsel en ons dagelijks leven, les 5",
+ "onderwerp": "Geschiedenis van de ruimtevaart",
+ "duur": 60,
+ "samenvatting": "Vier groepjes presenteren elk een tekstdeel van les 5 en hangen tijdens hun presentatie kaartjes op de tijdbalk; groepje 4 houdt een debat over ruimtetoerisme.",
+ "trefwoorden": [
+  "ruimtevaart",
+  "zonnestelsel",
+  "tijdbalk",
+  "presenteren",
+  "debat",
+  "Spoetnik",
+  "ruimtewedloop",
+  "chronologisch"
+ ],
+ "gemaakt": "2026-11-30",
+ "bijlagen": [
+  {
+   "titel": "Opdrachtenbladen groepjes",
+   "bestand": "opdrachtenbladen.pdf"
+  },
+  {
+   "titel": "Tabel ruimtevaart (3 per A4)",
+   "bestand": "tabel.pdf"
+  },
+  {
+   "titel": "Kaartjes voor de tijdbalk",
+   "bestand": "tijdbalk-kaartjes.pdf"
+  }
+ ],
+ "schermen": [
+  {
+   "fase": "Introductie",
+   "achtergrond": "leeg",
+   "notitie": "Na de instructie over de Koude Oorlog en de ruimtewedloop.",
+   "blokken": [
+    {
+     "type": "fase",
+     "tekst": "Les 5 · De geschiedenis van de ruimtevaart"
+    },
+    {
+     "type": "kop",
+     "tekst": "Vandaag maken jullie de tijdbalk"
+    },
+    {
+     "type": "tekst",
+     "tekst": "De tekst is **chronologisch**: alles staat op volgorde van tijd. Elk groepje leest één tekstdeel en presenteert het aan de klas. Tijdens jullie presentatie hangen jullie de kaartjes op de tijdbalk."
+    },
+    {
+     "type": "tekst",
+     "tekst": "Na alle presentaties staat de hele geschiedenis van de ruimtevaart op de muur, en vullen we samen de tabel in."
+    }
+   ]
+  },
+  {
+   "fase": "Groepjes",
+   "achtergrond": "leeg",
+   "notitie": "Noem de groepjes.",
+   "blokken": [
+    {
+     "type": "kop",
+     "tekst": "Welk groepje doet wat?"
+    },
+    {
+     "type": "kolommen",
+     "kolommen": [
+      [
+       {
+        "type": "html",
+        "html": "<div style='border:5px solid #c9962f;border-radius:18px;padding:18px 26px'><div style='color:#c9962f;font-weight:bold;letter-spacing:2px;font-size:24px'>GROEPJE 1 · TEKSTDEEL 1</div><div style='font-size:40px;font-weight:bold;margin:4px 0 8px'>De oorsprong van de ruimteraket</div><div style='font-size:28px;font-style:italic'>Waarvoor dienden de eerste ruimteraketten?</div><div style='font-size:24px;color:#666;margin-top:6px'>5 personen · blz. 65</div></div>"
+       },
+       {
+        "type": "html",
+        "html": "<div style='border:5px solid #2f6fd6;border-radius:18px;padding:18px 26px'><div style='color:#2f6fd6;font-weight:bold;letter-spacing:2px;font-size:24px'>GROEPJE 3 · TEKSTDEEL 3</div><div style='font-size:40px;font-weight:bold;margin:4px 0 8px'>Ruimteonderzoek</div><div style='font-size:28px;font-style:italic'>Waar doen wetenschappers uit verschillende landen onderzoek naar in de ruimte?</div><div style='font-size:24px;color:#666;margin-top:6px'>5 personen · blz. 68</div></div>"
+       }
+      ],
+      [
+       {
+        "type": "html",
+        "html": "<div style='border:5px solid #d6453d;border-radius:18px;padding:18px 26px'><div style='color:#d6453d;font-weight:bold;letter-spacing:2px;font-size:24px'>GROEPJE 2 · TEKSTDEEL 2</div><div style='font-size:40px;font-weight:bold;margin:4px 0 8px'>Ruimtewedloop</div><div style='font-size:28px;font-style:italic'>Door wie werd de ruimtewedloop gewonnen?</div><div style='font-size:24px;color:#666;margin-top:6px'>5 personen · blz. 66–67</div></div>"
+       },
+       {
+        "type": "html",
+        "html": "<div style='border:5px solid #2f9e63;border-radius:18px;padding:18px 26px'><div style='color:#2f9e63;font-weight:bold;letter-spacing:2px;font-size:24px'>GROEPJE 4 · TEKSTDEEL 4</div><div style='font-size:40px;font-weight:bold;margin:4px 0 8px'>Ruimtevaartbedrijven</div><div style='font-size:28px;font-style:italic'>Wat vind jij ervan dat mensen als toerist dure reizen naar de ruimte (willen) maken? → debat</div><div style='font-size:24px;color:#666;margin-top:6px'>4 personen · blz. 69</div></div>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "fase": "Zo werken jullie",
+   "achtergrond": "leeg",
+   "blokken": [
+    {
+     "type": "kop",
+     "tekst": "Zo werken jullie (30 minuten)"
+    },
+    {
+     "type": "stappen",
+     "stapsgewijs": true,
+     "items": [
+      "**Lezen** *(5 min)*: één leest voor, de rest leest mee in het boek.",
+      "**Taken verdelen** *(2 min)*: schrijf de namen in de tabel op jullie blad.",
+      "**Ieder maakt zijn deel** *(13 min)*: zoek je begrip op (in je boek of op je Chromebook) en typ je zinnen in jullie presentatie in Classroom.",
+      "**Samen oefenen** *(10 min)*: de hele presentatie, van begin tot eind."
+     ]
+    },
+    {
+     "type": "vraag",
+     "tekst": "Jullie zijn verantwoordelijk voor elkaar. Ben je klaar? Help een ander. Oefen samen, zodat iedereen weet wat hij moet zeggen."
+    }
+   ]
+  },
+  {
+   "fase": "Presenteren en luisteren",
+   "achtergrond": "leeg",
+   "blokken": [
+    {
+     "type": "kop",
+     "tekst": "Zo doe je het goed"
+    },
+    {
+     "type": "kolommen",
+     "kolommen": [
+      [
+       {
+        "type": "subkop",
+        "tekst": "Zo presenteer je"
+       },
+       {
+        "type": "lijst",
+        "items": [
+         "Zet niet alles op je dia: alleen een kop, een plaatje en een paar woorden.",
+         "Ken je verhaal uit je hoofd. Lees niet voor.",
+         "Kijk de klas in.",
+         "Praat rustig, duidelijk en hard genoeg.",
+         "Hang je kaartje op als je erover vertelt."
+        ]
+       }
+      ],
+      [
+       {
+        "type": "subkop",
+        "tekst": "Zo luister je"
+       },
+       {
+        "type": "lijst",
+        "items": [
+         "Je let heel goed op.",
+         "Je kijkt naar wie er praat.",
+         "Je bent stil en je praat niet door de presentatie heen.",
+         "Je vult je tabel in: Verenigde Staten, Sovjet-Unie, Europa."
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "fase": "Presentaties",
+   "achtergrond": "leeg",
+   "blokken": [
+    {
+     "type": "kop",
+     "tekst": "De presentaties (30 minuten)"
+    },
+    {
+     "type": "tabel",
+     "rijen": [
+      [
+       "Groepje",
+       "Tekstdeel",
+       "Tijd"
+      ],
+      [
+       "1",
+       "De oorsprong van de ruimteraket",
+       "5 min"
+      ],
+      [
+       "2",
+       "Ruimtewedloop",
+       "5 min"
+      ],
+      [
+       "3",
+       "Ruimteonderzoek",
+       "5 min"
+      ],
+      [
+       "4",
+       "Debat: Team Voor tegen Team Tegen",
+       "7 min"
+      ]
+     ]
+    },
+    {
+     "type": "tekst",
+     "tekst": "**Presenteer je?** Hang je kaartje op de tijdbalk op het moment dat je erover vertelt. Beantwoord jullie leesvraag hardop."
+    },
+    {
+     "type": "tekst",
+     "tekst": "**Luister je?** Let op wat er bij de **Verenigde Staten**, de **Sovjet-Unie** en **Europa** hoort. Dat hebben we nodig voor de tabel."
+    }
+   ]
+  }
+ ],
+ "voorbereiding": {
+  "benodigdheden": [
+   "Opdrachtenbladen (één per groepje)",
+   "Tijdbalk (3 × A3) aan de muur",
+   "Kaartjes voor de tijdbalk, uitgeknipt",
+   "Tabel (3 per A4), één per leerling",
+   "Chromebooks",
+   "Presentatie-blauwdrukken in Google Classroom"
+  ],
+  "verloop": [
+   {
+    "tijd": "vóór de pauze",
+    "fase": "Instructie",
+    "wat": "Instructie concept: Sovjet-Unie, Koude Oorlog en ruimtewedloop."
+   },
+   {
+    "tijd": "0–30 min",
+    "fase": "Voorbereiden",
+    "wat": "Groepjes lezen hun tekstdeel, verdelen de taken en maken en oefenen hun presentatie."
+   },
+   {
+    "tijd": "30–60 min",
+    "fase": "Presenteren",
+    "wat": "Groepje 1 t/m 3 (5 min) en het debat van groepje 4 (7 min). Kaartjes gaan tijdens de presentaties op de tijdbalk. De luisteraars vullen de tabel in."
+   }
+  ],
+  "secties": [
+   {
+    "kop": "Na de les",
+    "items": [
+     "De tabel overschrijven in het schrift.",
+     "Eventueel de video ‘Mens op de maan’ kijken."
+    ]
+   }
+  ]
+ }
+}

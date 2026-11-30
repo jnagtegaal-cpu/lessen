@@ -532,6 +532,41 @@
       "gemaakt": "2026-12-01"
     },
     {
+      "id": "g7-8-wo-geschiedenis-ruimtevaart",
+      "titel": "De geschiedenis van de ruimtevaart (presentaties en tijdbalk)",
+      "groep": "7-8",
+      "vak": "Wereldoriëntatie",
+      "blok": "Het zonnestelsel en ons dagelijks leven, les 5",
+      "onderwerp": "Geschiedenis van de ruimtevaart",
+      "duur": 60,
+      "samenvatting": "Vier groepjes presenteren elk een tekstdeel van les 5 en hangen tijdens hun presentatie kaartjes op de tijdbalk; groepje 4 houdt een debat over ruimtetoerisme.",
+      "trefwoorden": [
+        "ruimtevaart",
+        "zonnestelsel",
+        "tijdbalk",
+        "presenteren",
+        "debat",
+        "Spoetnik",
+        "ruimtewedloop",
+        "chronologisch"
+      ],
+      "gemaakt": "2026-11-30",
+      "bijlagen": [
+        {
+          "titel": "Opdrachtenbladen groepjes",
+          "bestand": "opdrachtenbladen.pdf"
+        },
+        {
+          "titel": "Tabel ruimtevaart (3 per A4)",
+          "bestand": "tabel.pdf"
+        },
+        {
+          "titel": "Kaartjes voor de tijdbalk",
+          "bestand": "tijdbalk-kaartjes.pdf"
+        }
+      ]
+    },
+    {
       "id": "g7-rekenen-breuken-optellen-aftrekken",
       "titel": "Breuken optellen en aftrekken",
       "groep": "7",
