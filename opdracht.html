@@ -150,7 +150,7 @@
     const meld = (tekst, fout) => `<p class="melding${fout ? " fout" : ""}">${esc(tekst)}</p>`;
     const titelVan = (id) => (overzicht.find((t) => t.id === id) || {}).titel || "Opdracht";
     const vakVan = (id) => (overzicht.find((t) => t.id === id) || {}).vak || "Overig";
-    let vakLijst = [], gekozenVak = null;
+    let vakLijst = [], gekozenVak = null, gekozenLetter = null;
     async function laadJson(pad) { const r = await fetch(pad, { cache: "no-store" }); if (!r.ok) throw new Error(pad); return r.json(); }
     const terugKnop = `<button class="link" id="naarLijst">← Terug</button>`;
     function koppelTerug() { const b = $("naarLijst"); if (b) b.onclick = naarLijst; }
@@ -200,7 +200,28 @@
       tekenVraag(el);
     }
 
+    // Eerste scherm: wie ben jij? Daarna zie je alleen de opdrachten die voor jou klaarstaan.
+    function tekenWie(el) {
+      $("titel").textContent = "Wie ben jij?";
+      if (gekozenLetter) {
+        $("sub").textContent = "";
+        el.innerHTML = `<div class="midden"><p>Jij bent</p><p class="groot">${esc(gekozenLetter)}</p><p>Klopt dat?</p></div>
+          <div class="rij"><button class="knop licht" id="nee">Nee, andere letter</button><button class="knop" id="ja">Ja</button></div>`;
+        $("nee").onclick = () => { gekozenLetter = null; teken(); };
+        $("ja").onclick = () => { opslag.zet("opdracht-laatste-letter", gekozenLetter); gekozenLetter = null; gekozenVak = null; teken(); };
+        return;
+      }
+      $("sub").textContent = "Tik op jouw letter.";
+      let h = "";
+      for (const g of klas.groepen) {
+        h += `<h2>${esc(g.naam)}</h2><div class="letters">${g.letters.map((l) => `<button class="letter" data-l="${esc(l)}">${esc(l)}</button>`).join("")}</div>`;
+      }
+      el.innerHTML = h;
+      el.querySelectorAll(".letter").forEach((b) => b.onclick = () => { gekozenLetter = b.dataset.l; teken(); });
+    }
+
     function tekenLijst(el) {
+      if (!bekendeLetter()) return tekenWie(el);
       $("titel").textContent = "Opdrachten";
       const lijst = zichtbareRondes().sort((a, b) => (a[1].gestart || 0) - (b[1].gestart || 0));
       const bekend = bekendeLetter();
@@ -233,7 +254,8 @@
         <button class="opdracht${klaar[k] ? " gedaan" : ""}" data-k="${esc(k)}">
           <b>${esc(titelVan(r.toets))}</b>
           <span class="pijl">${klaar[k] ? "✓ Klaar" : m[k] ? "Verder →" : "→"}</span>
-        </button>`).join("")}</div>`;
+        </button>`).join("")}</div>${wieRegel}`;
+      koppelWie();
       $("naarVakken").onclick = () => { gekozenVak = null; teken(); };
       el.querySelectorAll("[data-k]").forEach((b) => b.onclick = () => open(b.dataset.k));
     }
@@ -261,9 +283,14 @@
             ik = l; antwoorden = toets.vragen.map((_, i) => (leerlingen[l].antwoorden || [])[i] || "");
             fase = leerlingen[l].ingeleverd ? "ingeleverd" : "vraag"; nu = 0;
           } else {
-            const vorige = opslag.lees("opdracht-laatste-letter");
-            if (vorige && magIk(rondes[k], vorige) && !(leerlingen[vorige] && leerlingen[vorige].ingeleverd)) { ik = vorige; fase = "bevestig"; }
-            else { ik = null; fase = "letters"; }
+            const vorige = bekendeLetter();
+            if (vorige && magIk(rondes[k], vorige)) {
+              // De letter is al gekozen op het eerste scherm: meteen beginnen.
+              ik = vorige;
+              if (leerlingen[vorige] && leerlingen[vorige].ingeleverd) { fase = "ingeleverd"; return teken(); }
+              return start();
+            }
+            ik = null; fase = "letters";
           }
           return teken();
         }
@@ -300,7 +327,11 @@
         <div class="rij"><button class="knop licht" id="nee">Nee, andere letter</button><button class="knop" id="ja">Ja, begin</button></div>`;
       koppelTerug();
       $("nee").onclick = () => { ik = null; fase = "letters"; teken(); };
-      $("ja").onclick = async () => {
+      $("ja").onclick = start;
+    }
+
+    // Begin (of ga verder) met de opdracht als leerling "ik".
+    async function start() {
         if (isSommen()) {
           const oud = leerlingen[ik] || {};
           laadSomStand(oud); fase = "letop";
@@ -321,7 +352,6 @@
         zetMijnLetter(huidig, ik); opslag.zet("opdracht-laatste-letter", ik);
         try { await Live.schrijf(huidig, `leerlingen/${ik}`, { apparaat, gestart: Date.now(), antwoorden }, "PATCH"); } catch {}
         teken();
-      };
     }
 
     function tekenVraag(el) {
