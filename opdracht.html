@@ -113,6 +113,8 @@
     .sombol { width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--rand); display: grid; place-items: center; font: 700 15px sans-serif; color: var(--zacht); background: #fff; }
     .sombol.goed { background: var(--accent); border-color: var(--accent); color: #fff; }
     .sombol.over { background: #fff4d6; border-color: #f0d58a; color: #7a5a00; }
+    button.sombol { cursor: pointer; padding: 0; }
+    button.sombol:hover { border-color: var(--accent); }
     .sombol.hier { outline: 3px solid var(--accent); outline-offset: 2px; }
   </style>
 </head>
@@ -145,7 +147,7 @@
     const ontcijfer = (a) => JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(a), (c) => c.charCodeAt(0)).reverse()));
     const isWoorden = () => toets && toets.soort === "woorden";
     const isSommen = () => toets && toets.soort === "sommen";
-    let goedSet = {}, overgeslagen = null, somNu = 0, somKeuze = null;   // bij soort "sommen"
+    let goedSet = {}, overgeslagen = {}, somNu = 0, somKeuze = null;   // bij soort "sommen"
 
     const meld = (tekst, fout) => `<p class="melding${fout ? " fout" : ""}">${esc(tekst)}</p>`;
     const titelVan = (id) => (overzicht.find((t) => t.id === id) || {}).titel || "Opdracht";
@@ -466,18 +468,20 @@
     }
 
     // ---------- Sommen: het antwoord van het werkblad invullen ----------
-    // Fout? Opnieuw proberen. Het goede antwoord wordt nooit getoond. Eén som tegelijk mag overgeslagen worden.
-    // Bewaard: goed["v<i>"] = tijd, fouten["v<i>"] = foute pogingen, overgeslagen = "v<i>" of null.
+    // Fout? Opnieuw proberen. Het goede antwoord wordt nooit getoond. Sommen mogen in elke volgorde:
+    // overslaan kan altijd, en met de nummers onderaan spring je naar een som die nog niet goed is.
+    // Bewaard: goed["v<i>"] = tijd, fouten["v<i>"] = foute pogingen, overgeslagen["v<i>"] = true.
     function laadSomStand(d) {
       d = d || {}; goedSet = d.goed || {}; fouten = d.fouten || {};
-      overgeslagen = typeof d.overgeslagen === "string" ? +d.overgeslagen.slice(1) : null;
-      somNu = volgendeSom();
+      const o = d.overgeslagen;
+      overgeslagen = typeof o === "string" ? { [o]: true } : (o && typeof o === "object" ? { ...o } : {});
+      somNu = volgendeSom(-1);
     }
     const somGoed = (i) => !!goedSet["v" + i];
-    function volgendeSom() {
+    // De eerstvolgende som na "vanaf" die nog niet goed is (rond: na de laatste komt de eerste).
+    function volgendeSom(vanaf) {
       const n = toets.vragen.length;
-      for (let i = 0; i < n; i++) if (!somGoed(i) && i !== overgeslagen) return i;
-      if (overgeslagen !== null && !somGoed(overgeslagen)) return overgeslagen;
+      for (let k = 1; k <= n; k++) { const i = ((vanaf + k) % n + n) % n; if (!somGoed(i)) return i; }
       return -1;
     }
     function getal(x) {
@@ -506,10 +510,10 @@
     }
     function tekenSom(el) {
       const n = toets.vragen.length;
-      somNu = volgendeSom();
+      if (somNu < 0 || somGoed(somNu)) somNu = volgendeSom(somNu < 0 ? -1 : somNu);
       if (somNu < 0) { fase = "ingeleverd"; return teken(); }
       const v = toets.vragen[somNu], pogingen = (fouten["v" + somNu] || []).length;
-      const kanOverslaan = overgeslagen === null && toets.vragen.some((_, i) => i !== somNu && !somGoed(i));
+      const kanOverslaan = toets.vragen.some((_, i) => i !== somNu && !somGoed(i));
       $("sub").textContent = toets.opdracht || "Vul het antwoord in dat je op je blad hebt uitgerekend.";
       somKeuze = null;
       const veld = v.soort === "keuze"
@@ -528,19 +532,25 @@
           ${kanOverslaan ? `<button class="knop licht" id="overslaan">Sla over</button>` : ""}
           <button class="knop" id="controleer">Controleer</button>
         </div>
-        ${overgeslagen !== null && overgeslagen !== somNu ? `<p class="midden" style="font-size:16px;color:var(--zacht);margin:10px 0 0">Som ${overgeslagen + 1} heb je overgeslagen. Die komt straks terug.</p>` : ""}
-        <div class="sombollen">${toets.vragen.map((_, i) => `<span class="sombol${somGoed(i) ? " goed" : i === overgeslagen ? " over" : ""}${i === somNu ? " hier" : ""}">${i + 1}</span>`).join("")}</div>
+        <div class="sombollen">${toets.vragen.map((_, i) => somGoed(i)
+          ? `<span class="sombol goed${i === somNu ? " hier" : ""}" title="Goed">${i + 1}</span>`
+          : `<button class="sombol${overgeslagen["v" + i] ? " over" : ""}${i === somNu ? " hier" : ""}" data-som="${i}" title="Naar som ${i + 1}">${i + 1}</button>`).join("")}</div>
+        ${kanOverslaan ? `<p class="midden" style="font-size:15px;color:var(--zacht);margin:8px 0 0">Tik op een nummer om naar een andere som te gaan.</p>` : ""}
         <div class="opslag" id="opslag"></div>`;
       el.querySelectorAll("[data-o]").forEach((b) => b.onclick = () => {
         somKeuze = b.dataset.o; el.querySelectorAll("[data-o]").forEach((x) => x.setAttribute("aria-pressed", x === b));
       });
       const eerste = el.querySelector(".typ"); if (eerste) eerste.focus();
       el.querySelectorAll(".typ").forEach((x) => x.onkeydown = (e) => { if (e.key === "Enter") { e.preventDefault(); $("controleer").click(); } });
-      if ($("overslaan")) $("overslaan").onclick = async () => {
-        overgeslagen = somNu;
-        try { await Live.schrijf(huidig, `leerlingen/${ik}/overgeslagen`, "v" + somNu); } catch {}
-        teken();
+      const naarSom = (doel) => {
+        const van = somNu;
+        if (doel === van) return;
+        overgeslagen["v" + van] = true;
+        Live.schrijf(huidig, `leerlingen/${ik}/overgeslagen`, overgeslagen).catch(() => {});
+        somNu = doel; teken();
       };
+      if ($("overslaan")) $("overslaan").onclick = () => naarSom(volgendeSom(somNu));
+      el.querySelectorAll("[data-som]").forEach((b) => b.onclick = () => naarSom(+b.dataset.som));
       let bezig = false;
       $("controleer").onclick = async () => {
         if (bezig) return;
@@ -551,13 +561,13 @@
         if (somKlopt(v, ant)) {
           goedSet["v" + i] = Date.now();
           const data = { apparaat, bijgewerkt: Date.now(), [`goed/v${i}`]: goedSet["v" + i] };
-          if (overgeslagen === i) { overgeslagen = null; data.overgeslagen = null; }
+          if (overgeslagen["v" + i]) { delete overgeslagen["v" + i]; data[`overgeslagen/v${i}`] = null; }
           const klaar = toets.vragen.every((_, j) => somGoed(j));
           if (klaar) data.ingeleverd = Date.now();
           $("terugmelding").className = "terugmelding goed"; $("terugmelding").textContent = "Goed zo!";
           try { await Live.schrijf(huidig, `leerlingen/${ik}`, data, "PATCH"); } catch { $("opslag").textContent = "Niet bewaard, geen internet?"; }
           if (klaar) { const k = opslag.lees("opdracht-klaar") || {}; k[huidig] = ik; opslag.zet("opdracht-klaar", k); }
-          setTimeout(() => { fase = klaar ? "ingeleverd" : "som"; teken(); }, 700);
+          setTimeout(() => { if (!klaar) somNu = volgendeSom(i); fase = klaar ? "ingeleverd" : "som"; teken(); }, 700);
         } else {
           const lijst = fouten["v" + i] = [...(fouten["v" + i] || []), ant];
           Live.schrijf(huidig, `leerlingen/${ik}/fouten/v${i}`, lijst).catch(() => {});

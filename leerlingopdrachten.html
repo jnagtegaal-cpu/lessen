@@ -419,8 +419,9 @@
     }
     // ---------- Sommen: per leerling per som meteen goed, na pogingen goed, overgeslagen of nog open ----------
     function somStand(t, d) {
-      const g = (d && d.goed) || {}, f = (d && d.fouten) || {}, over = d && d.overgeslagen;
-      return t.vragen.map((_, i) => ({ goed: !!g["v" + i], fout: f["v" + i] || [], over: over === "v" + i }));
+      const g = (d && d.goed) || {}, f = (d && d.fouten) || {}, o = d && d.overgeslagen;
+      const over = (i) => typeof o === "string" ? o === "v" + i : !!(o && o["v" + i]);
+      return t.vragen.map((_, i) => ({ goed: !!g["v" + i], fout: f["v" + i] || [], over: !g["v" + i] && over(i) }));
     }
     function tekenSommenRonde(k, kamer, t, h) {
       const actief = !!actieveRondes()[k], n = t.vragen.length;
