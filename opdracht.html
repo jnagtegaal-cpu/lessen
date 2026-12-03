@@ -99,6 +99,8 @@
     .bk { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; font-weight: 700; line-height: 1.1; margin: 0 3px; }
     .bk span:first-child { border-bottom: 2px solid currentColor; padding: 0 3px; }
     .antwoordrij { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .somzin { text-align: left; margin-bottom: 4px; }
+    .somzin .typ { display: inline-block; width: 8.5em; max-width: 100%; margin: 0 4px; padding: 2px 8px; font-size: inherit; vertical-align: baseline; }
     .antwoordrij .typ { width: 9em; margin: 0; }
     .eenheid { font-size: 26px; font-weight: 700; }
     .breuk { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; }
@@ -182,7 +184,7 @@
       $("titel").textContent = toets.titel;
       if (fase === "ingeleverd") {
         $("sub").textContent = "";
-        el.innerHTML = `<div class="midden"><p class="groot">Ingeleverd!</p><p>Goed gedaan, <b>${esc(ik)}</b>. Je bent klaar met deze opdracht.</p>${isSommen() ? `<p class="letop"><b>Vergeet niet:</b> lever ook je aantekeningenblad in.</p>` : ""}
+        el.innerHTML = `<div class="midden"><p class="groot">Ingeleverd!</p><p>Goed gedaan, <b>${esc(ik)}</b>. Je bent klaar met deze opdracht.</p>${isSommen() && toets.blad !== false ? `<p class="letop"><b>Vergeet niet:</b> lever ook je aantekeningenblad in.</p>` : ""}
           <button class="knop breed" id="naarLijst">Terug naar de opdrachten</button></div>`;
         return koppelTerug();
       }
@@ -492,6 +494,7 @@
     }
     function somKlopt(v, ant) {
       const goed = ontcijfer(v.a)[0];
+      if (v.soort === "zin") return ontcijfer(v.a).some((x) => gelijk(x, ant));
       if (v.soort === "keuze") return ant === goed;
       if (v.soort === "breuk") {
         const [a, b] = ant.split("/").map(getal), [c, d] = goed.split("/").map(getal);
@@ -516,16 +519,18 @@
       const kanOverslaan = toets.vragen.some((_, i) => i !== somNu && !somGoed(i));
       $("sub").textContent = toets.opdracht || "Vul het antwoord in dat je op je blad hebt uitgerekend.";
       somKeuze = null;
-      const veld = v.soort === "keuze"
+      const veld = v.soort === "zin"
+        ? `<div class="ww">${esc(v.ww)}</div><div class="zin somzin">${esc(v.voor)} <input class="typ" id="antw" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Werkwoord"> ${esc(v.na)}</div>`
+        : v.soort === "keuze"
         ? `<div class="keuzes">${v.opties.map((o) => `<button data-o="${esc(o)}" aria-pressed="false">${esc(o)}</button>`).join("")}</div>${v.eenheid ? `<p class="midden" style="margin:8px 0 0">${esc(v.eenheid)}</p>` : ""}`
         : v.soort === "breuk"
         ? `<div class="antwoordrij"><div class="breuk"><input class="typ" id="teller" inputmode="numeric" autocomplete="off" aria-label="Teller"><div class="streep"></div><input class="typ" id="noemer" inputmode="numeric" autocomplete="off" aria-label="Noemer"></div>${v.eenheid ? `<span class="eenheid">${esc(v.eenheid)}</span>` : ""}</div>`
         : `<div class="antwoordrij"><input class="typ" id="antw" inputmode="decimal" autocomplete="off" aria-label="Antwoord">${v.eenheid ? `<span class="eenheid">${esc(v.eenheid)}</span>` : ""}</div>`;
       el.innerHTML = `
         <div class="kopregel"><span class="wie">${esc(ik)}</span><span class="teller">${Object.keys(goedSet).length} van ${n} goed</span></div>
-        <div class="somnr">Som ${somNu + 1}</div>
+        <div class="somnr">${esc(toets.label || "Som")} ${somNu + 1}</div>
         ${v.tekst ? `<p class="somtekst">${somTekst(v.tekst)}</p>` : ""}
-        <p class="somuitleg">${v.soort === "keuze" ? "Tik op het goede antwoord." : v.soort === "breuk" ? "Vul de breuk in." : "Vul je antwoord in."}</p>
+        <p class="somuitleg">${v.soort === "keuze" ? "Tik op het goede antwoord." : v.soort === "breuk" ? "Vul de breuk in." : v.soort === "zin" ? "Schrijf het werkwoord in de goede vorm op de lijn." : "Vul je antwoord in."}</p>
         ${veld}
         <div class="terugmelding${pogingen ? " fout" : ""}" id="terugmelding">${pogingen ? "Nog niet goed. Probeer het nog een keer." : ""}</div>
         <div class="somknoppen">
@@ -535,7 +540,7 @@
         <div class="sombollen">${toets.vragen.map((_, i) => somGoed(i)
           ? `<span class="sombol goed${i === somNu ? " hier" : ""}" title="Goed">${i + 1}</span>`
           : `<button class="sombol${overgeslagen["v" + i] ? " over" : ""}${i === somNu ? " hier" : ""}" data-som="${i}" title="Naar som ${i + 1}">${i + 1}</button>`).join("")}</div>
-        ${kanOverslaan ? `<p class="midden" style="font-size:15px;color:var(--zacht);margin:8px 0 0">Tik op een nummer om naar een andere som te gaan.</p>` : ""}
+        ${kanOverslaan ? `<p class="midden" style="font-size:15px;color:var(--zacht);margin:8px 0 0">Tik op een nummer om naar een andere ${esc((toets.label || "som").toLowerCase())} te gaan.</p>` : ""}
         <div class="opslag" id="opslag"></div>`;
       el.querySelectorAll("[data-o]").forEach((b) => b.onclick = () => {
         somKeuze = b.dataset.o; el.querySelectorAll("[data-o]").forEach((x) => x.setAttribute("aria-pressed", x === b));
