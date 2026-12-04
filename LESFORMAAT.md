@@ -187,6 +187,7 @@ Het scorebord staat in `assets/score.js`.
 
 - **`"thema": "pub"`** (op het hoogste niveau van `les.json`) geeft de les een pub-look: houten planken, een krijtbord, bierviltjes als letters en een houten scorebalk. Zonder `thema` blijft de gewone groene stijl.
 - **`"thema": "kerst"`** geeft een donkere kerstavondsfeer rond het hele bord: donkere balken boven en onder, een donkere achtergrond rond het scherm en een kleinere rand, zodat het scherm groter wordt. Het scherm zelf maak je met een `html`-blok (bijvoorbeeld lampjes, sneeuw en sterren), zie de dagplanning van donderdag.
+- **`"thema": "sint"`** werkt zoals `kerst`, maar alles is pikzwart en rond het scherm staan kleine sinterklaasdingetjes (cadeautjes, pepernoten, Sinterklaasjes; `assets/sint-rand.svg`). Zie de dagplanning van Sinterklaasdag (vrijdag).
 - **`"grap"`** bij een scherm zet een kort grapje op een briefje in de hoek, bijvoorbeeld `"grap": "Wie vals speelt, trakteert."`. Werkt ook zonder thema.
 
 ## Live: telefoons laten meedoen
