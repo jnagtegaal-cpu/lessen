@@ -40,6 +40,11 @@
     td.niets { color: #b5c0ba; }
     tr.klaar td.l { background: var(--groen-licht); }
     tfoot td { font-weight: 700; background: #f8faf9; }
+    th.zinkop { text-align: left; border-left: 2px solid var(--line, #dfe9e2); }
+    td.zinstart, th.zinstart { border-left: 2px solid var(--line, #dfe9e2); }
+    .zinnen { margin: 0; padding-left: 1.4em; }
+    .zinnen li { margin: 2px 0; }
+    .zinnen .fw { background: #fde8e6; color: #b3372f; font-weight: 700; border-radius: 4px; padding: 0 3px; }
     .vraagkop { font-size: 12px; font-weight: 400; color: var(--ink-soft); display: block; }
     .x { background: none; border: 0; color: var(--ink-soft); cursor: pointer; font: inherit; font-size: 14px; text-decoration: underline; padding: 0; }
     .melding { padding: 12px 16px; border-radius: 10px; background: #fde8e6; color: #b3372f; }
@@ -96,7 +101,7 @@
       }
       return opdrachten[id];
     }
-    const aantal = (t) => t.soort === "woorden" ? `${t.vragen} woorden × 2` : t.soort === "sommen" ? `${t.vragen} sommen` : `${t.vragen} vragen`;
+    const aantal = (t) => t.soort === "woorden" ? `${t.vragen} woorden × 2` : t.soort === "sommen" ? `${t.vragen} sommen` : t.soort === "dictee" ? `${t.vragen} zinnen` : `${t.vragen} vragen`;
     const info = (id) => overzicht.find((t) => t.id === id) || { id, titel: id };
     // Welke rondes staan klaar voor de leerlingen? (ook het oude formaat met één ronde)
     function actieveRondes() {
@@ -317,6 +322,7 @@
       if (!t) { $("inhoud").innerHTML = `<a class="terug" href="#">← Terug</a><p class="melding">Deze opdracht is niet meer te vinden.</p>`; return; }
       if (t.soort === "woorden") return tekenWoordenRonde(k, kamer, t, h);
       if (t.soort === "sommen") return tekenSommenRonde(k, kamer, t, h);
+      if (t.soort === "dictee") return tekenDicteeRonde(k, kamer, t, h);
       const actief = !!actieveRondes()[k];
       const terug = actief ? `<a class="terug" href="#v=${encodeURIComponent(vakVan(t.id))}">← ${esc(vakVan(t.id))}</a>` : `<a class="terug" href="#">← Terug</a>`;
       const ll = kamer.leerlingen || {};
@@ -506,6 +512,7 @@
     }
 
     function download(t, kamer) {
+      if (t.soort === "dictee") return downloadDictee(t, kamer);
       const ll = kamer.leerlingen || {};
       const cel = (s) => `"${String(s ?? "").replace(/"/g, '""')}"`;
       const regels = [["Letter", "Status", "Score", ...t.vragen.map((v, i) => `${i + 1}. ${v.goed[0]}`)].map(cel).join(";")];
@@ -517,6 +524,99 @@
       }
       const a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob(["﻿" + regels.join("\r\n")], { type: "text/csv;charset=utf-8" }));
+      a.download = `${t.id}-${new Date(kamer.info.gestart).toISOString().slice(0, 10)}.csv`; a.click();
+    }
+
+    // ---------- Dictee: alleen de toetswoorden worden nagekeken (per zin: staat het woord goed gespeld in de zin?) ----------
+    // Een toetswoord met één foutje is helemaal fout; de rest van de zin telt niet mee. Hoofdletters tellen niet mee.
+    const dWoord = (s) => String(s || "").normalize("NFC").toLowerCase();
+    const dWoorden = (zin) => dWoord(zin).split(/[^\p{L}\p{N}'’-]+/u).map((w) => w.replace(/^[-'’]+|[-'’]+$/g, "")).filter(Boolean);
+    function dicteeStand(t, d) {
+      const ant = (d && d.antwoorden) || [];
+      return t.vragen.map((v, i) => {
+        const zin = ant[i] || "", w = dWoorden(zin);
+        return { zin, ingevuld: !!zin.trim(), woorden: v.goed.map((x) => ({ woord: x, goed: w.includes(dWoord(x)) })) };
+      });
+    }
+    const dicteeTotaal = (t) => t.vragen.reduce((n, v) => n + v.goed.length, 0);
+    function dicteeScore(t, d) {
+      const s = dicteeStand(t, d), goed = s.reduce((n, z) => n + z.woorden.filter((x) => x.goed).length, 0), tot = dicteeTotaal(t);
+      return { s, goed, tot, pct: tot ? Math.round(100 * goed / tot) : 0 };
+    }
+    // De zin die het kind typte, met de toetswoorden die het fout schreef in rood (die staan er niet in, dus: welk woord ontbrak).
+    function dicteeZinHtml(z) {
+      if (!z.ingevuld) return `<span class="zacht">niet ingevuld</span>`;
+      const fout = z.woorden.filter((x) => !x.goed).map((x) => x.woord);
+      return `${esc(z.zin.trim())}${fout.length ? ` <span class="zacht">· fout: ${fout.map((f) => `<span class="fw">${esc(f)}</span>`).join(" ")}</span>` : ""}`;
+    }
+    function tekenDicteeRonde(k, kamer, t, h) {
+      const actief = !!actieveRondes()[k];
+      const terug = actief ? `<a class="terug" href="#v=${encodeURIComponent(vakVan(t.id))}">← ${esc(vakVan(t.id))}</a>` : `<a class="terug" href="#">← Terug</a>`;
+      const ll = kamer.leerlingen || {}, voor = voorWie(kamer.info), pasAan = h.get("kies") === "1";
+      // Voor iedereen klaargezet: toon alleen de letters van de groep van dit dictee (plus wie toch begon).
+      const lijst = letters(ll, voor).filter((l) => voor || ll[l] || !/^\d$/.test(String(t.groep || "")) || l.startsWith(String(t.groep)));
+      const tot = dicteeTotaal(t), kolommen = [];
+      t.vragen.forEach((v, i) => v.goed.forEach((w, j) => kolommen.push({ zin: i, woord: w, eerste: j === 0 })));
+      const telGoed = kolommen.map(() => 0);
+      let klaar = 0, bezig = 0, rijen = "", details = "";
+      for (const l of lijst) {
+        const d = ll[l];
+        if (!d) { rijen += `<tr><td class="l">${esc(l)}</td><td class="zacht">niet begonnen</td><td></td><td></td>${kolommen.map((c) => `<td class="niets${c.eerste ? " zinstart" : ""}">·</td>`).join("")}<td></td></tr>`; continue; }
+        const r = dicteeScore(t, d), cellen = r.s.flatMap((z) => z.woorden.map((x) => ({ ...x, ingevuld: z.ingevuld })));
+        if (d.ingeleverd) { klaar++; cellen.forEach((x, i) => { if (x.goed) telGoed[i]++; }); } else bezig++;
+        rijen += `<tr class="${d.ingeleverd ? "klaar" : ""}"><td class="l">${esc(l)}</td>
+          <td>${d.ingeleverd ? "✓ ingeleverd" : `bezig (${r.s.filter((z) => z.ingevuld).length}/${t.vragen.length})`}</td>
+          <td><b>${r.goed}</b>/${tot}</td><td><b>${r.pct}%</b></td>
+          ${cellen.map((x, i) => `<td class="${x.goed ? "goed" : x.ingevuld ? "fout" : "niets"}${kolommen[i].eerste ? " zinstart" : ""}">${x.goed ? "✓" : x.ingevuld ? "✗" : "–"}</td>`).join("")}
+          <td>${actief ? `<button class="x" data-vrij="${esc(l)}" title="Wist de antwoorden van deze letter, zodat het kind opnieuw kan beginnen">vrijgeven</button>` : ""}</td></tr>`;
+        details += `<h3 style="margin:16px 0 4px">${esc(l)} <span class="zacht" style="font-weight:400">· ${r.goed}/${tot} · ${r.pct}%</span></h3><ol class="zinnen">${r.s.map((z) => `<li>${dicteeZinHtml(z)}</li>`).join("")}</ol>`;
+      }
+      const status = actief ? `<span class="label">Staat klaar sinds ${esc(uur(kamer.info.gestart))}</span>` : `<span class="label grijs">Gearchiveerd</span>`;
+      $("inhoud").innerHTML = `${terug}
+        <div class="detail-kop"><div><h1>${esc(t.titel)}</h1>
+          <div class="kaart-meta"><span class="label grijs">${esc(vakVan(t.id))}</span><span class="label grijs">${esc(datum(kamer.info.gestart))}</span>${status}${voor ? voorLabel(kamer.info) : `<span class="label grijs">Voor iedereen</span>`}<span class="label grijs">${tot} toetswoorden</span></div></div>
+          <div class="knoppen">
+            ${actief && !pasAan ? `<button class="knop" id="pasAan">Leerlingen aanpassen</button>` : ""}
+            <button class="knop" id="download">Download voor Excel</button>
+            ${actief ? `<button class="knop hoofd" id="af">Af en archiveren</button>` : `<button class="knop rood" id="wis">Wis uit archief</button>`}
+          </div></div>
+        ${actief && pasAan ? `<div class="vlak" style="margin-bottom:16px"><p style="margin-top:0"><b>Voor wie staat deze opdracht klaar?</b> <button class="x" id="iedereen">voor iedereen</button> · <a class="x" href="#r=${esc(k)}">annuleren</a></p>${kiezer(`r=${k}`, voor || [], () => "Opslaan")}</div>` : ""}
+        <div class="vlak">
+          <p style="margin-top:0"><b>${klaar}</b> ingeleverd · <b>${bezig}</b> bezig · <b>${lijst.length - klaar - bezig}</b> niet begonnen</p>
+          <div class="tabelvak"><table>
+            <thead>
+              <tr><th rowspan="2">Letter</th><th rowspan="2">Status</th><th rowspan="2">Goed</th><th rowspan="2">Score</th>${t.vragen.map((v, i) => `<th class="zinkop" colspan="${v.goed.length}">Zin ${i + 1}</th>`).join("")}<th rowspan="2"></th></tr>
+              <tr>${kolommen.map((c) => `<th class="${c.eerste ? "zinstart" : ""}"><span class="vraagkop" style="font-size:13px">${esc(c.woord)}</span></th>`).join("")}</tr>
+            </thead>
+            <tbody>${rijen}</tbody>
+            <tfoot><tr><td class="l">Goed</td><td colspan="3">van de ${klaar} ingeleverd</td>${telGoed.map((n, i) => `<td class="${kolommen[i].eerste ? "zinstart" : ""}">${klaar ? Math.round(100 * n / klaar) + "%" : ""}</td>`).join("")}<td></td></tr></tfoot>
+          </table></div>
+          <p class="zacht" style="font-size:14px;margin-bottom:0">Alleen de toetswoorden worden nagekeken. Een toetswoord met één foutje is helemaal fout; de rest van de zin telt niet mee. Hoofdletters tellen niet mee.</p>
+        </div>
+        <h2 class="sectie">Wat de kinderen typten</h2>
+        <div class="vlak">${details || `<p class="zacht" style="margin:0">Nog niemand begonnen.</p>`}</div>`;
+      $("download").onclick = () => download(t, kamer);
+      if ($("pasAan")) $("pasAan").onclick = () => { keuze = { waar: "" }; location.hash = `r=${k}&kies=1`; };
+      if ($("iedereen")) $("iedereen").onclick = async () => { await zetVoor(k, null); location.hash = `r=${k}`; };
+      if (pasAan) koppelKiezer(async (l) => { await zetVoor(k, l); location.hash = `r=${k}`; });
+      if ($("af")) zeker($("af"), "Zeker? Tik nog een keer", () => af(k));
+      if ($("wis")) zeker($("wis"), "Echt wissen? Download eerst! Tik nog een keer", () => wis(k));
+      document.querySelectorAll("[data-vrij]").forEach((b) => zeker(b, "zeker?", () => Live.schrijf(k, `leerlingen/${b.dataset.vrij}`, null, "DELETE")));
+    }
+    function downloadDictee(t, kamer) {
+      const ll = kamer.leerlingen || {};
+      const cel = (s) => `"${String(s ?? "").replace(/"/g, '""')}"`;
+      const woorden = t.vragen.flatMap((v, i) => v.goed.map((w) => `Zin ${i + 1}: ${w}`));
+      const regels = [["Letter", "Status", "Goed", "Van", "Score %", ...woorden, ...t.vragen.map((_, i) => `Zin ${i + 1} getypt`)].map(cel).join(";")];
+      for (const l of letters(ll, voorWie(kamer.info))) {
+        const d = ll[l];
+        if (!d) { regels.push([l, "niet begonnen"].map(cel).join(";")); continue; }
+        const r = dicteeScore(t, d);
+        regels.push([l, d.ingeleverd ? "ingeleverd" : "niet ingeleverd", r.goed, r.tot, r.pct,
+          ...r.s.flatMap((z) => z.woorden.map((x) => x.goed ? "goed" : "fout")), ...r.s.map((z) => z.zin.trim())].map(cel).join(";"));
+      }
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob(["\ufeff" + regels.join("\r\n")], { type: "text/csv;charset=utf-8" }));
       a.download = `${t.id}-${new Date(kamer.info.gestart).toISOString().slice(0, 10)}.csv`; a.click();
     }
 

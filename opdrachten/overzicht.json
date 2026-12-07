@@ -52,6 +52,24 @@
       "vragen": 25,
       "vak": "Weektaak",
       "soort": "woorden"
+    },
+    {
+      "id": "g8-spelling-zinnendictee-blok-3",
+      "titel": "Zinnendictee groep 8",
+      "groep": "8",
+      "gemaakt": "2026-12-07",
+      "vragen": 5,
+      "vak": "Spelling",
+      "soort": "dictee"
+    },
+    {
+      "id": "g7-spelling-zinnendictee-blok-3",
+      "titel": "Zinnendictee groep 7",
+      "groep": "7",
+      "gemaakt": "2026-12-07",
+      "vragen": 5,
+      "vak": "Spelling",
+      "soort": "dictee"
     }
   ]
 }
