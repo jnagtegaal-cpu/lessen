@@ -661,6 +661,31 @@
       ]
     },
     {
+      "id": "g7-rekenen-procenten-50-25-75",
+      "titel": "Procenten: 50%, 25% en 75% van een aantal",
+      "groep": "7",
+      "vak": "Rekenen",
+      "onderwerp": "Procenten",
+      "edi": true,
+      "samenvatting": "Eerste kennismaking met procent als \"zoveel van de 100\", met een spaardoel als belang. Daarna 50%, 25% en 75% van een aantal uitrekenen met een strook, in vier stappen.",
+      "trefwoorden": [
+        "procenten",
+        "procent",
+        "percentage",
+        "strook",
+        "cirkel",
+        "helft",
+        "kwart",
+        "driekwart",
+        "50%",
+        "25%",
+        "75%",
+        "basisrelaties",
+        "sparen"
+      ],
+      "gemaakt": "2026-12-08"
+    },
+    {
       "id": "g7-spelling-verkleinwoorden-a-o-u-i",
       "titel": "Verkleinwoorden van woorden op a, o, u en i",
       "groep": "7",
