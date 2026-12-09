@@ -1,0 +1,112 @@
+{
+  "id": "g7-rekenen-verhoudingstabel-uitdaging",
+  "titel": "Verhoudingstabel: uitdaging",
+  "vak": "Rekenen",
+  "groep": "7",
+  "soort": "sommen",
+  "gemaakt": "2026-12-09",
+  "opdracht": "Lees de som, maak een verhoudingstabel op je aantekeningenblad en vul het antwoord in.",
+  "letOp": "Teken bij elke som zelf een nette verhoudingstabel op je aantekeningenblad. Zet het nummer van de som in de kantlijn. Reken het antwoord uit met de tabel en vul het daarna hier in. Lever je aantekeningenblad ook in.",
+  "vragen": [
+    {
+      "soort": "getal",
+      "a": "XSIxMiJb",
+      "eenheid": "euro",
+      "tekst": "8 tennisballen kosten samen € 14. Hoeveel betaal je voor 12 tennisballen? Schrijf de verhoudingstabel over en maak hem af.",
+      "tabel": [
+        [
+          "aantal tennisballen",
+          "8",
+          "4",
+          "12"
+        ],
+        [
+          "prijs in €",
+          "14",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1NCJb",
+      "eenheid": "euro",
+      "tekst": "6 paar sokken kosten samen € 27. Hoeveel betaal je voor 10 paar? Schrijf de verhoudingstabel over en maak hem af.",
+      "tabel": [
+        [
+          "aantal paar sokken",
+          "6",
+          "2",
+          "10"
+        ],
+        [
+          "prijs in €",
+          "27",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "soort": "getal",
+      "a": "XSIzOSJb",
+      "eenheid": "euro",
+      "tekst": "8 kaartjes voor het pretpark kosten samen € 62. Hoeveel kosten 12 kaartjes?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1LjMxIls=",
+      "eenheid": "euro",
+      "tekst": "2,5 kilo appels kost € 4,50. Hoeveel betaal je voor 7,5 kilo appels?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIyMSJb",
+      "eenheid": "euro",
+      "tekst": "1250 gram kaas kost € 20. Hoeveel betaal je voor 750 gram van deze kaas?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIwNTQiWw==",
+      "eenheid": "flessen",
+      "tekst": "In 16 dozen zitten samen 1200 flessen. Hoeveel flessen zitten er in 6 dozen?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI4Ils=",
+      "eenheid": "euro",
+      "tekst": "3,5 liter sap kost € 5,60. Hoeveel betaal je voor 5 liter?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIyNyJb",
+      "eenheid": "km",
+      "tekst": "Een wielrenner fietst 45 kilometer in 2,5 uur. Hoeveel kilometer fietst hij in 4 uur, als hij even snel blijft gaan?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIzNiJb",
+      "eenheid": "euro",
+      "tekst": "24 meter stof kost € 84. Hoeveel betaal je voor 18 meter?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIwMDEyIls=",
+      "eenheid": "gram",
+      "tekst": "Voor 8 personen heb je 1200 gram gehakt nodig. Hoeveel gram gehakt heb je nodig voor 14 personen?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI0MiJb",
+      "eenheid": "minuten",
+      "tekst": "Een hardloper loopt 2500 meter in 15 minuten. Hoe lang doet zij over 4000 meter, als ze even snel blijft lopen?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1MyJb",
+      "eenheid": "euro",
+      "tekst": "7,5 meter touw kost € 21. Hoeveel betaal je voor 12,5 meter touw?"
+    }
+  ]
+}

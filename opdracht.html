@@ -96,6 +96,11 @@
     .somnr { text-align: center; font-size: 64px; font-weight: 700; color: var(--kop); line-height: 1; margin: 6px 0 2px; }
     .somuitleg { text-align: center; color: var(--zacht); margin: 0 0 16px; }
     .somtekst { font-size: 22px; line-height: 1.6; margin: 10px 0 14px; }
+    .vtabel { border-collapse: collapse; margin: 6px auto 16px; font-size: 20px; }
+    .vtabel td { padding: 6px 10px; text-align: center; min-width: 54px; border-left: 2px solid #c9a3ad; }
+    .vtabel td:first-child { text-align: right; border-left: none; border-right: 3px solid #c4284a; min-width: 0; color: #333; }
+    .vtabel tr:first-child td { border-bottom: 2px solid #c4284a; }
+    .vtabel .leeg span { display: inline-block; width: 46px; height: 28px; border-radius: 6px; background: #e8ebee; border: 1px solid #cfd5da; vertical-align: middle; }
     .bk { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; font-weight: 700; line-height: 1.1; margin: 0 3px; }
     .bk span:first-child { border-bottom: 2px solid currentColor; padding: 0 3px; }
     .antwoordrij { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
@@ -562,6 +567,7 @@
         <div class="kopregel"><span class="wie">${esc(ik)}</span><span class="teller">${Object.keys(goedSet).length} van ${n} goed</span></div>
         <div class="somnr">${esc(toets.label || "Som")} ${somNu + 1}</div>
         ${v.tekst ? `<p class="somtekst">${somTekst(v.tekst)}</p>` : ""}
+        ${v.tabel ? `<table class="vtabel">${v.tabel.map((rij) => `<tr>${rij.map((c, k) => k > 0 && (c === "" || c == null) ? `<td class="leeg"><span></span></td>` : `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</table>` : ""}
         <p class="somuitleg">${v.soort === "keuze" ? "Tik op het goede antwoord." : v.soort === "breuk" ? "Vul de breuk in." : v.soort === "zin" ? "Schrijf het werkwoord in de goede vorm op de lijn." : "Vul je antwoord in."}</p>
         ${veld}
         <div class="terugmelding${pogingen ? " fout" : ""}" id="terugmelding">${pogingen ? "Nog niet goed. Probeer het nog een keer." : ""}</div>

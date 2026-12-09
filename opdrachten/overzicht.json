@@ -70,6 +70,24 @@
       "vragen": 5,
       "vak": "Spelling",
       "soort": "dictee"
+    },
+    {
+      "id": "g7-rekenen-verhoudingstabel-oefenen",
+      "titel": "Verhoudingstabel: rekenen met handige getallen",
+      "groep": "7",
+      "gemaakt": "2026-12-09",
+      "vragen": 10,
+      "vak": "Rekenen",
+      "soort": "sommen"
+    },
+    {
+      "id": "g7-rekenen-verhoudingstabel-uitdaging",
+      "titel": "Verhoudingstabel: uitdaging",
+      "groep": "7",
+      "gemaakt": "2026-12-09",
+      "vragen": 12,
+      "vak": "Rekenen",
+      "soort": "sommen"
     }
   ]
 }

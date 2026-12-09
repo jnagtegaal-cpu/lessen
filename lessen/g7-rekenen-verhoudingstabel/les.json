@@ -1,0 +1,732 @@
+{
+  "id": "g7-rekenen-verhoudingstabel",
+  "titel": "Rekenen met een verhoudingstabel: handige getallen kiezen",
+  "groep": "7",
+  "vak": "Rekenen",
+  "onderwerp": "Verhoudingstabel",
+  "edi": true,
+  "samenvatting": "Wat een verhouding is (met een niet-voorbeeld), en daarna een som uitrekenen met een zelfgetekende verhoudingstabel door handige tussenstappen te kiezen, in drie stappen.",
+  "trefwoorden": [
+    "verhoudingstabel",
+    "verhouding",
+    "verhoudingen",
+    "handige getallen",
+    "tussenstap",
+    "keer",
+    "delen",
+    "prijs"
+  ],
+  "gemaakt": "2026-12-09",
+  "lesdoel": "Ik kan een som uitrekenen met een verhoudingstabel, door handige getallen te kiezen.",
+  "lesdoelInHoek": true,
+  "schermen": [
+    {
+      "fase": "Activeren voorkennis",
+      "achtergrond": "leeg",
+      "lesdoelVerbergen": true,
+      "notitie": "Op het wisbordje, één voor één of als rijtje. Let op de sommen waarin je het middelste of eerste getal invult. Antwoorden: 56, 8, 7, 7, 100, 4, 4, 360.",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "Keer- en deelsommen"
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1fr",
+            "1fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"display:flex;align-items:baseline;gap:30px;font-size:46px;font-weight:700;margin:10px 0\"><span style=\"min-width:330px\">7 × 8 = …</span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:38px;font-weight:800;color:#2f9e63\">56</div>",
+                "verborgen": true
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"display:flex;align-items:baseline;gap:30px;font-size:46px;font-weight:700;margin:10px 0\"><span style=\"min-width:330px\">72 : 9 = …</span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:38px;font-weight:800;color:#2f9e63\">8</div>",
+                "verborgen": true
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"display:flex;align-items:baseline;gap:30px;font-size:46px;font-weight:700;margin:10px 0\"><span style=\"min-width:330px\">6 × … = 42</span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:38px;font-weight:800;color:#2f9e63\">7</div>",
+                "verborgen": true
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"display:flex;align-items:baseline;gap:30px;font-size:46px;font-weight:700;margin:10px 0\"><span style=\"min-width:330px\">63 : … = 9</span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:38px;font-weight:800;color:#2f9e63\">7</div>",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"display:flex;align-items:baseline;gap:30px;font-size:46px;font-weight:700;margin:10px 0\"><span style=\"min-width:330px\">4 × 25 = …</span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:38px;font-weight:800;color:#2f9e63\">100</div>",
+                "verborgen": true
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"display:flex;align-items:baseline;gap:30px;font-size:46px;font-weight:700;margin:10px 0\"><span style=\"min-width:330px\">120 : … = 30</span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:38px;font-weight:800;color:#2f9e63\">4</div>",
+                "verborgen": true
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"display:flex;align-items:baseline;gap:30px;font-size:46px;font-weight:700;margin:10px 0\"><span style=\"min-width:330px\">15 × … = 60</span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:38px;font-weight:800;color:#2f9e63\">4</div>",
+                "verborgen": true
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"display:flex;align-items:baseline;gap:30px;font-size:46px;font-weight:700;margin:10px 0\"><span style=\"min-width:330px\">… : 4 = 90</span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:38px;font-weight:800;color:#2f9e63\">360</div>",
+                "verborgen": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Lesdoel",
+      "achtergrond": "leeg",
+      "uitlijning": "midden",
+      "lesdoelVerbergen": true,
+      "notitie": "Ik lees voor, de klas leest mee, maatjes lezen het aan elkaar voor, dan een willekeurige beurt.",
+      "blokken": [
+        {
+          "type": "html",
+          "html": "<div style=\"font-size:68px;line-height:1.25;text-align:center;font-weight:700\">Ik kan een som <span style=\"color:#1f6fd1\">uitrekenen</span><br>met een <span style=\"color:#d9822b\">verhoudingstabel</span>,<br><span style=\"color:#2f9e63\">door handige getallen te kiezen</span>.</div><div style=\"margin-top:24px;text-align:center;font-size:26px;color:#5b6b63\"><span style=\"color:#d9822b;font-weight:700\">oranje</span> = begrip · <span style=\"color:#1f6fd1;font-weight:700\">blauw</span> = vaardigheid · <span style=\"color:#2f9e63;font-weight:700\">groen</span> = hoe</div>"
+        }
+      ]
+    },
+    {
+      "fase": "Uitleg — begrip: verhouding",
+      "achtergrond": "leeg",
+      "notitie": "Definitie samen lezen (koorlezen). Twee getallen horen bij elkaar: koop je meer eieren, dan betaal je meer, en wel op dezelfde manier. Tik daarna de verhoudingstabel tevoorschijn: wat je boven doet, doe je onder ook.",
+      "blokken": [
+        {
+          "type": "html",
+          "html": "<div style=\"background:#fff6e0;border:4px solid #d9822b;border-radius:20px;padding:24px 30px\"><div style=\"font-size:52px;font-weight:800;color:#d9822b\">Verhouding</div><div style=\"font-size:38px;line-height:1.4;margin-top:8px\">Twee getallen <b>horen bij elkaar</b>.<br>Verandert het ene getal, dan verandert het andere <b>op dezelfde manier</b>.</div></div>"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"margin-top:26px;background:#fff6e0;border:4px solid #d9822b;border-radius:20px;padding:20px 30px;display:flex;align-items:center;gap:40px\"><div style=\"font-size:34px;line-height:1.4;flex:1\"><b style=\"color:#d9822b;font-size:44px\">Verhoudingstabel</b><br>Getallen die bij elkaar horen, staan <b>onder elkaar</b>.<br>Wat je <b>boven</b> doet, doe je <b>onder</b> ook.</div><table style=\"border-collapse:collapse;margin:0 auto;font-size:34px\"><tr><td style=\"padding:8px 18px;text-align:center;min-width:70px;text-align:right;border-right:4px solid #c4284a;color:#3a3f3c;font-size:.8em;border-bottom:3px solid #c4284a\">aantal eieren</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700;border-bottom:3px solid #c4284a\">6</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700;border-bottom:3px solid #c4284a\">12</td></tr><tr><td style=\"padding:8px 18px;text-align:center;min-width:70px;text-align:right;border-right:4px solid #c4284a;color:#3a3f3c;font-size:.8em\">prijs in €</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700\">3</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700\">6</td></tr></table></div>",
+          "verborgen": true
+        }
+      ]
+    },
+    {
+      "fase": "Uitleg — begrip: voorbeelden",
+      "achtergrond": "leeg",
+      "notitie": "Bij elk voorbeeld: welke getallen horen bij elkaar? Wat gebeurt er boven, en wat onder? Eieren: ×2 → 12 eieren € 6; : 2 → 3 eieren € 1,50. Fietsen: 1 fiets 2 wielen, 5 fietsen 10 wielen (×5).",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "Welke getallen horen bij elkaar?"
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1fr",
+            "1fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:34px;text-align:center;line-height:1.4\">🥚 <b>6 eieren</b> kosten <b>€ 3</b>.</div>"
+              },
+              {
+                "type": "html",
+                "html": "<table style=\"border-collapse:collapse;margin:0 auto;font-size:34px\"><tr><td style=\"padding:8px 18px;text-align:center;min-width:70px;text-align:right;border-right:4px solid #c4284a;color:#3a3f3c;font-size:.8em;border-bottom:3px solid #c4284a\">aantal eieren</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700;border-bottom:3px solid #c4284a\">6</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700;border-bottom:3px solid #c4284a\">12</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700;border-bottom:3px solid #c4284a\">3</td></tr><tr><td style=\"padding:8px 18px;text-align:center;min-width:70px;text-align:right;border-right:4px solid #c4284a;color:#3a3f3c;font-size:.8em\">prijs in €</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700\">3</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700\">6</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700\">1,50</td></tr></table><div style=\"text-align:center;font-size:30px;font-weight:700;color:#2f9e63;margin-top:10px\">× 2 boven = × 2 onder<br>: 2 boven = : 2 onder</div>",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:34px;text-align:center;line-height:1.4\">🚲 <b>1 fiets</b> heeft <b>2 wielen</b>.</div>"
+              },
+              {
+                "type": "html",
+                "html": "<table style=\"border-collapse:collapse;margin:0 auto;font-size:34px\"><tr><td style=\"padding:8px 18px;text-align:center;min-width:70px;text-align:right;border-right:4px solid #c4284a;color:#3a3f3c;font-size:.8em;border-bottom:3px solid #c4284a\">aantal fietsen</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700;border-bottom:3px solid #c4284a\">1</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700;border-bottom:3px solid #c4284a\">5</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700;border-bottom:3px solid #c4284a\">10</td></tr><tr><td style=\"padding:8px 18px;text-align:center;min-width:70px;text-align:right;border-right:4px solid #c4284a;color:#3a3f3c;font-size:.8em\">aantal wielen</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700\">2</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700\">10</td><td style=\"padding:8px 18px;text-align:center;min-width:70px;border-left:2px solid #d9b3bd;font-weight:700\">20</td></tr></table><div style=\"text-align:center;font-size:30px;font-weight:700;color:#2f9e63;margin-top:10px\">× 5 boven = × 5 onder</div>",
+                "verborgen": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Uitleg — begrip: is dit een verhouding?",
+      "achtergrond": "leeg",
+      "notitie": "Controle van begrip: duim omhoog of omlaag, of ja/nee op het wisbordje, en waarom. Melk: ja, 3 keer zoveel pakken is 3 keer zoveel geld. Leeftijd: nee! Ik word 10 jaar ouder, mijn zus ook. Zij is dan 15, niet 10. Het gaat allebei omhoog, maar niet op dezelfde manier. Laat een maatje uitleggen waarom de leeftijd geen verhouding is.",
+      "blokken": [
+        {
+          "type": "vraag",
+          "tekst": "Is dit een **verhouding**? Ja of nee? Hoe weet je dat?"
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1fr",
+            "1fr"
+          ],
+          "stijl": "margin-top:10px",
+          "kolommen": [
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:34px;text-align:center;line-height:1.5\">🥛 1 pak melk kost <b>€ 1,20</b>.<br>3 pakken kosten <b>€ 3,60</b>.</div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:36px;font-weight:800;color:#2f9e63;margin-top:14px\">✔ Ja: 3 keer zoveel pakken,<br>3 keer zoveel geld</div>",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:34px;text-align:center;line-height:1.5\">🎂 Ik ben <b>10</b>, mijn zus is <b>5</b>.<br>Als ik <b>20</b> ben, is zij dan <b>10</b>?</div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:36px;font-weight:800;color:#d6453d;margin-top:14px\">✘ Nee: zij is dan 15.<br>Allebei 10 jaar erbij,<br>niet 2 keer zo oud</div>",
+                "verborgen": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Ik doe voor",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Ik doe voor en denk hardop, ik werk uit op het ruitjespapier. Tabel: 4 → 2 → 10 en € 6 → € 3 → € 15 (: 2, daarna × 5). Antwoord: € 15.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Ik doe voor"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;font-size:32px;line-height:1.4\">4 schriften kosten samen € 6. Hoeveel kosten <b>10 schriften</b>?</div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Teken een **nette verhoudingstabel**.\n*Let op: genoeg ruimte aan beide kanten en in elk vakje.*",
+                  "Schrijf op **wat je al weet** en **waar je naartoe moet**.",
+                  "**Deel** of **vermenigvuldig** naar het antwoord. Kies **handige tussenstappen**.\n*Let op: deed je boven en onder hetzelfde?*"
+                ],
+                "stijl": "font-size:.72em",
+                "stapsgewijs": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:400px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Ik doe voor",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Ik doe voor en denk hardop. Tabel: 8 → 2 → 6 en € 12 → € 3 → € 9 (: 4, daarna × 3). Antwoord: € 9.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Ik doe voor"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;font-size:32px;line-height:1.4\">8 pennen kosten samen € 12. Hoeveel kosten <b>6 pennen</b>?</div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Teken een **nette verhoudingstabel**.\n*Let op: genoeg ruimte aan beide kanten en in elk vakje.*",
+                  "Schrijf op **wat je al weet** en **waar je naartoe moet**.",
+                  "**Deel** of **vermenigvuldig** naar het antwoord. Kies **handige tussenstappen**.\n*Let op: deed je boven en onder hetzelfde?*"
+                ],
+                "stijl": "font-size:.72em",
+                "stapsgewijs": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:400px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Wij samen",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Samen, stap voor stap, met per stap een maatjesbeurt of een willekeurige beurt. Tabel: 5 → 1 → 8 en € 35 → € 7 → € 56. Antwoord: € 56.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Wij samen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;font-size:32px;line-height:1.4\">5 kaartjes voor de bioscoop kosten € 35. Hoeveel kosten <b>8 kaartjes</b>?</div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Teken een **nette verhoudingstabel**.\n*Let op: genoeg ruimte aan beide kanten en in elk vakje.*",
+                  "Schrijf op **wat je al weet** en **waar je naartoe moet**.",
+                  "**Deel** of **vermenigvuldig** naar het antwoord. Kies **handige tussenstappen**.\n*Let op: deed je boven en onder hetzelfde?*"
+                ],
+                "stijl": "font-size:.72em",
+                "stapsgewijs": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:400px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Wij samen",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Samen, stap voor stap. Tabel: 200 → 100 → 500 en € 3 → € 1,50 → € 7,50. Antwoord: € 7,50.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Wij samen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;font-size:32px;line-height:1.4\">200 gram snoep kost € 3. Hoeveel kost <b>500 gram</b>?</div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Teken een **nette verhoudingstabel**.\n*Let op: genoeg ruimte aan beide kanten en in elk vakje.*",
+                  "Schrijf op **wat je al weet** en **waar je naartoe moet**.",
+                  "**Deel** of **vermenigvuldig** naar het antwoord. Kies **handige tussenstappen**.\n*Let op: deed je boven en onder hetzelfde?*"
+                ],
+                "stijl": "font-size:.72em",
+                "stapsgewijs": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:400px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Jullie samen",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Tweetallen, één wisbordje. Gangkant begint: stap 1 en 2 hardop. Raamkant controleert (boven en onder hetzelfde?) en doet stap 3. Daarna wisbordjes omhoog en een willekeurige beurt: \"Welke tussenstap kozen jullie, en waarom?\" Tabel: 6 → 2 → 10 en € 9 → € 3 → € 15. Antwoord: € 15.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jullie samen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;font-size:32px;line-height:1.4\">6 flessen limonade kosten samen € 9. Hoeveel kosten <b>10 flessen</b>?</div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Teken een **nette verhoudingstabel**.\n*Let op: genoeg ruimte aan beide kanten en in elk vakje.*",
+                  "Schrijf op **wat je al weet** en **waar je naartoe moet**.",
+                  "**Deel** of **vermenigvuldig** naar het antwoord. Kies **handige tussenstappen**.\n*Let op: deed je boven en onder hetzelfde?*"
+                ],
+                "stijl": "font-size:.72em",
+                "stapsgewijs": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"margin-bottom:4px;background:#fff6e0;border:4px dashed #d9822b;border-radius:18px;padding:12px 18px;font-size:25px;line-height:1.35\"><div style=\"font-weight:800;margin-bottom:2px\">👥 Eén wisbordje, <b>gangkant</b> begint</div>Stap 1 en 2: <b>gangkant</b> · Stap 3: <b>raamkant</b><div style=\"margin-top:6px\">Leg hardop uit: <i>\"Ik deel / vermenigvuldig door … , want …\"</i></div><div style=\"margin-top:6px;font-weight:700;color:#b5541c\">⚠️ raamkant controleert eerst stap 1 en 2. Deden jullie boven en onder hetzelfde? Jullie zijn samen verantwoordelijk!</div></div>",
+                "verborgen": true
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:400px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Jullie samen",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Tweetallen, één wisbordje. Nu begint raamkant: stap 1 en 2 hardop. Gangkant controleert en doet stap 3. Daarna wisbordjes omhoog en een willekeurige beurt. Tabel: 3 → 1 → 7 en 36 → 12 → 84. Antwoord: 84 eieren.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jullie samen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;font-size:32px;line-height:1.4\">In 3 dozen zitten 36 eieren. Hoeveel eieren zitten er in <b>7 dozen</b>?</div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Teken een **nette verhoudingstabel**.\n*Let op: genoeg ruimte aan beide kanten en in elk vakje.*",
+                  "Schrijf op **wat je al weet** en **waar je naartoe moet**.",
+                  "**Deel** of **vermenigvuldig** naar het antwoord. Kies **handige tussenstappen**.\n*Let op: deed je boven en onder hetzelfde?*"
+                ],
+                "stijl": "font-size:.72em",
+                "stapsgewijs": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"margin-bottom:4px;background:#fff6e0;border:4px dashed #d9822b;border-radius:18px;padding:12px 18px;font-size:25px;line-height:1.35\"><div style=\"font-weight:800;margin-bottom:2px\">👥 Eén wisbordje, <b>raamkant</b> begint</div>Stap 1 en 2: <b>raamkant</b> · Stap 3: <b>gangkant</b><div style=\"margin-top:6px\">Leg hardop uit: <i>\"Ik deel / vermenigvuldig door … , want …\"</i></div><div style=\"margin-top:6px;font-weight:700;color:#b5541c\">⚠️ gangkant controleert eerst stap 1 en 2. Deden jullie boven en onder hetzelfde? Jullie zijn samen verantwoordelijk!</div></div>",
+                "verborgen": true
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:400px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Jij alleen",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Ieder voor zich op het wisbordje, dan omhoog. Tabel: 4 → 2 → 6 en € 10 → € 5 → € 15. Antwoord: € 15.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jij alleen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;font-size:32px;line-height:1.4\">4 kilo appels kost € 10. Hoeveel kost <b>6 kilo</b>?</div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Teken een **nette verhoudingstabel**.\n*Let op: genoeg ruimte aan beide kanten en in elk vakje.*",
+                  "Schrijf op **wat je al weet** en **waar je naartoe moet**.",
+                  "**Deel** of **vermenigvuldig** naar het antwoord. Kies **handige tussenstappen**.\n*Let op: deed je boven en onder hetzelfde?*"
+                ],
+                "stijl": "font-size:.72em",
+                "stapsgewijs": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:400px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Jij alleen",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Ieder voor zich op het wisbordje, dan omhoog. Wie het nog niet kan, gaat mee naar de verlengde instructie. Tabel: 9 → 1 → 4 en € 27 → € 3 → € 12. Antwoord: € 12.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jij alleen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;font-size:32px;line-height:1.4\">9 ijsjes kosten samen € 27. Hoeveel kosten <b>4 ijsjes</b>?</div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Teken een **nette verhoudingstabel**.\n*Let op: genoeg ruimte aan beide kanten en in elk vakje.*",
+                  "Schrijf op **wat je al weet** en **waar je naartoe moet**.",
+                  "**Deel** of **vermenigvuldig** naar het antwoord. Kies **handige tussenstappen**.\n*Let op: deed je boven en onder hetzelfde?*"
+                ],
+                "stijl": "font-size:.72em",
+                "stapsgewijs": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:400px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Verlengde instructie",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Tabel: 2 → 6 en € 5 → € 15 (× 3). Antwoord: € 15.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Verlengde instructie"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;font-size:32px;line-height:1.4\">2 broden kosten € 5. Hoeveel kosten <b>6 broden</b>?</div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Teken een **nette verhoudingstabel**.\n*Let op: genoeg ruimte aan beide kanten en in elk vakje.*",
+                  "Schrijf op **wat je al weet** en **waar je naartoe moet**.",
+                  "**Deel** of **vermenigvuldig** naar het antwoord. Kies **handige tussenstappen**.\n*Let op: deed je boven en onder hetzelfde?*"
+                ],
+                "stijl": "font-size:.72em",
+                "stapsgewijs": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:400px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Verlengde instructie",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Tabel: 5 → 1 → 8 en 20 → 4 → 32 minuten. Antwoord: 32 minuten.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Verlengde instructie"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;font-size:32px;line-height:1.4\">Mees loopt 5 rondjes in 20 minuten. Hoe lang doet hij over <b>8 rondjes</b>?</div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Teken een **nette verhoudingstabel**.\n*Let op: genoeg ruimte aan beide kanten en in elk vakje.*",
+                  "Schrijf op **wat je al weet** en **waar je naartoe moet**.",
+                  "**Deel** of **vermenigvuldig** naar het antwoord. Kies **handige tussenstappen**.\n*Let op: deed je boven en onder hetzelfde?*"
+                ],
+                "stijl": "font-size:.72em",
+                "stapsgewijs": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:400px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "voorbereiding": {
+    "benodigdheden": [
+      "Wisbordjes"
+    ],
+    "verloop": [
+      {
+        "fase": "Activeren voorkennis",
+        "wat": "Rijtje keer- en deelsommen op het wisbordje, ook met het middelste of eerste getal in te vullen (6 × … = 42, 63 : … = 9)."
+      },
+      {
+        "fase": "Lesdoel",
+        "wat": "Ik kan een som uitrekenen met een verhoudingstabel, door handige getallen te kiezen."
+      },
+      {
+        "fase": "Uitleg begrip",
+        "wat": "Verhouding: twee getallen horen bij elkaar en veranderen op dezelfde manier. Verhoudingstabel: wat je boven doet, doe je onder ook. Voorbeelden: eieren (6 voor € 3) en fietsen (1 fiets, 2 wielen)."
+      },
+      {
+        "fase": "Controle van begrip",
+        "wat": "Is dit een verhouding? Melk (ja) en leeftijd van mijn zus (nee: zij is dan 15, niet 10)."
+      },
+      {
+        "fase": "Ik doe voor",
+        "wat": "Stappenplan bij het voorbeeld: nette tabel met genoeg ruimte, opschrijven wat je weet en waar je naartoe moet, delen of vermenigvuldigen met handige tussenstappen (boven en onder hetzelfde). 4 schriften € 6 → 10 schriften; 8 pennen € 12 → 6 pennen."
+      },
+      {
+        "fase": "Wij samen",
+        "wat": "5 kaartjes € 35 → 8 kaartjes; 200 g snoep € 3 → 500 g."
+      },
+      {
+        "fase": "Jullie samen",
+        "wat": "Tweetallen, één wisbordje. Limonade (6 flessen € 9 → 10): gangkant begint. Eieren (3 dozen 36 → 7 dozen): raamkant begint. Wie begint doet stap 1 en 2 hardop, de ander controleert en doet stap 3. Daarna wisbordjes omhoog en een willekeurige beurt."
+      },
+      {
+        "fase": "Jij alleen",
+        "wat": "4 kilo appels € 10 → 6 kilo; 9 ijsjes € 27 → 4 ijsjes."
+      },
+      {
+        "fase": "Verlengde instructie",
+        "wat": "2 broden € 5 → 6 broden; 5 rondjes 20 minuten → 8 rondjes."
+      },
+      {
+        "fase": "Verwerking",
+        "wat": "Leerlingtaak in het Lesbord: \"Verhoudingstabel: rekenen met handige getallen\" (gewoon niveau) of \"Verhoudingstabel: uitdaging\" (sterke rekenaars)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "g7-rekenen-verhoudingstabel-oefenen",
+  "titel": "Verhoudingstabel: rekenen met handige getallen",
+  "vak": "Rekenen",
+  "groep": "7",
+  "soort": "sommen",
+  "gemaakt": "2026-12-09",
+  "opdracht": "Lees de som, maak een verhoudingstabel op je aantekeningenblad en vul het antwoord in.",
+  "letOp": "Teken bij elke som zelf een nette verhoudingstabel op je aantekeningenblad. Zet het nummer van de som in de kantlijn. Reken het antwoord uit met de tabel en vul het daarna hier in. Lever je aantekeningenblad ook in.",
+  "vragen": [
+    {
+      "soort": "getal",
+      "a": "XSIwMSJb",
+      "eenheid": "euro",
+      "tekst": "Sem koopt 6 tennisballen en betaalt € 12. Noor koopt 5 van dezelfde tennisballen. Hoeveel moet Noor betalen? Schrijf de verhoudingstabel over en maak hem af.",
+      "tabel": [
+        [
+          "aantal tennisballen",
+          "6",
+          "1",
+          "5"
+        ],
+        [
+          "prijs in €",
+          "12",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "soort": "getal",
+      "a": "XSIyMSJb",
+      "eenheid": "euro",
+      "tekst": "6 paar sokken kosten samen € 18. Hoeveel betaal je voor 4 paar van deze sokken? Schrijf de verhoudingstabel over en maak hem af.",
+      "tabel": [
+        [
+          "aantal paar sokken",
+          "6",
+          "2",
+          "4"
+        ],
+        [
+          "prijs in €",
+          "18",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "soort": "getal",
+      "a": "XSIzNiJb",
+      "eenheid": "euro",
+      "tekst": "Voor 4 kaartjes van de achtbaan betaal je € 28. Hoeveel kosten 9 kaartjes?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIwMiJb",
+      "eenheid": "euro",
+      "tekst": "Een moeder koopt 3 flesjes nagellak voor € 12. Wat kosten 5 flesjes?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI2NSJb",
+      "eenheid": "flessen",
+      "tekst": "In 6 kratten zitten samen 42 flessen water. Hoeveel flessen zitten er in 8 kratten?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIyMyJb",
+      "eenheid": "sinaasappels",
+      "tekst": "Voor 3 glazen sinaasappelsap pers je 12 sinaasappels. Hoeveel sinaasappels heb je nodig voor 8 glazen?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI5NCJb",
+      "eenheid": "minuten",
+      "tekst": "Daan fietst 5 rondjes om de vijver. Dat duurt 35 minuten. Hoe lang doet hij over 7 rondjes?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI4MiJb",
+      "eenheid": "minuten",
+      "tekst": "Lotte kijkt 3 keer dezelfde video. Dat duurt samen 21 minuten. Hoe lang duurt het als ze de video 4 keer kijkt?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIwNSJb",
+      "eenheid": "euro",
+      "tekst": "6 meter stof kost € 30. Hoeveel betaal je voor 10 meter van deze stof?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1Ils=",
+      "eenheid": "euro",
+      "tekst": "Bij de markt kost 400 gram kaas € 8. Hoeveel betaal je voor 250 gram van deze kaas?"
+    }
+  ]
+}
