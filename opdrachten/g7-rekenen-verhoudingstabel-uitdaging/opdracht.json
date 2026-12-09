@@ -1,18 +1,19 @@
 {
   "id": "g7-rekenen-verhoudingstabel-uitdaging",
-  "titel": "Verhoudingstabel: uitdaging",
+  "titel": "Blok 4, week 2, les 9 (donderdag) – uitdaging",
   "vak": "Rekenen",
   "groep": "7",
   "soort": "sommen",
   "gemaakt": "2026-12-09",
-  "opdracht": "Lees de som, maak een verhoudingstabel op je aantekeningenblad en vul het antwoord in.",
-  "letOp": "Teken bij elke som zelf een nette verhoudingstabel op je aantekeningenblad. Zet het nummer van de som in de kantlijn. Reken het antwoord uit met de tabel en vul het daarna hier in. Lever je aantekeningenblad ook in.",
+  "opdracht": "Let op: maak bij elke som een nette verhoudingstabel in je schrift. Vul hier het antwoord in.",
+  "letOp": "Let op: de verhoudingstabellen staan in je schrift. Zorg voor nette verhoudingstabellen in je schrift, met genoeg ruimte aan beide kanten en in elk vakje. Zet het nummer van de som erbij. Reken het antwoord uit met je tabel en vul het hier in. Is je antwoord nog niet goed? Kijk dan in je schrift waar het misging en verbeter het. Je mag een som ook overslaan en er later naar terug.",
+  "blad": false,
   "vragen": [
     {
       "soort": "getal",
       "a": "XSIxMiJb",
       "eenheid": "euro",
-      "tekst": "8 tennisballen kosten samen € 14. Hoeveel betaal je voor 12 tennisballen? Schrijf de verhoudingstabel over en maak hem af.",
+      "tekst": "8 tennisballen kosten samen € 14. Hoeveel betaal je voor 12 tennisballen? Schrijf de verhoudingstabel over in je schrift en maak hem af.",
       "tabel": [
         [
           "aantal tennisballen",
@@ -32,7 +33,7 @@
       "soort": "getal",
       "a": "XSI1NCJb",
       "eenheid": "euro",
-      "tekst": "6 paar sokken kosten samen € 27. Hoeveel betaal je voor 10 paar? Schrijf de verhoudingstabel over en maak hem af.",
+      "tekst": "6 paar sokken kosten samen € 27. Hoeveel betaal je voor 10 paar? Schrijf de verhoudingstabel over in je schrift en maak hem af.",
       "tabel": [
         [
           "aantal paar sokken",
@@ -107,6 +108,54 @@
       "a": "XSI1MyJb",
       "eenheid": "euro",
       "tekst": "7,5 meter touw kost € 21. Hoeveel betaal je voor 12,5 meter touw?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1MyJb",
+      "eenheid": "euro",
+      "tekst": "12 flessen limonade kosten samen € 21. Hoeveel kosten 20 flessen?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI4LjQiWw==",
+      "eenheid": "euro",
+      "tekst": "Een fles van 750 milliliter sap kost € 1,80. Hoeveel kost 2 liter van dit sap?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIwMyJb",
+      "eenheid": "minuten",
+      "tekst": "Een trein rijdt 80 kilometer in 48 minuten. Hoe lang doet hij over 50 kilometer, als hij even snel blijft rijden?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI4NCJb",
+      "eenheid": "euro",
+      "tekst": "2,5 kilo kaas kost € 30. Hoeveel betaal je voor 4 kilo kaas?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIwMDUyIls=",
+      "eenheid": "gram",
+      "tekst": "Voor 6 broden heb je 1500 gram meel nodig. Hoeveel gram meel heb je nodig voor 10 broden?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1MSJb",
+      "eenheid": "euro",
+      "tekst": "18 schriften kosten samen € 22,50. Hoeveel kosten 12 schriften?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1NCJb",
+      "eenheid": "euro",
+      "tekst": "4,5 meter stof kost € 27. Hoeveel betaal je voor 7,5 meter stof?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIwMiJb",
+      "eenheid": "minuten",
+      "tekst": "Een fietser fietst 3000 meter in 12 minuten. Hoe lang doet hij over 5 kilometer, als hij even snel blijft fietsen?"
     }
   ]
 }
