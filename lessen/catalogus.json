@@ -786,6 +786,26 @@
       "gemaakt": "2026-12-07"
     },
     {
+      "id": "g8-rekenen-breuken-delen",
+      "titel": "Breuken delen",
+      "groep": "8",
+      "vak": "Rekenen",
+      "onderwerp": "Breuken",
+      "edi": true,
+      "samenvatting": "Een breuk delen door een breuk door gelijknamig te maken: delen = verdelen in groepjes van, zodat je kunt tellen hoeveel groepjes er passen. Ook met hele (eerst als breuk schrijven).",
+      "trefwoorden": [
+        "breuken",
+        "delen",
+        "gedeeld door",
+        "gelijknamig maken",
+        "groepjes van",
+        "hele als breuk",
+        "pizza",
+        "stappenplan"
+      ],
+      "gemaakt": "2026-12-10"
+    },
+    {
       "id": "g8-rekenen-breuken-vermenigvuldigen",
       "titel": "Breuken vermenigvuldigen",
       "groep": "8",
