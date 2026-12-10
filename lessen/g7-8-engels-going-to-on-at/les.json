@@ -1,0 +1,336 @@
+{
+  "id": "g7-8-engels-going-to-on-at",
+  "titel": "Going to: on Thursday, at five o'clock",
+  "groep": "7-8",
+  "vak": "Engels",
+  "blok": "Unit 3, lesson 3 (Just in time)",
+  "onderwerp": "Afspraken maken",
+  "samenvatting": "Korte praatles Engels: herhaling van data, dan on + dag en at + tijd (What are you going to do on … at …?). Met de afsprakenjacht: met agendakaartjes afspraken maken met klasgenoten.",
+  "trefwoorden": [
+    "Engels",
+    "going to",
+    "on",
+    "at",
+    "days",
+    "time",
+    "appointment",
+    "afspraak",
+    "diary",
+    "afsprakenjacht",
+    "kaartjes"
+  ],
+  "gemaakt": "2026-12-10",
+  "lesdoel": "I can ask and tell what I am going to do, on a day and at a time.",
+  "lesdoelInHoek": true,
+  "bijlagen": [
+    {
+      "titel": "Afsprakenjacht: agendakaartjes",
+      "bestand": "agendakaartjes.pdf"
+    }
+  ],
+  "voorbereiding": {
+    "benodigdheden": [
+      "Agendakaartjes voor de afsprakenjacht (22 stuks), uitgeknipt",
+      "Een pen voor elk kind"
+    ],
+    "verloop": [
+      {
+        "fase": "Herhaling",
+        "wat": "Drie vragen over de vorige les: de datum van vandaag, What are you going to do on the twenty-fifth of December?, en een tijd."
+      },
+      {
+        "fase": "Lesdoel",
+        "wat": "I can ask and tell what I am going to do, on a day and at a time."
+      },
+      {
+        "fase": "Ik: on of at",
+        "wat": "on + dag, at + tijd. Allebei: eerst de dag, dan de tijd (on Friday at four o'clock)."
+      },
+      {
+        "fase": "Wij: on of at",
+        "wat": "Zes woorden: on of at? Denken, fluisteren, willekeurige beurt. Daarna een hele zin maken."
+      },
+      {
+        "fase": "Jullie: afsprakenjacht",
+        "wat": "Met het agendakaartje vragen What are you going to do on … at …? Bezet: On … at … I am going to … Vrij: Nothing, I'm free! Allebei vrij: Let's meet! en elkaars letter opschrijven. Doel: drie afspraken."
+      }
+    ]
+  },
+  "schermen": [
+    {
+      "achtergrond": "leeg",
+      "fase": "Herhaling: vorige les",
+      "lesdoelVerbergen": true,
+      "notitie": "Herhaling van de les over data. Stel de vragen in het Engels. Eerst denken, dan fluisteren naar je maatje, dan een willekeurige beurt. Tik de vragen één voor één aan.",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "What did we learn last lesson? 🤔"
+        },
+        {
+          "type": "lijst",
+          "stapsgewijs": true,
+          "stijl": "font-size:44px;line-height:1.8",
+          "items": [
+            "What's the date today?",
+            "What are you going to do on the **twenty-fifth of December**?",
+            "What time is it? 🕞 *(half past three)*"
+          ]
+        }
+      ]
+    },
+    {
+      "achtergrond": "leeg",
+      "fase": "Lesdoel",
+      "uitlijning": "midden",
+      "lesdoelVerbergen": true,
+      "notitie": "Lees het lesdoel samen. Vandaag: vragen en vertellen wat je gaat doen, op een dag en op een tijd. En daarmee een afspraak maken.",
+      "blokken": [
+        {
+          "type": "html",
+          "html": "<div style=\"text-align:center\"><div style=\"font-size:110px;line-height:1\">🗓️</div><div style=\"font-size:70px;font-weight:800;line-height:1.25;margin-top:20px\">I can ask and tell what I am going to do,<br>on a day and at a time.</div><div style=\"font-size:34px;color:#5b6b63;margin-top:26px\">Ik kan vragen en vertellen wat ik ga doen, op een dag en op een tijd.</div></div>"
+        }
+      ]
+    },
+    {
+      "achtergrond": "leeg",
+      "fase": "Ik doe het voor: on of at?",
+      "lesdoelVerbergen": true,
+      "notitie": "Doe voor en denk hardop. \"Bij een dag zeg je on: on Thursday. Bij een tijd zeg je at: at five o'clock. Wil je allebei zeggen? Dan eerst de dag, dan de tijd: on Thursday at five o'clock.\" Tik de voorbeelden één voor één aan. Vraag daarna aan één kind: What are you going to do on Saturday? en geef zelf het voorbeeld met een hele zin.",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "on or at? 🤔"
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1fr",
+            "1fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "groot",
+                "tekst": "**on** + dag 📅",
+                "stijl": "text-align:center;font-size:60px;color:#2b7a4b"
+              },
+              {
+                "type": "vraag",
+                "tekst": "*What are you going to do* **on Thursday**?",
+                "verborgen": true
+              },
+              {
+                "type": "vraag",
+                "tekst": "*I am going to the park* **on Thursday**.",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "groot",
+                "tekst": "**at** + tijd 🕔",
+                "stijl": "text-align:center;font-size:60px;color:#c0532b"
+              },
+              {
+                "type": "vraag",
+                "tekst": "*What are you going to do* **at five o'clock**?",
+                "verborgen": true
+              },
+              {
+                "type": "vraag",
+                "tekst": "*I am going to do my homework* **at five o'clock**.",
+                "verborgen": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "vraag",
+          "tekst": "Allebei? Eerst de dag, dan de tijd: *What are you going to do* **on Friday at four o'clock**?",
+          "verborgen": true
+        }
+      ]
+    },
+    {
+      "achtergrond": "leeg",
+      "fase": "Wij samen: on of at?",
+      "lesdoelVerbergen": true,
+      "notitie": "Per woord: iedereen denkt, fluistert on of at naar zijn maatje, dan een willekeurige beurt. Tik daarna het antwoord aan. Laat bij de laatste twee een hele zin maken: I am going to … on … at …",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "on or at?"
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1fr",
+            "1fr",
+            "1fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "groot",
+                "tekst": "… Monday",
+                "stijl": "text-align:center;font-size:52px"
+              },
+              {
+                "type": "tekst",
+                "tekst": "**on Monday**",
+                "verborgen": true,
+                "stijl": "text-align:center;font-size:34px"
+              }
+            ],
+            [
+              {
+                "type": "groot",
+                "tekst": "… six o'clock",
+                "stijl": "text-align:center;font-size:52px"
+              },
+              {
+                "type": "tekst",
+                "tekst": "**at six o'clock**",
+                "verborgen": true,
+                "stijl": "text-align:center;font-size:34px"
+              }
+            ],
+            [
+              {
+                "type": "groot",
+                "tekst": "… Saturday",
+                "stijl": "text-align:center;font-size:52px"
+              },
+              {
+                "type": "tekst",
+                "tekst": "**on Saturday**",
+                "verborgen": true,
+                "stijl": "text-align:center;font-size:34px"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1fr",
+            "1fr",
+            "1fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "groot",
+                "tekst": "… half past three",
+                "stijl": "text-align:center;font-size:52px"
+              },
+              {
+                "type": "tekst",
+                "tekst": "**at half past three**",
+                "verborgen": true,
+                "stijl": "text-align:center;font-size:34px"
+              }
+            ],
+            [
+              {
+                "type": "groot",
+                "tekst": "… Wednesday",
+                "stijl": "text-align:center;font-size:52px"
+              },
+              {
+                "type": "tekst",
+                "tekst": "**on Wednesday**",
+                "verborgen": true,
+                "stijl": "text-align:center;font-size:34px"
+              }
+            ],
+            [
+              {
+                "type": "groot",
+                "tekst": "… quarter to nine",
+                "stijl": "text-align:center;font-size:52px"
+              },
+              {
+                "type": "tekst",
+                "tekst": "**at quarter to nine**",
+                "verborgen": true,
+                "stijl": "text-align:center;font-size:34px"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "vraag",
+          "tekst": "Make a sentence: *I am going to …* 🏊 Friday · quarter past four",
+          "verborgen": true
+        },
+        {
+          "type": "vraag",
+          "tekst": "**I am going to go swimming on Friday at quarter past four.**",
+          "verborgen": true
+        }
+      ]
+    },
+    {
+      "achtergrond": "leeg",
+      "fase": "Jullie: afsprakenjacht",
+      "lesdoelVerbergen": true,
+      "notitie": "Iedereen krijgt een agendakaartje. Op elk kaartje staan dezelfde zes momenten. Bij drie staat al iets (dan ben je bezet), drie zijn nog vrij. Doel: maak met drie verschillende klasgenoten een afspraak op een vrij moment. A vraagt naar een moment: What are you going to do on Wednesday at two o'clock? B kijkt op zijn kaartje. Bezet: On Wednesday at two o'clock I am going to play football. Vrij: Nothing, I'm free! Zijn jullie allebei vrij? Dan: Let's meet! en schrijven jullie elkaars letter op die regel. Daarna vraagt B. Tik de stappen één voor één aan, en doe het eerst één keer voor met een kind.",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "Make an appointment! 🗓️"
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1.2fr",
+            "1fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stapsgewijs": true,
+                "stijl": "font-size:26px",
+                "items": [
+                  "Zoek een maatje. A vraagt: *What are you going to do on … at …?*",
+                  "B kijkt op zijn kaartje. Bezet? *On … at … I am going to …* Vrij? *Nothing, I'm free!*",
+                  "Allebei vrij? *Let's meet!* Schrijf elkaars **letter** op.",
+                  "Wissel, en zoek een **nieuw maatje**. Maak **drie afspraken**!"
+                ]
+              }
+            ],
+            [
+              {
+                "type": "vraag",
+                "stijl": "font-size:26px",
+                "tekst": "**A:** *What are you going to do on Wednesday at two o'clock?*",
+                "verborgen": true
+              },
+              {
+                "type": "vraag",
+                "stijl": "font-size:26px",
+                "tekst": "**B:** *On Wednesday at two o'clock I am going to play football.*",
+                "verborgen": true
+              },
+              {
+                "type": "vraag",
+                "stijl": "font-size:26px",
+                "tekst": "**A:** *And on Friday at five o'clock?*",
+                "verborgen": true
+              },
+              {
+                "type": "vraag",
+                "stijl": "font-size:26px",
+                "tekst": "**B:** *Nothing, I'm free!*  **A:** *Me too! Let's meet!*",
+                "verborgen": true
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
