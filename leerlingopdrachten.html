@@ -307,9 +307,25 @@
       Object.keys(ll).forEach((x) => { if (!l.includes(x)) l.push(x); });
       return l;
     }
+    // Spelling telt niet mee ("spellingVrij": true): accenten, spaties en streepjes tellen niet, en een paar letters verschil mag.
+    const kaal = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z]/g, "");
+    function afstand(a, b) {
+      let v = Array.from({ length: b.length + 1 }, (_, j) => j);
+      for (let i = 1; i <= a.length; i++) {
+        const w = [i];
+        for (let j = 1; j <= b.length; j++) w[j] = Math.min(v[j] + 1, w[j - 1] + 1, v[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        v = w;
+      }
+      return v[b.length];
+    }
+    const bijna = (goed, g) => { const a = kaal(goed), b = kaal(g); if (!b) return false; const mag = a.length <= 4 ? 1 : a.length <= 8 ? 2 : 3; return afstand(a, b) <= mag; };
     function score(t, d) {
       const ant = (d && d.antwoorden) || [];
-      return t.vragen.map((v, i) => { const g = ant[i] || ""; return { gegeven: g, ingevuld: !!g.trim(), goed: v.goed.some((x) => normaal(x) === normaal(g)) }; });
+      return t.vragen.map((v, i) => {
+        const g = ant[i] || "", precies = v.goed.some((x) => normaal(x) === normaal(g) || (!!t.spellingVrij && !!kaal(g) && kaal(x) === kaal(g)));
+        const goed = precies || (!!t.spellingVrij && v.goed.some((x) => bijna(x, g)));
+        return { gegeven: g, ingevuld: !!g.trim(), goed, spelling: goed && !precies };
+      });
     }
 
     async function tekenRonde(k) {
@@ -338,7 +354,7 @@
         rijen += `<tr class="${d.ingeleverd ? "klaar" : ""}"><td class="l">${esc(l)}</td>
           <td>${d.ingeleverd ? "✓ ingeleverd" : `bezig (${s.filter((x) => x.ingevuld).length}/${t.vragen.length})`}</td>
           <td><b>${goed}</b>/${t.vragen.length}</td>
-          ${s.map((x) => x.goed ? `<td class="goed">✓</td>` : x.ingevuld ? `<td class="fout">${esc(x.gegeven)}</td>` : `<td class="niets">–</td>`).join("")}
+          ${s.map((x) => x.goed ? `<td class="goed">✓${x.spelling ? `<br><span style="font-weight:400;font-size:13px">${esc(x.gegeven)}</span>` : ""}</td>` : x.ingevuld ? `<td class="fout">${esc(x.gegeven)}</td>` : `<td class="niets">–</td>`).join("")}
           <td>${actief ? `<button class="x" data-vrij="${esc(l)}" title="Wist de antwoorden van deze letter, zodat het kind opnieuw kan beginnen">vrijgeven</button>` : ""}</td></tr>`;
       }
       const status = actief ? `<span class="label">Staat klaar sinds ${esc(uur(kamer.info.gestart))}</span>`
@@ -355,11 +371,11 @@
         <div class="vlak">
           <p style="margin-top:0"><b>${klaar}</b> ingeleverd · <b>${bezig}</b> bezig · <b>${lijst.length - klaar - bezig}</b> niet begonnen</p>
           <div class="tabelvak"><table>
-            <thead><tr><th>Letter</th><th>Status</th><th>Score</th>${t.vragen.map((v, i) => `<th title="${esc(v.voor)} … ${esc(v.na)}">${i + 1}<span class="vraagkop">${esc(v.goed[0])}</span></th>`).join("")}<th></th></tr></thead>
+            <thead><tr><th>Letter</th><th>Status</th><th>Score</th>${t.vragen.map((v, i) => `<th title="${esc(v.nr ? `${v.soort === "hoofdstad" ? "Hoofdstad" : "Land"} ${v.nr}` : `${v.voor} … ${v.na}`)}">${v.nr ? esc(v.nr) : i + 1}<span class="vraagkop">${esc(v.goed[0])}</span></th>`).join("")}<th></th></tr></thead>
             <tbody>${rijen}</tbody>
             <tfoot><tr><td class="l">Goed</td><td colspan="2">van de ${klaar} ingeleverd</td>${telGoed.map((n) => `<td>${klaar ? Math.round(100 * n / klaar) + "%" : ""}</td>`).join("")}<td></td></tr></tfoot>
           </table></div>
-          <p class="zacht" style="font-size:14px;margin-bottom:0">Een rood vakje laat zien wat het kind invulde. Bovenaan elke kolom staat het goede antwoord. Hoofdletters en spaties tellen niet mee.</p>
+          <p class="zacht" style="font-size:14px;margin-bottom:0">Een rood vakje laat zien wat het kind invulde. Bovenaan elke kolom staat het goede antwoord. Hoofdletters en spaties tellen niet mee.${t.spellingVrij ? " Spelling telt ook niet mee: een ✓ met een woordje eronder is goed gerekend, met een spelfout (daar staat wat het kind typte)." : ""}</p>
         </div>`;
       $("download").onclick = () => download(t, kamer);
       if ($("pasAan")) $("pasAan").onclick = () => { keuze = { waar: "" }; location.hash = `r=${k}&kies=1`; };
@@ -520,7 +536,7 @@
         const d = ll[l];
         if (!d) { regels.push([l, "niet begonnen", ""].map(cel).join(";")); continue; }
         const s = score(t, d);
-        regels.push([l, d.ingeleverd ? "ingeleverd" : "niet ingeleverd", s.filter((x) => x.goed).length, ...s.map((x) => x.goed ? "goed" : (x.gegeven || ""))].map(cel).join(";"));
+        regels.push([l, d.ingeleverd ? "ingeleverd" : "niet ingeleverd", s.filter((x) => x.goed).length, ...s.map((x) => x.goed ? (x.spelling ? `goed (${x.gegeven})` : "goed") : (x.gegeven || ""))].map(cel).join(";"));
       }
       const a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob(["﻿" + regels.join("\r\n")], { type: "text/csv;charset=utf-8" }));
