@@ -51,6 +51,10 @@
         "wat": "Zes woorden: on of at? Denken, fluisteren, willekeurige beurt. Daarna een hele zin maken."
       },
       {
+        "fase": "Jullie: het agendakaartje",
+        "wat": "Voorbeeldkaartje op het bord: witte regels bezet, gele regels vrij, en een afspraak met een letter erbij."
+      },
+      {
         "fase": "Jullie: afsprakenjacht",
         "wat": "Met het agendakaartje vragen What are you going to do on … at …? Bezet: On … at … I am going to … Vrij: Nothing, I'm free! Allebei vrij: Let's meet! en elkaars letter opschrijven. Doel: drie afspraken."
       }
@@ -269,6 +273,53 @@
           "type": "vraag",
           "tekst": "**I am going to go swimming on Friday at quarter past four.**",
           "verborgen": true
+        }
+      ]
+    },
+    {
+      "achtergrond": "leeg",
+      "fase": "Jullie: je agendakaartje",
+      "lesdoelVerbergen": true,
+      "notitie": "Laat het kaartje zien voordat je ze uitdeelt. Witte regels: daar ben je bezet, je gaat iets doen. Gele regels: daar ben je vrij. Wie op een geel moment ook vrij is, maakt een afspraak met je. Dan schrijf je zijn letter op die regel, zoals hier bij Friday (7C). Tik de uitleg rechts één voor één aan. Vraag als controle: Wat ga ik doen on Wednesday at two o'clock? Wanneer kun je met mij afspreken?",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "My diary 📒"
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1.15fr",
+            "1fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"border:12px solid #2b7a4b;border-radius:22px;padding:10px 18px;background:#fff;font-size:26px;max-width:640px\"><div style=\"font-weight:800;font-size:34px;color:#1d4d31;margin-bottom:4px\">📒 My diary</div><table style=\"width:100%;border-collapse:collapse\"><tr style=\"background:#fff\"><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;width:42%\"><b>Monday</b><br><span style=\"font-size:22px;color:#444\">four o'clock</span></td><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;color:#222\">🚲 ride my bike</td></tr><tr style=\"background:#fff8e6\"><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;width:42%\"><b>Tuesday</b><br><span style=\"font-size:22px;color:#444\">half past three</span></td><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;color:#8a6a1a\">free ✏️ with: ______</td></tr><tr style=\"background:#fff\"><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;width:42%\"><b>Wednesday</b><br><span style=\"font-size:22px;color:#444\">two o'clock</span></td><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;color:#222\">⚽ play football</td></tr><tr style=\"background:#fff8e6\"><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;width:42%\"><b>Thursday</b><br><span style=\"font-size:22px;color:#444\">quarter past four</span></td><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;color:#8a6a1a\">free ✏️ with: ______</td></tr><tr style=\"background:#fff8e6\"><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;width:42%\"><b>Friday</b><br><span style=\"font-size:22px;color:#444\">five o'clock</span></td><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;color:#8a6a1a\">free ✏️ with: <b style=\"color:#c0532b;font-size:30px\">7C</b></td></tr><tr style=\"background:#fff\"><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;width:42%\"><b>Saturday</b><br><span style=\"font-size:22px;color:#444\">ten o'clock</span></td><td style=\"padding:8px 14px;border-top:2px solid #d7e3dc;color:#222\">🦁 go to the zoo</td></tr></table></div>"
+              }
+            ],
+            [
+              {
+                "type": "vraag",
+                "stijl": "font-size:28px",
+                "tekst": "**Witte regel:** daar ben je **bezet**. *On Wednesday at two o'clock I am going to play football.*",
+                "verborgen": true
+              },
+              {
+                "type": "vraag",
+                "stijl": "font-size:28px",
+                "tekst": "**Gele regel:** daar ben je **vrij**. *Nothing, I'm free!*",
+                "verborgen": true
+              },
+              {
+                "type": "vraag",
+                "stijl": "font-size:28px",
+                "tekst": "Is je maatje **ook vrij** op dat moment? *Let's meet!* Schrijf zijn **letter** op die regel. ✏️ Afspraak!",
+                "verborgen": true
+              }
+            ]
+          ]
         }
       ]
     },
