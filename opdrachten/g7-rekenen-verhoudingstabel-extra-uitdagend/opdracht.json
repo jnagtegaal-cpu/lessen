@@ -53,36 +53,6 @@
     },
     {
       "soort": "getal",
-      "a": "XSI4LjkiWw==",
-      "eenheid": "euro",
-      "tekst": "12,5 meter stof kost € 35. Hoeveel betaal je voor 3,5 meter van deze stof?"
-    },
-    {
-      "soort": "getal",
-      "a": "XSI1LjIyIls=",
-      "eenheid": "liter",
-      "tekst": "Een auto rijdt 16 kilometer op 1 liter benzine. Hoeveel liter benzine heeft de auto nodig voor 360 kilometer?"
-    },
-    {
-      "soort": "getal",
-      "a": "XSI1LjUyIls=",
-      "eenheid": "euro",
-      "tekst": "8 kilo mandarijnen kost € 13,60. Hoeveel betaal je voor 15 kilo?"
-    },
-    {
-      "soort": "getal",
-      "a": "XSI0LjUiWw==",
-      "eenheid": "euro",
-      "tekst": "1,2 kilo kaas kost € 14,40. Hoeveel betaal je voor 450 gram van deze kaas?"
-    },
-    {
-      "soort": "getal",
-      "a": "XSIwNTYxIls=",
-      "eenheid": "gram",
-      "tekst": "Voor 6 personen kook je 450 gram pasta. Hoeveel gram pasta kook je voor 22 personen?"
-    },
-    {
-      "soort": "getal",
       "a": "XSI1LjIxIls=",
       "eenheid": "minuten",
       "tekst": "Een kraan vult in 7,5 minuut een bak met 120 liter water. Hoeveel minuten duurt het om 200 liter water te tappen?"
@@ -92,24 +62,6 @@
       "a": "XSI0MSJb",
       "eenheid": "km",
       "tekst": "Sanne wandelt in drie kwartier 4,5 kilometer. Hoeveel kilometer wandelt ze in 2 uur en 20 minuten, als ze even snel blijft lopen?"
-    },
-    {
-      "soort": "getal",
-      "a": "XSI2Ils=",
-      "eenheid": "euro",
-      "tekst": "2,4 kilo gehakt kost € 9. Hoeveel betaal je voor 1,6 kilo gehakt?"
-    },
-    {
-      "soort": "getal",
-      "a": "XSI0MSJb",
-      "eenheid": "euro",
-      "tekst": "15 pakken sap kosten samen € 26,25. Hoeveel kosten 8 pakken sap?"
-    },
-    {
-      "soort": "getal",
-      "a": "XSIwNCJb",
-      "eenheid": "minuten",
-      "tekst": "Een printer print 175 bladzijden in 7 minuten. Hoeveel minuten doet hij over 1000 bladzijden?"
     },
     {
       "soort": "getal",
@@ -134,18 +86,6 @@
       "a": "XSIzIls=",
       "eenheid": "km",
       "tekst": "Op een kaart is 3,5 cm in het echt 875 meter. Hoeveel kilometer is 12 cm op deze kaart in het echt?"
-    },
-    {
-      "soort": "getal",
-      "a": "XSI2MyJb",
-      "eenheid": "minuten",
-      "tekst": "Een scooter rijdt 25 kilometer per uur. Hoeveel minuten doet hij over 15 kilometer?"
-    },
-    {
-      "soort": "getal",
-      "a": "XSI1LjQiWw==",
-      "eenheid": "euro",
-      "tekst": "Een fles van 0,6 liter frisdrank kost € 1,35. Hoeveel betaal je voor 2 liter van deze frisdrank?"
     },
     {
       "soort": "getal",
