@@ -6,7 +6,7 @@
   "soort": "sommen",
   "gemaakt": "2026-12-11",
   "opdracht": "Schrijf het getal als één breuk.",
-  "letOp": "Je schrijft een heel getal met een breuk als één breuk. Voorbeeld: 2 {1/6} = {13/6}. In 1 hele zitten 6 zesde, dus in 2 hele zitten 12 zesde. Plus 1 zesde is 13 zesde. Loop je vast? Teken het uit op papier, of tik op Laat het plaatje zien. Je mag een som ook overslaan en er later naar terug.",
+  "letOp": "Je schrijft een heel getal met een breuk als één breuk. Voorbeeld: 2 {1/6} = {13/6}. In 1 hele zitten 6 zesde, dus in 2 hele zitten 12 zesde. Plus 1 zesde is 13 zesde. Loop je vast? Teken het uit op papier, of tik bij de eerste sommen op Laat het plaatje zien. Je mag een som ook overslaan en er later naar terug.",
   "blad": false,
   "vragen": [
     {
@@ -46,121 +46,66 @@
       "soort": "breuk",
       "tekst": "Schrijf als één breuk: 2 {2/3}",
       "tip": "Loop je vast? Teken het uit. Hoeveel stukjes zitten er in één hele?",
-      "tekening": {
-        "heel": 2,
-        "teller": 2,
-        "noemer": 3
-      },
       "a": "XSIzLzgiWw=="
     },
     {
       "soort": "breuk",
       "tekst": "Schrijf als één breuk: 4 {1/2}",
       "tip": "Loop je vast? Teken het uit. Hoeveel stukjes zitten er in één hele?",
-      "tekening": {
-        "heel": 4,
-        "teller": 1,
-        "noemer": 2
-      },
       "a": "XSIyLzkiWw=="
     },
     {
       "soort": "breuk",
       "tekst": "Schrijf als één breuk: 3 {5/8}",
       "tip": "Loop je vast? Teken het uit. Hoeveel stukjes zitten er in één hele?",
-      "tekening": {
-        "heel": 3,
-        "teller": 5,
-        "noemer": 8
-      },
       "a": "XSI4LzkyIls="
     },
     {
       "soort": "breuk",
       "tekst": "Schrijf als één breuk: 5 {3/4}",
       "tip": "Loop je vast? Teken het uit. Hoeveel stukjes zitten er in één hele?",
-      "tekening": {
-        "heel": 5,
-        "teller": 3,
-        "noemer": 4
-      },
       "a": "XSI0LzMyIls="
     },
     {
       "soort": "breuk",
       "tekst": "Schrijf als één breuk: 6 {2/7}",
       "tip": "Loop je vast? Teken het uit. Hoeveel stukjes zitten er in één hele?",
-      "tekening": {
-        "heel": 6,
-        "teller": 2,
-        "noemer": 7
-      },
       "a": "XSI3LzQ0Ils="
     },
     {
       "soort": "breuk",
       "tekst": "Schrijf als één breuk: 7 {4/9}",
       "tip": "Loop je vast? Teken het uit. Hoeveel stukjes zitten er in één hele?",
-      "tekening": {
-        "heel": 7,
-        "teller": 4,
-        "noemer": 9
-      },
       "a": "XSI5Lzc2Ils="
     },
     {
       "soort": "breuk",
       "tekst": "Schrijf als één breuk: 8 {3/10}",
       "tip": "Loop je vast? Teken het uit. Hoeveel stukjes zitten er in één hele?",
-      "tekening": {
-        "heel": 8,
-        "teller": 3,
-        "noemer": 10
-      },
       "a": "XSIwMS8zOCJb"
     },
     {
       "soort": "breuk",
       "tekst": "Schrijf als één breuk: 9 {5/6}",
       "tip": "Loop je vast? Teken het uit. Hoeveel stukjes zitten er in één hele?",
-      "tekening": {
-        "heel": 9,
-        "teller": 5,
-        "noemer": 6
-      },
       "a": "XSI2Lzk1Ils="
     },
     {
       "soort": "breuk",
       "tekst": "Schrijf als één breuk: 12 {7/8}",
       "tip": "Loop je vast? Teken het uit. Hoeveel stukjes zitten er in één hele?",
-      "tekening": {
-        "heel": 12,
-        "teller": 7,
-        "noemer": 8
-      },
       "a": "XSI4LzMwMSJb"
     },
     {
       "soort": "breuk",
       "tekst": "Schrijf als één breuk: 15 {2/3}",
       "tip": "Loop je vast? Teken het uit. Hoeveel stukjes zitten er in één hele?",
-      "tekening": {
-        "heel": 15,
-        "teller": 2,
-        "noemer": 3
-      },
       "a": "XSIzLzc0Ils="
     },
     {
       "soort": "breuk",
       "tekst": "Schrijf als één breuk: 10 {11/12}",
       "tip": "Loop je vast? Teken het uit. Hoeveel stukjes zitten er in één hele?",
-      "tekening": {
-        "heel": 10,
-        "teller": 11,
-        "noemer": 12
-      },
       "a": "XSIyMS8xMzEiWw=="
     }
   ]
