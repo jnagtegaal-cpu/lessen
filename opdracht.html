@@ -96,6 +96,11 @@
     .somnr { text-align: center; font-size: 64px; font-weight: 700; color: var(--kop); line-height: 1; margin: 6px 0 2px; }
     .somuitleg { text-align: center; color: var(--zacht); margin: 0 0 16px; }
     .somtekst { font-size: 22px; line-height: 1.6; margin: 10px 0 14px; }
+    .hulp { text-align: center; margin: 0 0 14px; }
+    .hulp .tip { color: var(--zacht); font-size: 17px; margin: 0 0 8px; }
+    .hulp .knop { font-size: 17px; padding: 8px 16px; }
+    .tekening { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 10px 0 4px; }
+    .tekening svg { width: 64px; height: 64px; }
     .vtabel { border-collapse: collapse; margin: 6px auto 16px; font-size: 20px; }
     .vtabel td { padding: 6px 10px; text-align: center; min-width: 54px; border-left: 2px solid #c9a3ad; }
     .vtabel td:first-child { text-align: right; border-left: none; border-right: 3px solid #c4284a; min-width: 0; color: #333; }
@@ -541,10 +546,29 @@
     }
     // Somtekst: {3/5} wordt een breuk boven elkaar.
     const somTekst = (t) => esc(t).replace(/\{(\d+)\/(\d+)\}/g, '<span class="bk"><span>$1</span><span>$2</span></span>');
+    // Breukentekening: "tekening": { "heel": 2, "teller": 1, "noemer": 6 } wordt 2 hele cirkels en 1 cirkel met 1 van de 6 stukjes gekleurd.
+    function cirkel(gekleurd, n) {
+      const r = 30, c = 32;
+      let s = "";
+      if (n === 1) s = `<circle cx="${c}" cy="${c}" r="${r}" fill="${gekleurd ? "#f2a33a" : "#fff"}" stroke="#7a5a00" stroke-width="2"/>`;
+      else for (let k = 0; k < n; k++) {
+        const a1 = (k / n) * 2 * Math.PI - Math.PI / 2, a2 = ((k + 1) / n) * 2 * Math.PI - Math.PI / 2;
+        const x1 = c + r * Math.cos(a1), y1 = c + r * Math.sin(a1), x2 = c + r * Math.cos(a2), y2 = c + r * Math.sin(a2);
+        s += `<path d="M${c},${c} L${x1.toFixed(2)},${y1.toFixed(2)} A${r},${r} 0 ${1 / n > .5 ? 1 : 0} 1 ${x2.toFixed(2)},${y2.toFixed(2)} Z" fill="${k < gekleurd ? "#f2a33a" : "#fff"}" stroke="#7a5a00" stroke-width="2" stroke-linejoin="round"/>`;
+      }
+      return `<svg viewBox="0 0 64 64" aria-hidden="true">${s}</svg>`;
+    }
+    function tekening(t) {
+      const n = Math.max(1, Math.min(24, +t.noemer || 1)), heel = Math.max(0, Math.min(30, +t.heel || 0)), teller = Math.max(0, Math.min(n, +t.teller || 0));
+      let s = "";
+      for (let k = 0; k < heel; k++) s += cirkel(n, n);
+      if (teller) s += cirkel(teller, n);
+      return `<div class="tekening">${s}</div>`;
+    }
     function tekenLetOp(el) {
       $("sub").textContent = toets.opdracht || "";
       el.innerHTML = `<div class="kopregel"><span class="wie">${esc(ik)}</span><span class="teller">${Object.keys(goedSet).length} van ${toets.vragen.length} goed</span></div>
-        <div class="letop"><p style="margin:0 0 8px"><b>Let op!</b></p><p style="margin:0">${esc(toets.letOp || "")}</p></div>
+        <div class="letop"><p style="margin:0 0 8px"><b>Let op!</b></p><p style="margin:0">${somTekst(toets.letOp || "")}</p></div>
         <button class="knop breed" id="begin">${Object.keys(goedSet).length ? "Verder" : "Begin"}</button>`;
       $("begin").onclick = () => { fase = "som"; teken(); };
     }
@@ -568,6 +592,7 @@
         <div class="somnr">${esc(toets.label || "Som")} ${somNu + 1}</div>
         ${v.tekst ? `<p class="somtekst">${somTekst(v.tekst)}</p>` : ""}
         ${v.tabel ? `<table class="vtabel">${v.tabel.map((rij) => `<tr>${rij.map((c, k) => k > 0 && (c === "" || c == null) ? `<td class="leeg"><span></span></td>` : `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</table>` : ""}
+        ${v.tip || v.tekening ? `<div class="hulp">${v.tip ? `<p class="tip">💡 ${somTekst(v.tip)}</p>` : ""}${v.tekening ? `<button class="knop licht" id="toonplaatje" aria-expanded="false">Laat het plaatje zien</button><div id="plaatje" hidden>${tekening(v.tekening)}</div>` : ""}</div>` : ""}
         <p class="somuitleg">${v.soort === "keuze" ? "Tik op het goede antwoord." : v.soort === "breuk" ? "Vul de breuk in." : v.soort === "zin" ? "Schrijf het werkwoord in de goede vorm op de lijn." : "Vul je antwoord in."}</p>
         ${veld}
         <div class="terugmelding${pogingen ? " fout" : ""}" id="terugmelding">${pogingen ? "Nog niet goed. Probeer het nog een keer." : ""}</div>
@@ -580,6 +605,10 @@
           : `<button class="sombol${overgeslagen["v" + i] ? " over" : ""}${i === somNu ? " hier" : ""}" data-som="${i}" title="Naar som ${i + 1}">${i + 1}</button>`).join("")}</div>
         ${kanOverslaan ? `<p class="midden" style="font-size:15px;color:var(--zacht);margin:8px 0 0">Tik op een nummer om naar een andere ${esc((toets.label || "som").toLowerCase())} te gaan.</p>` : ""}
         <div class="opslag" id="opslag"></div>`;
+      if ($("toonplaatje")) $("toonplaatje").onclick = () => {
+        const p = $("plaatje"), open = p.hidden;
+        p.hidden = !open; $("toonplaatje").textContent = open ? "Verberg het plaatje" : "Laat het plaatje zien"; $("toonplaatje").setAttribute("aria-expanded", open);
+      };
       el.querySelectorAll("[data-o]").forEach((b) => b.onclick = () => {
         somKeuze = b.dataset.o; el.querySelectorAll("[data-o]").forEach((x) => x.setAttribute("aria-pressed", x === b));
       });

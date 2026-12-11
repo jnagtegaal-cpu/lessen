@@ -265,4 +265,6 @@ Leerlingen maken een opdracht op hun eigen apparaat. De leerkracht ziet de resul
 
 **Verhoudingstabel in een som:** geef een vraag `"tabel": [["aantal", "6", "1", "5"], ["prijs in €", "12", "", ""]]` (per rij eerst het label, daarna de vakjes; een leeg vakje is `""`). Onder de somtekst verschijnt dan een verhoudingstabel met grijze lege vakjes, bijvoorbeeld om over te schrijven. Voorbeeld: `g7-rekenen-verhoudingstabel-oefenen`.
 
+**Tip en plaatje bij een som:** geef een vraag `"tip": "Loop je vast? Teken het uit."` (staat altijd onder de som, `{3/5}` wordt een breuk) en/of `"tekening": { "heel": 2, "teller": 1, "noemer": 6 }`. Met een tekening krijgt het kind de knop **Laat het plaatje zien**: dan verschijnen cirkels in stukjes (hier 2 hele cirkels en een cirkel met 1 van de 6 stukjes gekleurd). Het plaatje staat standaard verborgen. Ook `letOp` mag `{3/5}`-breuken bevatten. Voorbeeld: `g8-rekenen-gemengd-getal-naar-breuk`.
+
 `a` is de lijst met goede antwoorden, gecodeerd zodat leerlingen ze niet zomaar kunnen lezen: `base64(omgekeerde UTF-8-bytes van JSON)`. In Python: `base64.b64encode(json.dumps(["antwoordt"]).encode()[::-1]).decode()`. Bij het nakijken tellen hoofdletters en extra spaties niet mee.

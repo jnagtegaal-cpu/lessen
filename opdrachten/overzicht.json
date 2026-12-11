@@ -97,6 +97,15 @@
       "vragen": 10,
       "vak": "Rekenen",
       "soort": "sommen"
+    },
+    {
+      "id": "g8-rekenen-gemengd-getal-naar-breuk",
+      "titel": "Gemengde getallen schrijven als breuk",
+      "groep": "8",
+      "gemaakt": "2026-12-11",
+      "vragen": 14,
+      "vak": "Rekenen",
+      "soort": "sommen"
     }
   ]
 }
