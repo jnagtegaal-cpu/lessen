@@ -6,7 +6,8 @@
     "Taal",
     "Wetenswaardig",
     "Engels",
-    "Weektaak"
+    "Weektaak",
+    "Topo"
   ],
   "opdrachten": [
     {
@@ -106,6 +107,15 @@
       "vragen": 14,
       "vak": "Rekenen",
       "soort": "sommen"
+    },
+    {
+      "id": "g7-8-topo-zuid-europa",
+      "titel": "Topografie Zuid-Europa",
+      "groep": "7-8",
+      "gemaakt": "2026-12-11",
+      "vragen": 23,
+      "vak": "Topo",
+      "soort": "topo"
     }
   ]
 }

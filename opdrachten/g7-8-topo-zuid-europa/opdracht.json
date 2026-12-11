@@ -1,0 +1,128 @@
+{
+  "id": "g7-8-topo-zuid-europa",
+  "titel": "Topografie Zuid-Europa",
+  "vak": "Topo",
+  "groep": "7-8",
+  "gemaakt": "2026-12-11",
+  "soort": "topo",
+  "kaart": "kaart.svg",
+  "spellingVrij": true,
+  "opdracht": "Schrijf de naam van het land of de hoofdstad op. Spelling telt niet mee.",
+  "vragen": [
+    {
+      "nr": "1",
+      "soort": "land",
+      "a": "XSJlaWxhdEkiICwiq8NpbGF0SSJb"
+    },
+    {
+      "nr": "2",
+      "soort": "land",
+      "a": "XSJ0YWF0c25hYWNpdGFWIiAsIm5hYWNpdGFWIiAsImRhdHNuYWFjaXRhViJb"
+    },
+    {
+      "nr": "3",
+      "soort": "land",
+      "a": "XSKrw2luZXZvbFMiWw=="
+    },
+    {
+      "nr": "4",
+      "soort": "land",
+      "a": "XSKrw2l0YW9ySyJb"
+    },
+    {
+      "nr": "5",
+      "soort": "land",
+      "a": "XSKrw2luc29CIiAsImFuaXZvZ2V6cmVILavDaW5zb0IiICwiYW5pdm9nZXpyZUggbmUgq8NpbnNvQiJb"
+    },
+    {
+      "nr": "6",
+      "soort": "land",
+      "a": "XSKrw2l2cmVTIls="
+    },
+    {
+      "nr": "7",
+      "soort": "land",
+      "a": "XSJvcmdlbmV0bm9NIls="
+    },
+    {
+      "nr": "8",
+      "soort": "land",
+      "a": "XSJvdm9zb0siWw=="
+    },
+    {
+      "nr": "9",
+      "soort": "land",
+      "a": "XSKrw2luYWJsQSJb"
+    },
+    {
+      "nr": "10",
+      "soort": "land",
+      "a": "XSKrw2lub2RlY2FNIiAsIqvDaW5vZGVjYU0tZHJvb04iWw=="
+    },
+    {
+      "nr": "11",
+      "soort": "land",
+      "a": "XSJkbmFsbmVrZWlyRyJb"
+    },
+    {
+      "nr": "12",
+      "soort": "land",
+      "a": "XSJlamlrcnVUIls="
+    },
+    {
+      "nr": "A",
+      "soort": "hoofdstad",
+      "a": "XSJhbW9SIiAsImVtb1IiWw=="
+    },
+    {
+      "nr": "B",
+      "soort": "hoofdstad",
+      "a": "XSJhbmFqbGJ1akwiWw=="
+    },
+    {
+      "nr": "C",
+      "soort": "hoofdstad",
+      "a": "XSJiZXJnYVoiWw=="
+    },
+    {
+      "nr": "D",
+      "soort": "hoofdstad",
+      "a": "XSJvdmVqYXJhUyJb"
+    },
+    {
+      "nr": "E",
+      "soort": "hoofdstad",
+      "a": "XSJkYXJnb2VCIiAsImVkYXJnbGVCIiAsIm9kYXJnbGVCIls="
+    },
+    {
+      "nr": "F",
+      "soort": "hoofdstad",
+      "a": "XSJhY2lyb2dkb1AiWw=="
+    },
+    {
+      "nr": "G",
+      "soort": "hoofdstad",
+      "a": "XSJhbml0aHNpclAiICwiYW5pdKHFaXJQIiAsImFuaXRzaXJQIls="
+    },
+    {
+      "nr": "H",
+      "soort": "hoofdstad",
+      "a": "XSKpw25hcmlUIiAsImFuYXJpVCJb"
+    },
+    {
+      "nr": "I",
+      "soort": "hoofdstad",
+      "a": "XSJlanBva1MiWw=="
+    },
+    {
+      "nr": "J",
+      "soort": "hoofdstad",
+      "a": "XSJzbmVodEEiICwiYW5laHRBIiAsImVuZWh0QSJb"
+    },
+    {
+      "nr": "K",
+      "soort": "hoofdstad",
+      "a": "XSJhcmFrbkEiWw=="
+    }
+  ]
+}

@@ -165,6 +165,7 @@
     const isWoorden = () => toets && toets.soort === "woorden";
     const isSommen = () => toets && toets.soort === "sommen";
     const isDictee = () => toets && toets.soort === "dictee";
+    const isTopo = () => toets && toets.soort === "topo";
     let goedSet = {}, overgeslagen = {}, somNu = 0, somKeuze = null;   // bij soort "sommen"
 
     const meld = (tekst, fout) => `<p class="melding${fout ? " fout" : ""}">${esc(tekst)}</p>`;
@@ -285,6 +286,7 @@
       try {
         toets = await laadJson(`opdrachten/${encodeURIComponent(rondes[k].toets)}/opdracht.json`);
         if (isWoorden()) woordenLijst = toets.woorden.map((w) => ({ plaatje: w.plaatje, woord: ontcijfer(w.a)[0] }));
+        if (isTopo()) { const r = await fetch(`opdrachten/${encodeURIComponent(rondes[k].toets)}/${toets.kaart}`, { cache: "no-store" }); if (!r.ok) throw new Error("kaart"); toets.kaartSvg = await r.text(); }
       } catch { $("inhoud").innerHTML = meld("De opdracht kon niet geladen worden. Herlaad de pagina.", true); return; }
       let eerste = true;
       stopKamer = Live.luister(k, "", (w) => {
@@ -374,8 +376,38 @@
         teken();
     }
 
+    // ---------- Topografie: een kaart met nummers (landen) en letters (steden); het kind typt de naam ----------
+    const topoVraag = (v) => v.soort === "hoofdstad" ? `Welke hoofdstad is letter <b>${esc(v.nr)}</b>?` : v.soort === "stad" ? `Welke stad is letter <b>${esc(v.nr)}</b>?` : `Welk land is nummer <b>${esc(v.nr)}</b>?`;
+    const topoKort = (v) => `${v.soort === "hoofdstad" ? "Hoofdstad" : v.soort === "stad" ? "Stad" : "Land"} ${esc(v.nr)}`;
+    function tekenTopo(el) {
+      const v = toets.vragen[nu], n = toets.vragen.length;
+      $("sub").textContent = toets.opdracht || "";
+      el.innerHTML = `
+        <div class="kopregel"><span class="wie">${esc(ik)}</span><span class="teller">Vraag ${nu + 1} van ${n}</span></div>
+        <style>.topokaart svg{width:100%;height:auto;display:block;border-radius:12px;border:2px solid #cfe0d6}
+          .topokaart .vak[data-nr="${esc(v.nr)}"] circle:first-child,.topokaart .vak[data-nr="${esc(v.nr)}"] rect{fill:#ffe14d;stroke:#1d2b24;stroke-width:4}
+          .topokaart .vak[data-nr="${esc(v.nr)}"] text{fill:#1d2b24}
+          .topokaart .vak[data-nr="${esc(v.nr)}"]{transform-box:fill-box;transform-origin:center;transform:scale(1.45)}</style>
+        <div class="topokaart">${toets.kaartSvg}</div>
+        <div class="zin" style="margin-top:14px">${topoVraag(v)}<br><input id="veld" type="text" style="width:12em" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Naam" value="${esc(antwoorden[nu])}"></div>
+        <div class="rij">
+          <button class="knop licht" id="terug"${nu === 0 ? " disabled" : ""}>← Vorige</button>
+          <button class="knop" id="verder">${nu === n - 1 ? "Klaar" : "Volgende →"}</button>
+        </div>
+        <div class="bolletjes">${toets.vragen.map((w, i) => `<button class="bol${antwoorden[i].trim() ? " ingevuld" : ""}${i === nu ? " hier" : ""}" data-i="${i}">${esc(w.nr)}</button>`).join("")}</div>
+        <div class="opslag" id="opslag"></div>`;
+      const veld = $("veld");
+      veld.oninput = () => { antwoorden[nu] = veld.value; bewaar(); el.querySelector(`.bol[data-i="${nu}"]`).classList.toggle("ingevuld", !!veld.value.trim()); };
+      veld.onkeydown = (e) => { if (e.key === "Enter") { e.preventDefault(); $("verder").click(); } };
+      $("terug").onclick = () => { nu--; teken(); };
+      $("verder").onclick = () => { if (nu < n - 1) nu++; else fase = "overzicht"; teken(); };
+      el.querySelectorAll(".bol").forEach((b) => b.onclick = () => { nu = +b.dataset.i; teken(); });
+      if (window.matchMedia("(pointer: fine)").matches) veld.focus();
+    }
+
     function tekenVraag(el) {
       if (isDictee()) return tekenDictee(el);
+      if (isTopo()) return tekenTopo(el);
       const v = toets.vragen[nu];
       $("sub").textContent = toets.opdracht || "";
       el.innerHTML = `
@@ -422,13 +454,15 @@
 
     function tekenOverzicht(el) {
       const leeg = antwoorden.filter((a) => !a.trim()).length;
-      $("sub").textContent = "Kijk je antwoorden nog één keer na. Tik op een zin om hem te veranderen.";
+      $("sub").textContent = isTopo() ? "Kijk je antwoorden nog één keer na. Tik op een antwoord om het te veranderen." : "Kijk je antwoorden nog één keer na. Tik op een zin om hem te veranderen.";
       el.innerHTML = `
         <div class="kopregel"><span class="wie">${esc(ik)}</span><span class="teller">${toets.vragen.length - leeg} van ${toets.vragen.length} ingevuld</span></div>
-        <ul class="overzicht">${toets.vragen.map((v, i) => isDictee()
+        <ul class="overzicht">${toets.vragen.map((v, i) => isTopo()
+          ? `<li data-i="${i}"><span class="nr" style="min-width:7.5em">${topoKort(v)}:</span><span>${antwoorden[i].trim() ? `<b>${esc(antwoorden[i].trim())}</b>` : `<span class="leeg">……</span>`}</span></li>`
+          : isDictee()
           ? `<li data-i="${i}"><span class="nr">${i + 1}.</span><span>${antwoorden[i].trim() ? esc(antwoorden[i].trim()) : `<span class="leeg">……</span>`}</span></li>`
           : `<li data-i="${i}"><span class="nr">${i + 1}.</span><span>${esc(v.voor)} ${antwoorden[i].trim() ? `<b>${esc(antwoorden[i].trim())}</b>` : `<span class="leeg">……</span>`} ${esc(v.na)}</span></li>`).join("")}</ul>
-        ${leeg ? meld(`Je hebt nog ${leeg} ${leeg === 1 ? "zin" : "zinnen"} niet ingevuld.`, true) : ""}
+        ${leeg ? meld(`Je hebt nog ${leeg} ${isTopo() ? (leeg === 1 ? "vraag" : "vragen") : leeg === 1 ? "zin" : "zinnen"} niet ingevuld.`, true) : ""}
         <div class="rij"><button class="knop licht" id="terug">← Terug</button><button class="knop" id="inleveren">Inleveren</button></div>
         <div class="opslag" id="opslag"></div>`;
       el.querySelectorAll(".overzicht li").forEach((li) => li.onclick = () => { nu = +li.dataset.i; fase = "vraag"; teken(); });
