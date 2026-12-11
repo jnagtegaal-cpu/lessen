@@ -234,6 +234,30 @@
       "gemaakt": "2026-12-11"
     },
     {
+      "id": "g7-8-kerst-kijkstal-beloofde-koning",
+      "titel": "Kijkstal: De beloofde Koning komt",
+      "groep": "7-8",
+      "vak": "Handvaardigheid",
+      "onderwerp": "Kerst",
+      "duur": 60,
+      "samenvatting": "Kerstknutsel: een kijkstal in vier lagen (stal, kribbe, Bethlehem, lucht met ster) met een lege kribbe en een kroon.",
+      "trefwoorden": [
+        "kerst",
+        "advent",
+        "knutselen",
+        "kijkstal",
+        "Bethlehem",
+        "Micha 5:1"
+      ],
+      "gemaakt": "2026-12-11",
+      "bijlagen": [
+        {
+          "titel": "Bouwplaten en uitleg",
+          "bestand": "bouwplaten.pdf"
+        }
+      ]
+    },
+    {
       "id": "g7-8-rekenen-boterhammenvraag",
       "titel": "Denktaak (BTC): de boterhammenvraag",
       "groep": "7-8",

@@ -1,0 +1,213 @@
+{
+ "id": "g7-8-kerst-kijkstal-beloofde-koning",
+ "titel": "Kijkstal: De beloofde Koning komt",
+ "groep": "7-8",
+ "vak": "Handvaardigheid",
+ "onderwerp": "Kerst",
+ "duur": 60,
+ "samenvatting": "Kerstknutsel: een kijkstal in vier lagen (stal, kribbe, Bethlehem, lucht met ster) met een lege kribbe en een kroon.",
+ "trefwoorden": [
+  "kerst",
+  "advent",
+  "knutselen",
+  "kijkstal",
+  "Bethlehem",
+  "Micha 5:1"
+ ],
+ "gemaakt": "2026-12-11",
+ "bijlagen": [
+  {
+   "titel": "Bouwplaten en uitleg",
+   "bestand": "bouwplaten.pdf"
+  }
+ ],
+ "schermen": [
+  {
+   "fase": "Start",
+   "uitlijning": "midden",
+   "blokken": [
+    {
+     "type": "kop",
+     "tekst": "De beloofde Koning komt"
+    },
+    {
+     "type": "html",
+     "html": "<svg viewBox=\"-3 -3 156 136\" style=\"width:760px;display:block;margin:0 auto\"><g><path d=\"M150.00,130.00 L150.00,0.00 L0.00,0.00 L0.00,130.00Z\" fill=\"#f7cf4a\"/><path d=\"M75.00,19.00 L79.00,35.00 L89.00,39.00 L79.00,43.00 L75.00,62.00 L71.00,43.00 L61.00,39.00 L71.00,35.00Z\" fill=\"#fffdf0\" stroke=\"#e0a91c\" stroke-width=\".4\"/></g><g style=\"filter:drop-shadow(0 .8mm 1mm rgba(0,0,0,.4))\"><path d=\"M150.00,130.00 L150.00,70.00 L137.00,70.00 L137.00,58.00 L123.00,58.00 L123.00,74.00 L111.00,74.00 L111.00,64.00 L97.00,64.00 L97.00,78.00 L79.00,78.00 L79.00,72.00 L65.00,72.00 L65.00,80.00 L55.00,80.00 L55.00,66.00 L50.00,59.00 L43.00,56.00 L36.00,59.00 L31.00,66.00 L31.00,76.00 L21.00,76.00 L21.00,54.00 L9.00,54.00 L9.00,68.00 L0.00,68.00 L0.00,130.00Z\" fill=\"#ee8a3c\" fill-rule=\"evenodd\"/></g><rect x=\"127\" y=\"63\" width=\"3.5\" height=\"5\" fill=\"#ffe58a\"/><rect x=\"102\" y=\"69\" width=\"3.5\" height=\"5\" fill=\"#ffe58a\"/><rect x=\"45\" y=\"65\" width=\"3.5\" height=\"5\" fill=\"#ffe58a\"/><rect x=\"15\" y=\"61\" width=\"3.5\" height=\"5\" fill=\"#ffe58a\"/><g style=\"filter:drop-shadow(0 .8mm 1mm rgba(0,0,0,.4))\"><path d=\"M150.00,130.00 L150.00,80.00 L133.00,80.00 L133.00,90.00 L115.00,90.00 L115.00,102.00 L90.00,102.00 L80.00,95.00 L91.00,89.00 L99.00,76.00 L92.00,78.00 L87.00,73.00 L81.00,78.00 L75.00,73.00 L69.00,78.00 L63.00,73.00 L58.00,78.00 L51.00,76.00 L59.00,89.00 L70.00,95.00 L60.00,102.00 L35.00,102.00 L35.00,90.00 L17.00,90.00 L17.00,80.00 L0.00,80.00 L0.00,130.00Z\" fill=\"#8d4a86\" fill-rule=\"evenodd\"/></g><path d=\"M60.00,84.00 L90.00,84.00 L92.00,67.00 L83.00,75.00 L75.00,64.00 L67.00,75.00 L58.00,67.00Z\" fill=\"#f7cf4a\" stroke=\"#b98510\" stroke-width=\".4\"/><g style=\"filter:drop-shadow(0 .8mm 1mm rgba(0,0,0,.4))\"><path d=\"M75.00,0.00 L150.00,60.00 L150.00,130.00 L0.00,130.00 L0.00,60.00ZM75.00,17.00 L136.00,66.00 L136.00,102.00 L14.00,102.00 L14.00,66.00Z\" fill=\"#2f5d9b\" fill-rule=\"evenodd\"/></g><text x=\"75\" y=\"119\" font-size=\"9\" fill=\"#fff\" text-anchor=\"middle\" font-weight=\"700\">De beloofde Koning komt</text></svg>"
+    },
+    {
+     "type": "tekst",
+     "tekst": "De kribbe is nog leeg: we wachten op Jezus. De kroon laat zien wie er komt, de ster wijst de plek aan.",
+     "stijl": "text-align:center"
+    }
+   ]
+  },
+  {
+   "fase": "Wat heb je nodig?",
+   "blokken": [
+    {
+     "type": "kop",
+     "tekst": "Wat heb je nodig?"
+    },
+    {
+     "type": "kolommen",
+     "verhouding": [
+      "1fr",
+      "1fr"
+     ],
+     "kolommen": [
+      [
+       {
+        "type": "subkop",
+        "tekst": "Vier bouwplaten"
+       },
+       {
+        "type": "html",
+        "html": "<div style='display:flex;align-items:center;gap:22px;font-size:40px;margin:10px 0'><span style='width:70px;height:50px;border-radius:8px;background:#2f5d9b;box-shadow:0 2px 6px rgba(0,0,0,.25)'></span>1 · stal — blauw</div><div style='display:flex;align-items:center;gap:22px;font-size:40px;margin:10px 0'><span style='width:70px;height:50px;border-radius:8px;background:#8d4a86;box-shadow:0 2px 6px rgba(0,0,0,.25)'></span>2 · kribbe — paars</div><div style='display:flex;align-items:center;gap:22px;font-size:40px;margin:10px 0'><span style='width:70px;height:50px;border-radius:8px;background:#ee8a3c;box-shadow:0 2px 6px rgba(0,0,0,.25)'></span>3 · Bethlehem — oranje</div><div style='display:flex;align-items:center;gap:22px;font-size:40px;margin:10px 0'><span style='width:70px;height:50px;border-radius:8px;background:#f7cf4a;box-shadow:0 2px 6px rgba(0,0,0,.25)'></span>4 · lucht en kroon — geel</div>"
+       }
+      ],
+      [
+       {
+        "type": "subkop",
+        "tekst": "Gereedschap"
+       },
+       {
+        "type": "lijst",
+        "items": [
+         "schaar",
+         "lijmstift",
+         "liniaal",
+         "wit potlood of gelpen"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "fase": "Lijnen",
+   "uitlijning": "midden",
+   "blokken": [
+    {
+     "type": "kop",
+     "tekst": "Knippen of vouwen?"
+    },
+    {
+     "type": "html",
+     "html": "<svg viewBox=\"0 0 760 170\" style=\"width:900px;display:block;margin:10px auto\"><line x1=\"30\" y1=\"50\" x2=\"300\" y2=\"50\" stroke=\"#000\" stroke-width=\"5\"/><text x=\"330\" y=\"62\" font-size=\"38\">dichte lijn = <tspan font-weight=\"700\">knippen</tspan></text><line x1=\"30\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"#000\" stroke-width=\"5\" stroke-dasharray=\"22 14\"/><text x=\"330\" y=\"142\" font-size=\"38\">streepjeslijn = <tspan font-weight=\"700\">vouwen</tspan></text></svg>"
+    },
+    {
+     "type": "vraag",
+     "tekst": "De kant met de lijnen wordt de **achterkant**."
+    }
+   ]
+  },
+  {
+   "fase": "Knippen",
+   "blokken": [
+    {
+     "type": "kop",
+     "tekst": "Knippen"
+    },
+    {
+     "type": "stappen",
+     "stapsgewijs": true,
+     "items": [
+      "**Stal (1) en lucht (4):** vouw ze eerst dubbel op de middellijn, met de lijnen aan de buitenkant. Knip door beide lagen tegelijk. Begin voor de opening en de ster bij de vouw.",
+      "**Kribbe (2), Bethlehem (3) en de kroon:** knip ze enkel uit."
+     ]
+    }
+   ]
+  },
+  {
+   "fase": "Versieren",
+   "blokken": [
+    {
+     "type": "kop",
+     "tekst": "Versieren"
+    },
+    {
+     "type": "stappen",
+     "stapsgewijs": true,
+     "items": [
+      "Vouw alles weer plat. Draai de lagen om, zodat je geen lijnen meer ziet.",
+      "**Versier nu de voorkanten.** Teken lichte ramen in Bethlehem, stro in de kribbe en planken op de stal. Schrijf onderaan op de stal: **De beloofde Koning komt**.",
+      "Plak de kroon op de voorkant van de kribbe. Hij mag boven de rand uitsteken."
+     ]
+    }
+   ]
+  },
+  {
+   "fase": "Vouwen en plakken",
+   "blokken": [
+    {
+     "type": "kop",
+     "tekst": "Vouwen en plakken"
+    },
+    {
+     "type": "stappen",
+     "stapsgewijs": true,
+     "items": [
+      "**Vouw de zijkanten** van laag 1, 2 en 3 twee keer naar achteren, langs een liniaal. Zo krijg je aan elke kant een hoekje.",
+      "**Plak van achter naar voren.** Doe lijm op de plakranden (op de kant zonder lijnen). Plak 3 op 4, dan 2 op 3, dan 1 op 2. Houd de onderkanten gelijk."
+     ]
+    },
+    {
+     "type": "subkop",
+     "tekst": "Zo ziet het er van boven uit:"
+    },
+    {
+     "type": "html",
+     "html": "<svg viewBox=\"15 4 195 62\" style=\"width:1150px;display:block;margin:2mm auto\"><line x1=\"20\" y1=\"8\" x2=\"170\" y2=\"8\" stroke=\"#d9a514\" stroke-width=\"2\"/><path d=\"M29,9.5 H20 V22 H170 V9.5 H161\" fill=\"none\" stroke=\"#ee8a3c\" stroke-width=\"2\"/><path d=\"M29,23.5 H20 V36 H170 V23.5 H161\" fill=\"none\" stroke=\"#8d4a86\" stroke-width=\"2\"/><path d=\"M29,37.5 H20 V50 H170 V37.5 H161\" fill=\"none\" stroke=\"#2f5d9b\" stroke-width=\"2\"/><text x=\"175\" y=\"9.3\" font-size=\"6\" text-anchor=\"start\" >4 lucht</text><text x=\"175\" y=\"23.3\" font-size=\"6\" text-anchor=\"start\" >3 Bethlehem</text><text x=\"175\" y=\"37.3\" font-size=\"6\" text-anchor=\"start\" >2 kribbe</text><text x=\"175\" y=\"51.3\" font-size=\"6\" text-anchor=\"start\" >1 stal</text><text x=\"95\" y=\"62\" font-size=\"6\" text-anchor=\"middle\" >voorkant: hier kijk je naar binnen</text></svg>"
+    }
+   ]
+  },
+  {
+   "fase": "Al klaar?",
+   "uitlijning": "midden",
+   "blokken": [
+    {
+     "type": "kop",
+     "tekst": "Al klaar?"
+    },
+    {
+     "type": "lijst",
+     "items": [
+      "Zoek Micha 5:1 op en schrijf de tekst op de achterkant.",
+      "Of prik kleine sterretjes in de lucht."
+     ]
+    }
+   ]
+  }
+ ],
+ "voorbereiding": {
+  "benodigdheden": [
+   "Bouwplaten: stal op blauw, kribbe op paars, Bethlehem op oranje, lucht en kroon op geel (twee per vel, doormidden gesneden)",
+   "Scharen, lijmstiften, linialen",
+   "Witte potloden of gelpennen",
+   "Eventueel een ledkaarsje achter de ster (geen echte kaars)"
+  ],
+  "verloop": [
+   {
+    "tijd": "0–5 min",
+    "fase": "Uitleg",
+    "wat": "Lijnen uitleggen en de stappen laten zien."
+   },
+   {
+    "tijd": "5–30 min",
+    "fase": "Knippen",
+    "wat": "Alle lagen en de kroon uitknippen."
+   },
+   {
+    "tijd": "30–45 min",
+    "fase": "Vouwen en plakken",
+    "wat": "Zijkanten vouwen en de lagen van achter naar voren plakken."
+   },
+   {
+    "tijd": "45–60 min",
+    "fase": "Afmaken",
+    "wat": "Tekst en versiering."
+   }
+  ]
+ }
+}
