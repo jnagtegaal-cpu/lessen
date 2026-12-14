@@ -291,6 +291,26 @@
       ]
     },
     {
+      "id": "g7-8-rekenen-breuk-naar-kommagetal-rekenmachine",
+      "titel": "Een breuk omzetten naar een kommagetal met de rekenmachine",
+      "groep": "7-8",
+      "vak": "Rekenen",
+      "onderwerp": "Breuken en kommagetallen",
+      "edi": true,
+      "samenvatting": "Vlotte vervolgles: een breuk is een deelsom (teller : noemer), uitrekenen met de rekenmachine en afronden op 3 cijfers achter de komma. Met helen.",
+      "trefwoorden": [
+        "breuk",
+        "kommagetal",
+        "deelsom",
+        "rekenmachine",
+        "afronden",
+        "3 cijfers achter de komma",
+        "gemengd getal",
+        "hoeveel van de 100"
+      ],
+      "gemaakt": "2026-12-14"
+    },
+    {
       "id": "g7-8-rekenen-breuken-even-groot",
       "titel": "Breuken die even groot zijn",
       "groep": "7-8",

@@ -1,0 +1,690 @@
+{
+  "id": "g7-8-rekenen-breuk-naar-kommagetal-rekenmachine",
+  "titel": "Een breuk omzetten naar een kommagetal met de rekenmachine",
+  "groep": "7-8",
+  "vak": "Rekenen",
+  "onderwerp": "Breuken en kommagetallen",
+  "edi": true,
+  "samenvatting": "Vlotte vervolgles: een breuk is een deelsom (teller : noemer), uitrekenen met de rekenmachine en afronden op 3 cijfers achter de komma. Met helen.",
+  "trefwoorden": [
+    "breuk",
+    "kommagetal",
+    "deelsom",
+    "rekenmachine",
+    "afronden",
+    "3 cijfers achter de komma",
+    "gemengd getal",
+    "hoeveel van de 100"
+  ],
+  "gemaakt": "2026-12-14",
+  "lesdoel": "Ik kan een breuk omzetten naar een kommagetal met de rekenmachine.",
+  "lesdoelInHoek": true,
+  "schermen": [
+    {
+      "fase": "Activeren voorkennis",
+      "achtergrond": "leeg",
+      "lesdoelVerbergen": true,
+      "notitie": "Herhaling van de vorige les: hoeveel is het van de 100? Op het wisbordje, dan omhoog. Antwoorden: 3/10 = 30/100 = 0,3 · 1/4 = 25/100 = 0,25 · 7/20 = 35/100 = 0,35 · 3/5 = 60/100 = 0,6.",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "Weet je het nog? Hoeveel van de 100?"
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1fr",
+            "1fr",
+            "1fr",
+            "1fr"
+          ],
+          "stijl": "margin-top:30px",
+          "kolommen": [
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:56px;font-weight:800;text-align:center\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:64px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">3</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">10</span></span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">30/100 = 0,3</div>",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:56px;font-weight:800;text-align:center\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:64px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">1</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">4</span></span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">25/100 = 0,25</div>",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:56px;font-weight:800;text-align:center\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:64px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">7</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">20</span></span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">35/100 = 0,35</div>",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:56px;font-weight:800;text-align:center\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:64px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">3</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">5</span></span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">60/100 = 0,6</div>",
+                "verborgen": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "vraag",
+          "tekst": "Probeer deze eens: **1/3**. Hoeveel van de 100 is dat?",
+          "verborgen": true,
+          "stijl": "margin-top:40px;text-align:center"
+        }
+      ]
+    },
+    {
+      "fase": "Activeren voorkennis",
+      "achtergrond": "leeg",
+      "lesdoelVerbergen": true,
+      "notitie": "Even terug naar afronden. Kijk naar het 4e cijfer achter de komma: 5 of meer → het 3e cijfer gaat één omhoog, 4 of minder → het blijft. Wisbordje, dan omhoog. Antwoorden: 0,333 · 0,667 · 0,143 · 0,571.",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "Rond af op 3 cijfers achter de komma"
+        },
+        {
+          "type": "stappen",
+          "items": [
+            "Zet een streepje na het **3e cijfer** achter de komma.",
+            "Kijk naar het cijfer **erna**: **5 of meer** → één omhoog. **4 of minder** → blijft."
+          ],
+          "stapsgewijs": true,
+          "stijl": "font-size:.8em"
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1fr",
+            "1fr",
+            "1fr",
+            "1fr"
+          ],
+          "stijl": "margin-top:20px",
+          "kolommen": [
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:48px;font-weight:800;text-align:center\">0,33333</div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">0,333</div>",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:48px;font-weight:800;text-align:center\">0,66666</div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">0,667</div>",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:48px;font-weight:800;text-align:center\">0,142857</div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">0,143</div>",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:48px;font-weight:800;text-align:center\">0,571428</div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">0,571</div>",
+                "verborgen": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Lesdoel",
+      "achtergrond": "leeg",
+      "uitlijning": "midden",
+      "lesdoelVerbergen": true,
+      "notitie": "Lesdoel voorlezen, klas leest mee.",
+      "blokken": [
+        {
+          "type": "html",
+          "html": "<div style=\"font-size:72px;line-height:1.25;text-align:center;font-weight:700\">Ik kan een <span style=\"color:#d9822b\">breuk</span><br><span style=\"color:#1f6fd1\">omzetten naar een kommagetal</span><br><span style=\"color:#2f9e63\">met de rekenmachine</span>.</div>"
+        }
+      ]
+    },
+    {
+      "fase": "Uitleg — begrip",
+      "achtergrond": "leeg",
+      "notitie": "Begrip: een breuk is hetzelfde als een deelsom. 3 pizza's eerlijk verdelen over 4 kinderen: ieder krijgt 3/4 pizza. Dat is 3 : 4. Tik dan de rekenmachine-uitkomst tevoorschijn: 0,75. En met de manier van vorige keer: 3/4 = 75/100 = 0,75. Hetzelfde getal! Breuk en kommagetal zijn twee manieren om hetzelfde getal op te schrijven.",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "Een breuk is een deelsom"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"text-align:center;font-size:34px;margin-top:6px\">🍕🍕🍕 verdelen over 4 kinderen 👧🧒👦🧑</div>"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"display:flex;justify-content:center;align-items:center;gap:30px;margin-top:30px;font-size:72px;font-weight:800\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:72px;font-weight:800;color:#d9822b\"><span style=\"padding:0 8px\">3</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">4</span></span><span>=</span><span style=\"color:#1f6fd1\">3 : 4</span></div>",
+          "verborgen": true
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"display:flex;justify-content:center;align-items:center;gap:30px;margin-top:20px;font-size:60px;font-weight:800\"><span>🧮</span><span style=\"color:#1f6fd1\">3 : 4</span><span>=</span><span style=\"color:#2f9e63\">0,75</span></div>",
+          "verborgen": true
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"text-align:center;margin-top:20px;font-size:36px\">Vorige keer: <span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:44px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">3</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">4</span></span> = <span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:44px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">75</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">100</span></span> = <b style=\"color:#2f9e63\">0,75</b> &nbsp;→&nbsp; <b>hetzelfde getal!</b></div>",
+          "verborgen": true
+        }
+      ]
+    },
+    {
+      "fase": "Uitleg — begrip",
+      "achtergrond": "leeg",
+      "notitie": "Laat ze bij elke breuk eerst de deelsom zeggen (teller : noemer, niet andersom!), dan op de rekenmachine. 1/2 = 1 : 2 = 0,5 · 2/5 = 2 : 5 = 0,4 · 1/3 = 1 : 3 = 0,3333… Bij 1/3 lukt 'hoeveel van de 100' niet: daarom de rekenmachine, en afronden op 3 cijfers: 0,333.",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "Breuk → deelsom → kommagetal"
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1fr",
+            "1fr",
+            "1fr"
+          ],
+          "stijl": "margin-top:30px",
+          "kolommen": [
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:56px;font-weight:800;text-align:center\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:68px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">1</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">2</span></span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:52px;font-weight:800;text-align:center\"><span style=\"color:#1f6fd1\">1 : 2</span></div>",
+                "verborgen": true
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">0,5</div>",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:56px;font-weight:800;text-align:center\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:68px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">2</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">5</span></span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:52px;font-weight:800;text-align:center\"><span style=\"color:#1f6fd1\">2 : 5</span></div>",
+                "verborgen": true
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">0,4</div>",
+                "verborgen": true
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:56px;font-weight:800;text-align:center\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:68px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">1</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">3</span></span></div>"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:52px;font-weight:800;text-align:center\"><span style=\"color:#1f6fd1\">1 : 3</span></div>",
+                "verborgen": true
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">0,3333… ≈ 0,333</div>",
+                "verborgen": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "vraag",
+          "tekst": "Let op: **teller : noemer** — het bovenste getal eerst!",
+          "verborgen": true,
+          "stijl": "margin-top:40px;text-align:center"
+        }
+      ]
+    },
+    {
+      "fase": "Controle van begrip",
+      "achtergrond": "leeg",
+      "notitie": "Wisbordje: A of B? Antwoord: A, 5 : 8 (teller : noemer). Vraag een willekeurige leerling waarom B niet klopt: 8 : 5 is meer dan 1, en 5/8 is minder dan een hele.",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "Welke deelsom hoort bij de breuk?"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"font-size:56px;font-weight:800;text-align:center\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:90px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">5</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">8</span></span></div>"
+        },
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "1fr",
+            "1fr"
+          ],
+          "stijl": "margin-top:30px",
+          "kolommen": [
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:56px;font-weight:800;text-align:center\">A &nbsp; 5 : 8</div>"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:56px;font-weight:800;text-align:center\">B &nbsp; 8 : 5</div>"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"text-align:center;font-size:44px;font-weight:800;color:#2f9e63\">A — teller : noemer</div>",
+          "verborgen": true
+        }
+      ]
+    },
+    {
+      "fase": "Ik doe voor",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Ik doe voor en denk hardop, uitwerken op het ruitjespapier. Stap 1: helen = 2. Stap 2: 3 : 8 = 0,375 (rekenmachine). Stap 3: al 3 cijfers, niets af te ronden. Stap 4: 2 + 0,375 = 2,375.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Ik doe voor"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;text-align:center\"><span style=\"font-size:70px;font-weight:800;vertical-align:middle;color:inherit\">2</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:56px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">3</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">8</span></span><span style=\"font-size:60px;font-weight:800;vertical-align:middle\"> = …</span></div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Schrijf de **helen** op. Geen helen? Schrijf **0**.",
+                  "Maak van de breuk een **deelsom**: teller **:** noemer. Reken uit met de **rekenmachine**.",
+                  "**Rond af** op **3 cijfers** achter de komma.",
+                  "Welk **kommagetal** hoort erbij? Helen + uitkomst."
+                ],
+                "stapsgewijs": true,
+                "stijl": "font-size:.72em"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:640px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Ik doe voor",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Ik doe voor. Stap 1: geen helen → 0. Stap 2: 5 : 6 = 0,83333… Stap 3: 4e cijfer is 3 → blijft: 0,833. Stap 4: 0,833.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Ik doe voor"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;text-align:center\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:56px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">5</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">6</span></span><span style=\"font-size:60px;font-weight:800;vertical-align:middle\"> = …</span></div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Schrijf de **helen** op. Geen helen? Schrijf **0**.",
+                  "Maak van de breuk een **deelsom**: teller **:** noemer. Reken uit met de **rekenmachine**.",
+                  "**Rond af** op **3 cijfers** achter de komma.",
+                  "Welk **kommagetal** hoort erbij? Helen + uitkomst."
+                ],
+                "stapsgewijs": true,
+                "stijl": "font-size:.72em"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:640px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Wij samen",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Samen, per stap een willekeurige beurt. Stap 1: helen = 1. Stap 2: 2 : 7 = 0,285714… Stap 3: 4e cijfer is 7 → omhoog: 0,286. Stap 4: 1,286.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Wij samen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;text-align:center\"><span style=\"font-size:70px;font-weight:800;vertical-align:middle;color:inherit\">1</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:56px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">2</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">7</span></span><span style=\"font-size:60px;font-weight:800;vertical-align:middle\"> = …</span></div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Schrijf de **helen** op. Geen helen? Schrijf **0**.",
+                  "Maak van de breuk een **deelsom**: teller **:** noemer. Reken uit met de **rekenmachine**.",
+                  "**Rond af** op **3 cijfers** achter de komma.",
+                  "Welk **kommagetal** hoort erbij? Helen + uitkomst."
+                ],
+                "stapsgewijs": true,
+                "stijl": "font-size:.72em"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:640px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Jullie samen",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Tweetallen. Gangkant doet stap 1 en 2 hardop, raamkant controleert en doet stap 3 en 4. Daarna vergelijken en een willekeurige beurt. Antwoord: 4 : 9 = 0,4444… → 0,444.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jullie samen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;text-align:center\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:56px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">4</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">9</span></span><span style=\"font-size:60px;font-weight:800;vertical-align:middle\"> = …</span></div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Schrijf de **helen** op. Geen helen? Schrijf **0**.",
+                  "Maak van de breuk een **deelsom**: teller **:** noemer. Reken uit met de **rekenmachine**.",
+                  "**Rond af** op **3 cijfers** achter de komma.",
+                  "Welk **kommagetal** hoort erbij? Helen + uitkomst."
+                ],
+                "stapsgewijs": true,
+                "stijl": "font-size:.72em"
+              },
+              {
+                "type": "vraag",
+                "tekst": "Leg aan je maatje uit welke deelsom je intypt, en waarom.",
+                "verborgen": true,
+                "stijl": "font-size:.8em"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:640px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Jullie samen",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Nu begint raamkant met stap 1 en 2, gangkant doet stap 3 en 4. Antwoord: helen 3, 5 : 12 = 0,41666… → 4e cijfer 6 → omhoog: 0,417 → 3,417.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jullie samen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;text-align:center\"><span style=\"font-size:70px;font-weight:800;vertical-align:middle;color:inherit\">3</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:56px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">5</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">12</span></span><span style=\"font-size:60px;font-weight:800;vertical-align:middle\"> = …</span></div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Schrijf de **helen** op. Geen helen? Schrijf **0**.",
+                  "Maak van de breuk een **deelsom**: teller **:** noemer. Reken uit met de **rekenmachine**.",
+                  "**Rond af** op **3 cijfers** achter de komma.",
+                  "Welk **kommagetal** hoort erbij? Helen + uitkomst."
+                ],
+                "stapsgewijs": true,
+                "stijl": "font-size:.72em"
+              },
+              {
+                "type": "vraag",
+                "tekst": "Leg aan je maatje uit hoe je afrondt: blijft het of gaat het omhoog?",
+                "verborgen": true,
+                "stijl": "font-size:.8em"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:640px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Jij alleen",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Ieder alleen, dan laten zien. Antwoord: 7 : 11 = 0,6363… → 4e cijfer 3 → blijft: 0,636.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jij alleen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;text-align:center\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:56px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">7</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">11</span></span><span style=\"font-size:60px;font-weight:800;vertical-align:middle\"> = …</span></div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Schrijf de **helen** op. Geen helen? Schrijf **0**.",
+                  "Maak van de breuk een **deelsom**: teller **:** noemer. Reken uit met de **rekenmachine**.",
+                  "**Rond af** op **3 cijfers** achter de komma.",
+                  "Welk **kommagetal** hoort erbij? Helen + uitkomst."
+                ],
+                "stapsgewijs": true,
+                "stijl": "font-size:.72em"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:640px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Jij alleen",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "lesdoelLinks": true,
+      "notitie": "Ieder alleen, dan laten zien. Wie het nog niet kan, blijft bij de instructietafel. Antwoord: helen 2, 1 : 6 = 0,1666… → 0,167 → 2,167.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jij alleen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"background:#eef7f1;border:3px solid #2f9e63;border-radius:16px;padding:14px 20px;text-align:center\"><span style=\"font-size:70px;font-weight:800;vertical-align:middle;color:inherit\">2</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 6px;font-size:56px;font-weight:800;color:inherit\"><span style=\"padding:0 8px\">1</span><span style=\"border-top:4px solid currentColor;padding:2px 8px 0\">6</span></span><span style=\"font-size:60px;font-weight:800;vertical-align:middle\"> = …</span></div>"
+              },
+              {
+                "type": "stappen",
+                "items": [
+                  "Schrijf de **helen** op. Geen helen? Schrijf **0**.",
+                  "Maak van de breuk een **deelsom**: teller **:** noemer. Reken uit met de **rekenmachine**.",
+                  "**Rond af** op **3 cijfers** achter de komma.",
+                  "Welk **kommagetal** hoort erbij? Helen + uitkomst."
+                ],
+                "stapsgewijs": true,
+                "stijl": "font-size:.72em"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"flex:1;min-height:640px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),linear-gradient(#cfe0f0 1.5px,transparent 1.5px),linear-gradient(90deg,#cfe0f0 1.5px,transparent 1.5px);background-size:100% 100%,40px 80px,40px 80px;background-repeat:no-repeat,repeat,repeat;background-position:0 0,-1px -1px,-1px -1px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "voorbereiding": {
+    "benodigdheden": [
+      "Rekenmachines"
+    ],
+    "verloop": [
+      {
+        "fase": "Activeren voorkennis",
+        "wat": "Breuk naar kommagetal via hoeveel van de 100 (vorige les). Afronden op 3 cijfers achter de komma."
+      },
+      {
+        "fase": "Lesdoel",
+        "wat": "Ik kan een breuk omzetten naar een kommagetal met de rekenmachine."
+      },
+      {
+        "fase": "Uitleg — begrip",
+        "wat": "Een breuk en een deelsom zijn hetzelfde: 3/4 = 3 : 4 = 0,75. Breuk en kommagetal zijn hetzelfde getal."
+      },
+      {
+        "fase": "Uitleg — vaardigheid",
+        "wat": "Stappenplan: helen opschrijven, breuk als deelsom met de rekenmachine, afronden op 3 cijfers, welk kommagetal hoort erbij."
+      },
+      {
+        "fase": "Oefenen",
+        "wat": "Ik doe voor, wij samen, jullie samen, jij alleen — vlot, zonder veel nadruk op de fases."
+      }
+    ]
+  }
+}
