@@ -1,0 +1,171 @@
+{
+  "id": "g7-rekenen-verhoudingstabel-kommagetallen",
+  "titel": "Verhoudingstabel met kommagetallen",
+  "vak": "Rekenen",
+  "groep": "7",
+  "soort": "sommen",
+  "gemaakt": "2026-12-14",
+  "opdracht": "Let op: maak bij elke som een nette verhoudingstabel in je schrift. Vul hier het antwoord in.",
+  "letOp": "Let op: de verhoudingstabellen staan in je schrift. Zorg voor nette verhoudingstabellen in je schrift, met genoeg ruimte aan beide kanten en in elk vakje. Zet het nummer van de som erbij. Reken het antwoord uit met je tabel en vul het hier in. Is je antwoord nog niet goed? Kijk dan in je schrift waar het misging en verbeter het. Je mag een som ook overslaan en er later naar terug.",
+  "blad": false,
+  "vragen": [
+    {
+      "soort": "getal",
+      "a": "XSI4LjQiWw==",
+      "eenheid": "euro",
+      "tekst": "4 citroenen kosten samen € 2,40. Hoeveel kosten 8 citroenen? Schrijf de verhoudingstabel over in je schrift en maak hem af.",
+      "tabel": [
+        [
+          "aantal citroenen",
+          "4",
+          "8"
+        ],
+        [
+          "prijs in €",
+          "2,40",
+          ""
+        ]
+      ]
+    },
+    {
+      "soort": "getal",
+      "a": "XSI4LjAxIls=",
+      "eenheid": "euro",
+      "tekst": "3 trossen bananen kosten samen € 3,60. Hoeveel kosten 9 trossen? Schrijf de verhoudingstabel over in je schrift en maak hem af.",
+      "tabel": [
+        [
+          "aantal trossen",
+          "3",
+          "9"
+        ],
+        [
+          "prijs in €",
+          "3,60",
+          ""
+        ]
+      ]
+    },
+    {
+      "soort": "getal",
+      "a": "XSIzIls=",
+      "eenheid": "euro",
+      "tekst": "7 kiwi's kosten samen € 2,10. Hoeveel kosten 10 kiwi's? Schrijf de verhoudingstabel over in je schrift en maak hem af.",
+      "tabel": [
+        [
+          "aantal kiwi's",
+          "7",
+          "1",
+          "10"
+        ],
+        [
+          "prijs in €",
+          "2,10",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "soort": "getal",
+      "a": "XSI4LjkiWw==",
+      "eenheid": "euro",
+      "tekst": "8 appels kosten samen € 4,90. Hoeveel kosten 16 appels?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI2LjMiWw==",
+      "eenheid": "euro",
+      "tekst": "4 peren kosten samen € 2,40. Hoeveel kosten 6 peren?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1Mi42Ils=",
+      "eenheid": "euro",
+      "tekst": "3 trossen druiven kosten samen € 3,75. Hoeveel kosten 5 trossen?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIyLjciWw==",
+      "eenheid": "euro",
+      "tekst": "5 croissants kosten samen € 4,50. Hoeveel kosten 8 croissants?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIyLjIiWw==",
+      "eenheid": "euro",
+      "tekst": "6 broodjes kosten samen € 3,30. Hoeveel kosten 4 broodjes?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1Ny41Ils=",
+      "eenheid": "euro",
+      "tekst": "2 liter melk kost € 2,30. Hoeveel kost 5 liter melk?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI0LjEiWw==",
+      "eenheid": "euro",
+      "tekst": "Een doos met 10 eieren kost € 3,50. Hoeveel betaal je voor 4 eieren?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI4LjkiWw==",
+      "eenheid": "euro",
+      "tekst": "3 schriften kosten samen € 4,20. Hoeveel kosten 7 schriften?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI2LjkiWw==",
+      "eenheid": "kilo",
+      "tekst": "4 meloenen wegen samen 6,4 kilo. Hoeveel wegen 6 meloenen?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI3LjIiWw==",
+      "eenheid": "euro",
+      "tekst": "8 pakken sap kosten samen € 7,20. Hoeveel kosten 3 pakken sap?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1LjciWw==",
+      "eenheid": "liter",
+      "tekst": "In 6 flessen zit samen 4,5 liter water. Hoeveel liter zit er in 10 flessen?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI3LjExIls=",
+      "eenheid": "euro",
+      "tekst": "4 meter touw kost € 5,20. Hoeveel kost 9 meter touw?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1Ny4zIls=",
+      "eenheid": "euro",
+      "tekst": "5 ijsjes kosten samen € 6,25. Hoeveel kosten 3 ijsjes?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1LjA0Ils=",
+      "eenheid": "euro",
+      "tekst": "2 pizza's kosten samen € 13,50. Hoeveel kosten 6 pizza's?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIyIls=",
+      "eenheid": "euro",
+      "tekst": "9 stiften kosten samen € 4,50. Hoeveel kosten 4 stiften?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI4LjciWw==",
+      "eenheid": "euro",
+      "tekst": "3 kilo appels kost € 5,85. Hoeveel kost 4 kilo appels?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI0MSJb",
+      "eenheid": "euro",
+      "tekst": "6 muffins kosten samen € 8,40. Hoeveel kosten 10 muffins?"
+    }
+  ]
+}

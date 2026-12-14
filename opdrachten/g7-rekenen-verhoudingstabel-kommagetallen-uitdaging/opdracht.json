@@ -1,0 +1,161 @@
+{
+  "id": "g7-rekenen-verhoudingstabel-kommagetallen-uitdaging",
+  "titel": "Verhoudingstabel met kommagetallen – extra uitdaging",
+  "vak": "Rekenen",
+  "groep": "7",
+  "soort": "sommen",
+  "gemaakt": "2026-12-14",
+  "opdracht": "Let op: maak bij elke som een nette verhoudingstabel in je schrift. Vul hier het antwoord in.",
+  "letOp": "Let op: de verhoudingstabellen staan in je schrift. Zorg voor nette verhoudingstabellen in je schrift, met genoeg ruimte aan beide kanten en in elk vakje. Zet het nummer van de som erbij. Reken het antwoord uit met je tabel en vul het hier in. Is je antwoord nog niet goed? Kijk dan in je schrift waar het misging en verbeter het. Je mag een som ook overslaan en er later naar terug.",
+  "blad": false,
+  "vragen": [
+    {
+      "soort": "getal",
+      "a": "XSI1LjQxIls=",
+      "eenheid": "euro",
+      "tekst": "6 mango's kosten samen € 8,70. Hoeveel kosten 10 mango's? Schrijf de verhoudingstabel over in je schrift en maak hem af.",
+      "tabel": [
+        [
+          "aantal mango's",
+          "6",
+          "",
+          "10"
+        ],
+        [
+          "prijs in €",
+          "8,70",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "soort": "getal",
+      "a": "XSIxMiJb",
+      "eenheid": "euro",
+      "tekst": "0,4 kilo kaas kost € 5,60. Hoeveel kost 1,5 kilo kaas? Schrijf de verhoudingstabel over in je schrift en maak hem af.",
+      "tabel": [
+        [
+          "kilo kaas",
+          "0,4",
+          "",
+          "1,5"
+        ],
+        [
+          "prijs in €",
+          "5,60",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1LjYiWw==",
+      "eenheid": "euro",
+      "tekst": "Een doos met 12 eieren kost € 3,90. Hoeveel betaal je voor 20 eieren?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI0MSJb",
+      "eenheid": "euro",
+      "tekst": "2,5 meter stof kost € 8,75. Hoeveel kost 4 meter stof?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIyLjQiWw==",
+      "eenheid": "euro",
+      "tekst": "7 kiwi's kosten samen € 2,45. Hoeveel kosten 12 kiwi's?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI4LjIxIls=",
+      "eenheid": "euro",
+      "tekst": "750 gram noten kost € 9,60. Hoeveel kost 1 kilo noten?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI0LjYiWw==",
+      "eenheid": "euro",
+      "tekst": "1,5 liter limonade kost € 2,40. Hoeveel kost 4 liter limonade?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIyLjEiWw==",
+      "eenheid": "euro",
+      "tekst": "15 stickers kosten samen € 2,25. Hoeveel kosten 8 stickers?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1LjAxIls=",
+      "eenheid": "liter",
+      "tekst": "In 8 flessen zit samen 6 liter sap. Hoeveel liter zit er in 14 flessen?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI4LjUiWw==",
+      "eenheid": "euro",
+      "tekst": "9 pakjes drinken kosten samen € 13,05. Hoeveel kosten 4 pakjes?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIxMSJb",
+      "eenheid": "euro",
+      "tekst": "3,5 kilo appels kost € 7,70. Hoeveel kost 5 kilo appels?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1LjEiWw==",
+      "eenheid": "liter",
+      "tekst": "Een lekkende kraan druppelt in 4 uur 0,6 liter water weg. Hoeveel liter is dat in 10 uur?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1Ljc2Ils=",
+      "eenheid": "euro",
+      "tekst": "6 kaartjes voor de dierentuin kosten samen € 40,50. Hoeveel kosten 10 kaartjes?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIyMSJb",
+      "eenheid": "euro",
+      "tekst": "0,75 kilo kersen kost € 4,50. Hoeveel kost 2 kilo kersen?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI5LjA2Ils=",
+      "eenheid": "euro",
+      "tekst": "4 m² tegels kost € 34,80. Hoeveel kost 7 m² tegels?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI0Mi4wIls=",
+      "eenheid": "kilo",
+      "tekst": "25 knikkers wegen samen 0,15 kilo. Hoeveel kilo wegen 40 knikkers?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1MSJb",
+      "eenheid": "broodjes",
+      "tekst": "9 broodjes kosten samen € 7,20. Hoeveel broodjes krijg je voor € 12?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1MSJb",
+      "eenheid": "euro",
+      "tekst": "1,2 kilo gehakt kost € 9. Hoeveel kost 2 kilo gehakt?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSIyMSJb",
+      "eenheid": "km",
+      "tekst": "Ruben fietst in 15 minuten 4,5 kilometer. Hoeveel kilometer fietst hij in 40 minuten, als hij even snel blijft fietsen?"
+    },
+    {
+      "soort": "getal",
+      "a": "XSI1Ni43MiJb",
+      "eenheid": "euro",
+      "tekst": "3 pakken koffie kosten samen € 11,85. Hoeveel kosten 7 pakken koffie?"
+    }
+  ]
+}

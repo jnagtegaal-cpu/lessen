@@ -116,6 +116,24 @@
       "vragen": 23,
       "vak": "Topo",
       "soort": "topo"
+    },
+    {
+      "id": "g7-rekenen-verhoudingstabel-kommagetallen",
+      "titel": "Verhoudingstabel met kommagetallen",
+      "groep": "7",
+      "gemaakt": "2026-12-14",
+      "vragen": 20,
+      "vak": "Rekenen",
+      "soort": "sommen"
+    },
+    {
+      "id": "g7-rekenen-verhoudingstabel-kommagetallen-uitdaging",
+      "titel": "Verhoudingstabel met kommagetallen – extra uitdaging",
+      "groep": "7",
+      "gemaakt": "2026-12-14",
+      "vragen": 20,
+      "vak": "Rekenen",
+      "soort": "sommen"
     }
   ]
 }
