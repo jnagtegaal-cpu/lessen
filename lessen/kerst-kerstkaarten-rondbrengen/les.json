@@ -1,0 +1,97 @@
+{
+  "id": "kerst-kerstkaarten-rondbrengen",
+  "titel": "Kerstkaarten rondbrengen (les 2)",
+  "groep": "1-8",
+  "vak": "Handvaardigheid",
+  "onderwerp": "Kerst",
+  "samenvatting": "Les 2 van de kerstkaarten voor de buurt: de envelop versieren met een tekeningetje, Kerstkaart erop schrijven en in tweetallen de wijk in.",
+  "trefwoorden": [
+    "kerst",
+    "kerstkaart",
+    "envelop",
+    "buurt",
+    "wijk",
+    "kleuters",
+    "tekenen",
+    "kleurplaat"
+  ],
+  "gemaakt": "2026-12-14",
+  "bijlagen": [
+    {
+      "titel": "Kleurplaatjes klein (20 tekeningetjes)",
+      "bestand": "kleurplaatjes-klein.pdf"
+    },
+    {
+      "titel": "Kleurplaatjes kleuters (6 grote vormen)",
+      "bestand": "kleurplaatjes-kleuters.pdf"
+    },
+    {
+      "titel": "Stap voor stap tekenen: Ik teken kerst!",
+      "bestand": "stap-voor-stap-tekenen.pdf"
+    }
+  ],
+  "schermen": [
+    {
+      "fase": "Opdrachten",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "Vandaag: de kerstkaarten rondbrengen"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"display:flex;gap:30px;align-items:stretch;margin-top:10px\"><div style=\"flex:1;background:#fff;border:3px solid #e3ead9;border-radius:24px;padding:26px 26px 30px;display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.06)\"><div style=\"width:66px;height:66px;border-radius:50%;background:#5f9a1e;color:#fff;font-size:40px;font-weight:700;display:flex;align-items:center;justify-content:center\">1</div><div style=\"width:270px;margin:18px 0 14px\"><svg viewBox=\"0 0 220 170\" style=\"width:100%;height:auto;display:block\" aria-hidden=\"true\"><rect x=\"10\" y=\"30\" width=\"200\" height=\"130\" rx=\"8\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M10 38 L110 100 L210 38\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\" stroke-linejoin=\"round\"/><g transform=\"translate(18 72) scale(.85)\"><path d=\"M50 8 L68 34 H60 L76 57 H65 L82 80 H18 L35 57 H24 L40 34 H32 Z\" fill=\"#cfe6b3\" stroke=\"#1a1a1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"43\" y=\"80\" width=\"14\" height=\"12\" fill=\"#c9905a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"46\" cy=\"44\" r=\"4\" fill=\"#c8372d\"/><circle cx=\"58\" cy=\"62\" r=\"4\" fill=\"#f2b51c\"/><circle cx=\"38\" cy=\"70\" r=\"4\" fill=\"#e57f25\"/></g></svg></div><div style=\"font-size:42px;font-weight:700;line-height:1.15;color:#1d2b24\">Versier je envelop</div><div style=\"font-size:28px;line-height:1.3;color:#4a5a52;margin-top:10px\">met een tekeningetje</div></div><div style=\"flex:1;background:#fff;border:3px solid #e3ead9;border-radius:24px;padding:26px 26px 30px;display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.06)\"><div style=\"width:66px;height:66px;border-radius:50%;background:#5f9a1e;color:#fff;font-size:40px;font-weight:700;display:flex;align-items:center;justify-content:center\">2</div><div style=\"width:270px;margin:18px 0 14px\"><svg viewBox=\"0 0 220 170\" style=\"width:100%;height:auto;display:block\" aria-hidden=\"true\"><rect x=\"10\" y=\"30\" width=\"200\" height=\"130\" rx=\"8\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"92\" y=\"118\" text-anchor=\"middle\" font-family=\"Playpen Sans, Comic Sans MS, sans-serif\" font-size=\"30\" fill=\"#1f3561\">Kerstkaart</text><line x1=\"26\" y1=\"128\" x2=\"158\" y2=\"128\" stroke=\"#9a9a9a\" stroke-width=\"2\"/><g transform=\"translate(184 52) rotate(30) scale(.8)\"><rect x=\"0\" y=\"0\" width=\"16\" height=\"70\" fill=\"#f2b51c\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M0 70 L8 88 L16 70 Z\" fill=\"#f3dcb4\" stroke=\"#1a1a1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg></div><div style=\"font-size:42px;font-weight:700;line-height:1.15;color:#1d2b24\">Schrijf <i>Kerstkaart</i> op de envelop</div><div style=\"font-size:28px;line-height:1.3;color:#4a5a52;margin-top:10px\"></div></div><div style=\"flex:1;background:#fff;border:3px solid #e3ead9;border-radius:24px;padding:26px 26px 30px;display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.06)\"><div style=\"width:66px;height:66px;border-radius:50%;background:#5f9a1e;color:#fff;font-size:40px;font-weight:700;display:flex;align-items:center;justify-content:center\">3</div><div style=\"width:270px;margin:18px 0 14px\"><svg viewBox=\"0 0 220 170\" style=\"width:100%;height:auto;display:block\" aria-hidden=\"true\"><path d=\"M150 70 L185 42 L220 70 V150 H150 Z\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"176\" y=\"110\" width=\"20\" height=\"40\" fill=\"#cfe6b3\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><g transform=\"translate(40 0)\"><circle cx=\"0\" cy=\"62\" r=\"14\" fill=\"#f3dcb4\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-16 132 L0 78 L16 132 Z\" fill=\"#c8372d\" stroke=\"#1a1a1a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-6 132 V152 M6 132 V152\" stroke=\"#1a1a1a\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(90 0)\"><circle cx=\"0\" cy=\"62\" r=\"14\" fill=\"#f3dcb4\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-16 132 L0 78 L16 132 Z\" fill=\"#5f9a1e\" stroke=\"#1a1a1a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-6 132 V152 M6 132 V152\" stroke=\"#1a1a1a\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><path d=\"M48 100 Q65 112 82 100\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M98 98 L116 86\" stroke=\"#1a1a1a\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"70\" width=\"28\" height=\"20\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M112 72 L126 82 L140 72\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/></svg></div><div style=\"font-size:42px;font-weight:700;line-height:1.15;color:#1d2b24\">Met je maatje de wijk in</div><div style=\"font-size:28px;line-height:1.3;color:#4a5a52;margin-top:10px\">samen met de meester</div></div></div>"
+        }
+      ],
+      "notitie": "Tekeningetje: kleurplaatjes klein, kleurplaatjes kleuters of zelf tekenen met Ik teken kerst! (bijlagen)."
+    },
+    {
+      "fase": "Voorbeeld envelop",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "Zo ziet je envelop eruit"
+        },
+        {
+          "type": "html",
+          "html": "<svg viewBox=\"0 0 1100 640\" style=\"width:1050px;display:block;margin:6px auto 0\" role=\"img\" aria-label=\"Voorbeeld van een versierde envelop met Kerstkaart erop\"><rect x=\"20\" y=\"20\" width=\"1060\" height=\"600\" rx=\"16\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><g transform=\"translate(60 50) scale(2.1)\"><g><path d=\"M50 8 L68 34 H60 L76 57 H65 L82 80 H18 L35 57 H24 L40 34 H32 Z\" fill=\"#cfe6b3\" stroke=\"#1a1a1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"43\" y=\"80\" width=\"14\" height=\"12\" fill=\"#c9905a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"46\" cy=\"44\" r=\"4\" fill=\"#c8372d\"/><circle cx=\"58\" cy=\"62\" r=\"4\" fill=\"#f2b51c\"/><circle cx=\"38\" cy=\"70\" r=\"4\" fill=\"#e57f25\"/></g></g><polygon points=\"980,50 987,70 1008,70 991,82 997,102 980,90 963,102 969,82 952,70 973,70\" fill=\"#f7d65a\" stroke=\"#1a1a1a\" stroke-width=\"4\" stroke-linejoin=\"round\"/><text x=\"560\" y=\"420\" text-anchor=\"middle\" font-family=\"Playpen Sans, Comic Sans MS, sans-serif\" font-size=\"150\" fill=\"#1f3561\">Kerstkaart</text><line x1=\"180\" y1=\"445\" x2=\"940\" y2=\"445\" stroke=\"#9a9a9a\" stroke-width=\"3\"/></svg>"
+        }
+      ]
+    },
+    {
+      "fase": "Kerstkaart schrijven",
+      "uitlijning": "midden",
+      "blokken": [
+        {
+          "type": "kop",
+          "tekst": "Schrijf over:"
+        },
+        {
+          "type": "html",
+          "html": "<svg viewBox=\"0 0 1400 380\" style=\"width:1400px;display:block;margin:20px auto 0\" role=\"img\" aria-label=\"Kerstkaart\"><line x1=\"40\" y1=\"250\" x2=\"1360\" y2=\"250\" stroke=\"#1f3561\" stroke-width=\"4\"/><text x=\"700\" y=\"250\" text-anchor=\"middle\" font-family=\"Playpen Sans, Comic Sans MS, sans-serif\" font-size=\"230\" fill=\"#1f3561\">Kerstkaart</text></svg>"
+        }
+      ]
+    }
+  ],
+  "voorbereiding": {
+    "benodigdheden": [
+      "Enveloppen",
+      "De kerstkaarten met de kerstboodschap",
+      "Kleurplaatjes (klein en kleuters) en Ik teken kerst! (zie bijlagen)"
+    ],
+    "verloop": [
+      {
+        "fase": "Versieren",
+        "wat": "De envelop versieren met een tekeningetje op een van de niveaus."
+      },
+      {
+        "fase": "Schrijven",
+        "wat": "Kerstkaart op de envelop schrijven; kleuters schrijven het voorbeeld van het bord over."
+      },
+      {
+        "fase": "De wijk in",
+        "wat": "In tweetallen met de leerkracht de kaarten rondbrengen."
+      }
+    ]
+  }
+}

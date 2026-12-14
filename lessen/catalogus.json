@@ -931,6 +931,39 @@
       "gemaakt": "2026-10-26"
     },
     {
+      "id": "kerst-kerstkaarten-rondbrengen",
+      "titel": "Kerstkaarten rondbrengen (les 2)",
+      "groep": "1-8",
+      "vak": "Handvaardigheid",
+      "onderwerp": "Kerst",
+      "samenvatting": "Les 2 van de kerstkaarten voor de buurt: de envelop versieren met een tekeningetje, Kerstkaart erop schrijven en in tweetallen de wijk in.",
+      "trefwoorden": [
+        "kerst",
+        "kerstkaart",
+        "envelop",
+        "buurt",
+        "wijk",
+        "kleuters",
+        "tekenen",
+        "kleurplaat"
+      ],
+      "gemaakt": "2026-12-14",
+      "bijlagen": [
+        {
+          "titel": "Kleurplaatjes klein (20 tekeningetjes)",
+          "bestand": "kleurplaatjes-klein.pdf"
+        },
+        {
+          "titel": "Kleurplaatjes kleuters (6 grote vormen)",
+          "bestand": "kleurplaatjes-kleuters.pdf"
+        },
+        {
+          "titel": "Stap voor stap tekenen: Ik teken kerst!",
+          "bestand": "stap-voor-stap-tekenen.pdf"
+        }
+      ]
+    },
+    {
       "id": "pubquiz-verjaardag",
       "titel": "Familie-pubquiz",
       "groep": "Volwassenen",
