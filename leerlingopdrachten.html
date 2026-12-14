@@ -119,9 +119,29 @@
     const rondeVanOpdracht = (id) => Object.entries(actieveRondes()).find(([, r]) => r.toets === id);
     const geschiedenis = () => Object.entries(plek.geschiedenis || {}).sort((x, y) => (y[1].gestart || 0) - (x[1].gestart || 0));
 
+    // Een open verbinding alleen voor de ronde die nu open staat. De browser houdt maar zes verbindingen
+    // tegelijk open met de database; staan er meer open, dan blijven archiveren en resultaten laden hangen.
     function volg(k) {
       if (luisteraars[k]) return;
       luisteraars[k] = Live.luister(k, "", (w) => { kamers[k] = w || {}; teken(true); });
+    }
+    let peilTimer = null;
+    // Bij elke andere pagina: verbindingen sluiten die niet meer nodig zijn. Op een vakpagina halen we
+    // de tellingen (ingeleverd / bezig) elke 10 seconden even op, zonder open verbinding.
+    function kijk() {
+      const h = new URLSearchParams(location.hash.slice(1)), r = h.get("r");
+      for (const x of Object.keys(luisteraars)) if (x !== r) { luisteraars[x](); delete luisteraars[x]; }
+      clearInterval(peilTimer); peilTimer = null;
+      if (h.get("v")) {
+        const tik = async () => {
+          for (const k of Object.keys(actieveRondes())) {
+            if (luisteraars[k]) continue;
+            try { kamers[k] = (await Live.lees(k, "")) || {}; } catch {}
+          }
+          teken(true);
+        };
+        tik(); peilTimer = setInterval(tik, 10000);
+      }
     }
     function telling(k) {
       const ll = (kamers[k] && kamers[k].leerlingen) || {};
@@ -194,7 +214,12 @@
     function zeker(knop, vraag, doe) {
       knop.onclick = async (e) => {
         e.stopPropagation();
-        if (!knop.dataset.zeker) { knop.dataset.zeker = 1; knop.dataset.oud = knop.textContent; knop.textContent = vraag; return; }
+        if (!knop.dataset.zeker) {
+          knop.dataset.zeker = 1; knop.dataset.oud = knop.textContent; knop.textContent = vraag;
+          // Niet bevestigd? Na 6 seconden terug, zodat de pagina weer gewoon ververst.
+          setTimeout(() => { if (knop.dataset.zeker && !knop.disabled) { delete knop.dataset.zeker; knop.textContent = knop.dataset.oud; teken(true); } }, 6000);
+          return;
+        }
         knop.disabled = true;
         try { await doe(); } catch (err) { alert("Dat lukte niet: " + err.message); knop.disabled = false; }
         delete knop.dataset.zeker; teken();
@@ -234,7 +259,6 @@
 
     // Eén vak: de opdrachten als blokjes.
     function tekenVak(vak) {
-      Object.keys(actieveRondes()).forEach(volg);
       const lijst = overzicht.filter((t) => vakVan(t.id) === vak);
       let html = `<a class="terug" href="#">← Alle vakken</a><h1 style="margin:0 0 16px">${esc(vak)}</h1>`;
       if (!lijst.length) html += `<div class="archief"><div class="leeg-klein">Er zijn nog geen opdrachten voor ${esc(vak)}. Vraag Claude om er een te maken.</div></div>`;
@@ -257,8 +281,6 @@
 
     // Startpagina: eerst de vakken, daaronder wat nu klaarstaat en het archief.
     function tekenOverzicht() {
-      const act = actieveRondes();
-      Object.keys(act).forEach(volg);
       let html = `<h2 class="sectie">Vakken</h2><div class="raster vakken">`;
       for (const vak of vakken()) {
         const lijst = overzicht.filter((t) => vakVan(t.id) === vak);
@@ -659,8 +681,9 @@
       }
       try { [overzicht, klas] = await Promise.all([laadJson("opdrachten/overzicht.json").then((o) => { vakLijst = o.vakken || []; return o.opdrachten || []; }), laadJson("opdrachten/klas.json")]); }
       catch { $("inhoud").innerHTML = `<p class="melding">Het overzicht van de opdrachten kon niet geladen worden.</p>`; return; }
-      window.addEventListener("hashchange", () => { window.scrollTo(0, 0); teken(); });
-      Live.luister(PLEK, "", (w) => { plek = w || {}; teken(true); });
+      window.addEventListener("hashchange", () => { window.scrollTo(0, 0); kijk(); teken(); });
+      let eerste = true;
+      Live.luister(PLEK, "", (w) => { plek = w || {}; if (eerste) { eerste = false; kijk(); } teken(true); });
     }
     begin();
   })();

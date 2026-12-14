@@ -19,10 +19,16 @@ const Live = (() => {
   const url = (code, sub = "") => `${basis()}/rooms/${code}${sub ? "/" + sub : ""}.json`;
 
   async function schrijf(code, sub, waarde, methode = "PUT") {
-    const r = await fetch(url(code, sub), {
-      method: methode, headers: { "Content-Type": "application/json" },
-      body: methode === "DELETE" ? undefined : JSON.stringify(waarde),
-    });
+    // Na 15 seconden opgeven, zodat een knop niet eindeloos blijft hangen.
+    const stop = new AbortController(), wacht = setTimeout(() => stop.abort(), 15000);
+    let r;
+    try {
+      r = await fetch(url(code, sub), {
+        method: methode, headers: { "Content-Type": "application/json" },
+        body: methode === "DELETE" ? undefined : JSON.stringify(waarde), signal: stop.signal,
+      });
+    } catch (e) { throw new Error(stop.signal.aborted ? "geen antwoord van de database (internet?)" : "geen verbinding met de database"); }
+    finally { clearTimeout(wacht); }
     if (!r.ok) throw new Error(`Live ${methode} ${sub || "/"}: ${r.status}`);
     return r.json().catch(() => null);
   }
