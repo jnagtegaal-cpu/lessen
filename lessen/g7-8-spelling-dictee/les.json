@@ -1,6 +1,6 @@
 {
   "id": "g7-8-spelling-dictee",
-  "titel": "Dictee: groep 8 woorden met ou als oe, th, wr- en meervouden op -esen, -elen en -iken, groep 7 woorden met een achtervoegsel, ch als sj en gebiedende wijs",
+  "titel": "Dictee: groep 8 werkwoorden die in de tegenwoordige tijd hetzelfde klinken als het voltooid deelwoord, groep 7 woorden met th en ch als sj",
   "groep": "7-8",
   "vak": "Spelling",
   "onderwerp": "Dictee",
@@ -8,21 +8,19 @@
   "trefwoorden": [
     "dictee",
     "spelling",
-    "ou als oe",
+    "werkwoordspelling",
+    "tegenwoordige tijd",
+    "voltooid deelwoord",
     "th",
-    "wr-",
-    "meervouden -esen -elen -iken",
-    "achtervoegsel",
-    "ch als sj",
-    "gebiedende wijs"
+    "ch als sj"
   ],
-  "gemaakt": "2026-12-01",
+  "gemaakt": "2026-12-14",
   "pdfs": false,
   "schermen": [
     {
       "fase": "Dictee groep 8",
       "achtergrond": "leeg",
-      "notitie": "Groep 8. Tik elk woord en daarna de zin aan om ze te laten zien. Toetswoorden (blok 3): couplet, python, wrijft.",
+      "notitie": "Groep 8. Werkwoorden die in de tegenwoordige tijd hetzelfde klinken als het voltooid deelwoord. Dicteer het onderwerp en het hulpwerkwoord erbij (bijvoorbeeld \"hij heeft beloofd\"), anders weten ze niet welke vorm je bedoelt. Drie voltooid deelwoorden en twee tegenwoordige tijd. In de zin: vertelt (tegenwoordige tijd) en bewaard (voltooid deelwoord). Uit deze categorie staan geen toetswoorden in de lijst; je koos bewust vijf woorden over dit onderwerp.",
       "blokken": [
         {
           "type": "kop",
@@ -34,11 +32,11 @@
           "stapsgewijs": true,
           "stijl": "font-size:48px;font-weight:700",
           "items": [
-            "couplet",
-            "leeuweriken",
-            "python",
-            "wrijft",
-            "lobbesen"
+            "hij heeft beloofd",
+            "jij verdient",
+            "het is gebeurd",
+            "hij beantwoordt",
+            "jij hebt versierd"
           ]
         },
         {
@@ -49,14 +47,14 @@
           "type": "tekst",
           "verborgen": true,
           "stijl": "font-size:48px;font-weight:700;line-height:1.3",
-          "tekst": "De slimmeriken zagen het silhouet van een wrattenzwijn bij de bibliotheek."
+          "tekst": "Opa vertelt dat hij de oude brief heeft bewaard."
         }
       ]
     },
     {
       "fase": "Dictee groep 7",
       "achtergrond": "leeg",
-      "notitie": "Groep 7. Tik elk woord en daarna de zin aan om ze te laten zien. Toetswoorden (blok 3): kunstenaar, chips, hopeloos, chef. Verlaat is gebiedende wijs, dus met een hoofdletter (zeg het als opdracht: Verlaat de kamer!).",
+      "notitie": "Groep 7. Tik elk woord en daarna de zin aan om ze te laten zien. Woorden met th en met ch die klinkt als sj. Toetswoorden (blok 4): thermometer, methode.",
       "blokken": [
         {
           "type": "kop",
@@ -68,11 +66,11 @@
           "stapsgewijs": true,
           "stijl": "font-size:48px;font-weight:700",
           "items": [
-            "kunstenaar",
-            "chips",
-            "Verlaat",
-            "hopeloos",
-            "architect"
+            "thermometer",
+            "capuchon",
+            "methode",
+            "orthodontist",
+            "chagrijnig"
           ]
         },
         {
@@ -83,7 +81,7 @@
           "type": "tekst",
           "verborgen": true,
           "stijl": "font-size:48px;font-weight:700;line-height:1.3",
-          "tekst": "Geloof me, de chef maakt een heerlijk smeerbaar broodje."
+          "tekst": "De chirurg zet de thermostaat in de bibliotheek hoger."
         }
       ]
     }
