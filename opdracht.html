@@ -116,6 +116,13 @@
     .breuk { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; }
     .breuk .typ { width: 4.5em; }
     .breuk .streep { width: 6em; height: 5px; border-radius: 3px; background: var(--tekst); }
+    .antwoordrij .typ.heel { width: 3.2em; font-size: 1.4em; }
+    .somplaatje { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px; margin: 4px 0 16px; padding: 12px; background: #fffaf0; border: 2px solid #f2d79b; border-radius: 14px; }
+    .somplaatje .deel { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+    .somplaatje .tekening { margin: 0; gap: 6px; }
+    .somplaatje .tekening svg { width: 46px; height: 46px; }
+    .somplaatje .getal { font-size: 20px; }
+    .somplaatje .teken { font-size: 34px; font-weight: 700; color: var(--kop); }
     .keuzes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
     .keuzes button { font: inherit; font-size: 28px; font-weight: 700; padding: 16px; border-radius: 14px; border: 3px solid var(--rand); background: #fff; color: var(--tekst); cursor: pointer; }
     .keuzes button[aria-pressed="true"] { border-color: var(--accent); background: var(--label); color: var(--kop); }
@@ -572,11 +579,27 @@
       const goed = ontcijfer(v.a)[0];
       if (v.soort === "zin") return ontcijfer(v.a).some((x) => gelijk(x, ant));
       if (v.soort === "keuze") return ant === goed;
+      if (v.soort === "gemengd") return gemengdKlopt(ant, goed) === "goed";
       if (v.soort === "breuk") {
         const [a, b] = ant.split("/").map(getal), [c, d] = goed.split("/").map(getal);
         return b > 0 && Math.abs(a * d - c * b) < 1e-9;
       }
       return Math.abs(getal(ant) - getal(goed)) < 1e-9;
+    }
+    // Gemengd getal ("2 1/5", "3", "4/7"): "goed" als de waarde klopt én het zo eenvoudig mogelijk is,
+    // "bijna" als alleen de waarde klopt (niet vereenvoudigd of geen gemengd getal), anders "fout".
+    function leesGemengd(t) {
+      const m = String(t || "").trim().match(/^(\d+)?\s*(?:(\d+)\/(\d+))?$/);
+      if (!m || (m[1] == null && m[2] == null)) return null;
+      return { h: +(m[1] || 0), t: +(m[2] || 0), n: m[3] == null ? 1 : +m[3], breuk: m[2] != null };
+    }
+    function ggd(a, b) { return b ? ggd(b, a % b) : a; }
+    function gemengdKlopt(ant, goed) {
+      const a = leesGemengd(ant), g = leesGemengd(goed);
+      if (!a || !g || a.n <= 0) return "fout";
+      if ((a.h * a.n + a.t) * g.n !== (g.h * g.n + g.t) * a.n) return "fout";
+      const netjes = !a.breuk || (a.t > 0 && a.t < a.n && ggd(a.t, a.n) === 1);
+      return netjes ? "goed" : "bijna";
     }
     // Somtekst: {3/5} wordt een breuk boven elkaar.
     const somTekst = (t) => esc(t).replace(/\{(\d+)\/(\d+)\}/g, '<span class="bk"><span>$1</span><span>$2</span></span>');
@@ -599,6 +622,11 @@
       if (teller) s += cirkel(teller, n);
       return `<div class="tekening">${s}</div>`;
     }
+    // Plaatje van de som, altijd zichtbaar: "plaatje": { "a": {heel, teller, noemer}, "teken": "−", "b": {…} }.
+    function somPlaatje(p) {
+      const deel = (x) => `<div class="deel">${tekening(x)}<div class="getal">${somTekst(`${x.heel ? x.heel + " " : ""}${x.teller ? `{${x.teller}/${x.noemer}}` : ""}`)}</div></div>`;
+      return `<div class="somplaatje">${deel(p.a)}<span class="teken">${esc(p.teken || "+")}</span>${deel(p.b)}<span class="teken">= ?</span></div>`;
+    }
     function tekenLetOp(el) {
       $("sub").textContent = toets.opdracht || "";
       el.innerHTML = `<div class="kopregel"><span class="wie">${esc(ik)}</span><span class="teller">${Object.keys(goedSet).length} van ${toets.vragen.length} goed</span></div>
@@ -618,6 +646,8 @@
         ? `<div class="ww">${esc(v.ww)}</div><div class="zin somzin">${esc(v.voor)} <input class="typ" id="antw" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Werkwoord"> ${esc(v.na)}</div>`
         : v.soort === "keuze"
         ? `<div class="keuzes">${v.opties.map((o) => `<button data-o="${esc(o)}" aria-pressed="false">${esc(o)}</button>`).join("")}</div>${v.eenheid ? `<p class="midden" style="margin:8px 0 0">${esc(v.eenheid)}</p>` : ""}`
+        : v.soort === "gemengd"
+        ? `<div class="antwoordrij"><input class="typ heel" id="heel" inputmode="numeric" autocomplete="off" aria-label="Hele getal"><div class="breuk"><input class="typ" id="teller" inputmode="numeric" autocomplete="off" aria-label="Teller"><div class="streep"></div><input class="typ" id="noemer" inputmode="numeric" autocomplete="off" aria-label="Noemer"></div></div>`
         : v.soort === "breuk"
         ? `<div class="antwoordrij"><div class="breuk"><input class="typ" id="teller" inputmode="numeric" autocomplete="off" aria-label="Teller"><div class="streep"></div><input class="typ" id="noemer" inputmode="numeric" autocomplete="off" aria-label="Noemer"></div>${v.eenheid ? `<span class="eenheid">${esc(v.eenheid)}</span>` : ""}</div>`
         : `<div class="antwoordrij"><input class="typ" id="antw" inputmode="decimal" autocomplete="off" aria-label="Antwoord">${v.eenheid ? `<span class="eenheid">${esc(v.eenheid)}</span>` : ""}</div>`;
@@ -625,9 +655,10 @@
         <div class="kopregel"><span class="wie">${esc(ik)}</span><span class="teller">${Object.keys(goedSet).length} van ${n} goed</span></div>
         <div class="somnr">${esc(toets.label || "Som")} ${somNu + 1}</div>
         ${v.tekst ? `<p class="somtekst">${somTekst(v.tekst)}</p>` : ""}
+        ${v.plaatje ? somPlaatje(v.plaatje) : ""}
         ${v.tabel ? `<table class="vtabel">${v.tabel.map((rij) => `<tr>${rij.map((c, k) => k > 0 && (c === "" || c == null) ? `<td class="leeg"><span></span></td>` : `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</table>` : ""}
         ${v.tip || v.tekening ? `<div class="hulp">${v.tip ? `<p class="tip">💡 ${somTekst(v.tip)}</p>` : ""}${v.tekening ? `<button class="knop licht" id="toonplaatje" aria-expanded="false">Laat het plaatje zien</button><div id="plaatje" hidden>${tekening(v.tekening)}</div>` : ""}</div>` : ""}
-        <p class="somuitleg">${v.soort === "keuze" ? "Tik op het goede antwoord." : v.soort === "breuk" ? "Vul de breuk in." : v.soort === "zin" ? "Schrijf het werkwoord in de goede vorm op de lijn." : "Vul je antwoord in."}</p>
+        <p class="somuitleg">${v.soort === "keuze" ? "Tik op het goede antwoord." : v.soort === "breuk" ? "Vul de breuk in." : v.soort === "gemengd" ? "Vul je antwoord in: het hele getal links, de breuk rechts. Maak de breuk zo eenvoudig mogelijk." : v.soort === "zin" ? "Schrijf het werkwoord in de goede vorm op de lijn." : "Vul je antwoord in."}</p>
         ${veld}
         <div class="terugmelding${pogingen ? " fout" : ""}" id="terugmelding">${pogingen ? "Nog niet goed. Probeer het nog een keer." : ""}</div>
         <div class="somknoppen">
@@ -660,7 +691,12 @@
       let bezig = false;
       $("controleer").onclick = async () => {
         if (bezig) return;
-        const ant = v.soort === "keuze" ? somKeuze : v.soort === "breuk" ? `${$("teller").value.trim()}/${$("noemer").value.trim()}` : $("antw").value.trim();
+        if (v.soort === "gemengd") {
+          const h = $("heel").value.trim(), t = $("teller").value.trim(), nm = $("noemer").value.trim();
+          if (!h && !t && !nm) return;
+          if (!!t !== !!nm) { $("terugmelding").className = "terugmelding fout"; $("terugmelding").textContent = "Vul bij de breuk de teller én de noemer in."; return; }
+        }
+        const ant = v.soort === "gemengd" ? [$("heel").value.trim(), $("teller").value.trim() ? `${$("teller").value.trim()}/${$("noemer").value.trim()}` : ""].filter(Boolean).join(" ") : v.soort === "keuze" ? somKeuze : v.soort === "breuk" ? `${$("teller").value.trim()}/${$("noemer").value.trim()}` : $("antw").value.trim();
         if (!ant || ant === "/" || (v.soort === "breuk" && (!$("teller").value.trim() || !$("noemer").value.trim()))) return;
         bezig = true;
         const i = somNu;
@@ -678,7 +714,10 @@
           const lijst = fouten["v" + i] = [...(fouten["v" + i] || []), ant];
           Live.schrijf(huidig, `leerlingen/${ik}/fouten/v${i}`, lijst).catch(() => {});
           el.querySelectorAll(".typ").forEach((x) => { x.value = ""; x.classList.add("fout"); });
-          $("terugmelding").className = "terugmelding fout"; $("terugmelding").textContent = "Nog niet goed. Probeer het nog een keer.";
+          $("terugmelding").className = "terugmelding fout";
+          $("terugmelding").textContent = v.soort === "gemengd" && gemengdKlopt(ant, ontcijfer(v.a)[0]) === "bijna"
+            ? "Bijna! Maak je antwoord zo eenvoudig mogelijk. Haal de hele eruit en vereenvoudig de breuk."
+            : "Nog niet goed. Probeer het nog een keer.";
           if (eerste) eerste.focus();
           bezig = false;
         }

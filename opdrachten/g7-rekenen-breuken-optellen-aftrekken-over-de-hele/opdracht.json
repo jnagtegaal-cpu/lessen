@@ -1,0 +1,128 @@
+{
+  "id": "g7-rekenen-breuken-optellen-aftrekken-over-de-hele",
+  "titel": "Breuken optellen en aftrekken over de hele heen",
+  "vak": "Rekenen",
+  "groep": "7",
+  "soort": "sommen",
+  "gemaakt": "2026-12-15",
+  "opdracht": "Reken de som uit. Schrijf je antwoord zo eenvoudig mogelijk.",
+  "letOp": "Bij deze sommen ga je over de hele heen. Voorbeeld: 3 {1/5} − 1 {3/5}. Je kunt {3/5} niet van {1/5} afhalen, dus je wisselt 1 hele in voor {5/5}: 3 {1/5} = 2 {6/5}. Dan is 2 {6/5} − 1 {3/5} = 1 {3/5}. Bij optellen kan het andersom: krijg je meer stukjes dan er in een hele passen, maak er dan een hele van. Maak je antwoord altijd zo eenvoudig mogelijk, dus {4/8} wordt {1/2}. Bij de eerste 5 sommen staat een plaatje. Je mag een som overslaan en er later naar terug.",
+  "blad": false,
+  "vragen": [
+    {
+      "soort": "gemengd",
+      "tekst": "3 {1/5} − 1 {3/5} =",
+      "a": "XSI1LzMgMSJb",
+      "plaatje": {
+        "a": {
+          "heel": 3,
+          "teller": 1,
+          "noemer": 5
+        },
+        "teken": "−",
+        "b": {
+          "heel": 1,
+          "teller": 3,
+          "noemer": 5
+        }
+      }
+    },
+    {
+      "soort": "gemengd",
+      "tekst": "2 {5/8} + 1 {7/8} =",
+      "a": "XSIyLzEgNCJb",
+      "plaatje": {
+        "a": {
+          "heel": 2,
+          "teller": 5,
+          "noemer": 8
+        },
+        "teken": "+",
+        "b": {
+          "heel": 1,
+          "teller": 7,
+          "noemer": 8
+        }
+      }
+    },
+    {
+      "soort": "gemengd",
+      "tekst": "4 {1/6} − 2 {5/6} =",
+      "a": "XSIzLzEgMSJb",
+      "plaatje": {
+        "a": {
+          "heel": 4,
+          "teller": 1,
+          "noemer": 6
+        },
+        "teken": "−",
+        "b": {
+          "heel": 2,
+          "teller": 5,
+          "noemer": 6
+        }
+      }
+    },
+    {
+      "soort": "gemengd",
+      "tekst": "1 {7/10} + 1 {9/10} =",
+      "a": "XSI1LzMgMyJb",
+      "plaatje": {
+        "a": {
+          "heel": 1,
+          "teller": 7,
+          "noemer": 10
+        },
+        "teken": "+",
+        "b": {
+          "heel": 1,
+          "teller": 9,
+          "noemer": 10
+        }
+      }
+    },
+    {
+      "soort": "gemengd",
+      "tekst": "5 {1/4} − 2 {3/4} =",
+      "a": "XSIyLzEgMiJb",
+      "plaatje": {
+        "a": {
+          "heel": 5,
+          "teller": 1,
+          "noemer": 4
+        },
+        "teken": "−",
+        "b": {
+          "heel": 2,
+          "teller": 3,
+          "noemer": 4
+        }
+      }
+    },
+    {
+      "soort": "gemengd",
+      "tekst": "3 {2/9} − 1 {5/9} =",
+      "a": "XSIzLzIgMSJb"
+    },
+    {
+      "soort": "gemengd",
+      "tekst": "2 {7/12} + 3 {11/12} =",
+      "a": "XSIyLzEgNiJb"
+    },
+    {
+      "soort": "gemengd",
+      "tekst": "6 {1/8} − 3 {7/8} =",
+      "a": "XSI0LzEgMiJb"
+    },
+    {
+      "soort": "gemengd",
+      "tekst": "4 {5/6} + 2 {5/6} =",
+      "a": "XSIzLzIgNyJb"
+    },
+    {
+      "soort": "gemengd",
+      "tekst": "7 {3/10} − 4 {9/10} =",
+      "a": "XSI1LzIgMiJb"
+    }
+  ]
+}

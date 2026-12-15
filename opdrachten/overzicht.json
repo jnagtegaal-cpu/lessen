@@ -134,6 +134,15 @@
       "vragen": 20,
       "vak": "Rekenen",
       "soort": "sommen"
+    },
+    {
+      "id": "g7-rekenen-breuken-optellen-aftrekken-over-de-hele",
+      "titel": "Breuken optellen en aftrekken over de hele heen",
+      "groep": "7",
+      "gemaakt": "2026-12-15",
+      "vragen": 10,
+      "vak": "Rekenen",
+      "soort": "sommen"
     }
   ]
 }
