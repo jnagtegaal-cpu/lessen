@@ -503,7 +503,7 @@
     },
     {
       "id": "g7-8-spelling-dictee",
-      "titel": "Dictee: groep 8 werkwoorden die in de tegenwoordige tijd hetzelfde klinken als het voltooid deelwoord, groep 7 woorden met th en ch als sj",
+      "titel": "Dictee: groep 8 afkortingen en werkwoorden die hetzelfde klinken als het voltooid deelwoord, groep 7 namen met een hoofdletter en woorden met th",
       "groep": "7-8",
       "vak": "Spelling",
       "onderwerp": "Dictee",
@@ -511,13 +511,15 @@
       "trefwoorden": [
         "dictee",
         "spelling",
+        "afkortingen",
         "werkwoordspelling",
         "tegenwoordige tijd",
         "voltooid deelwoord",
-        "th",
-        "ch als sj"
+        "hoofdletters",
+        "namen",
+        "th"
       ],
-      "gemaakt": "2026-12-14",
+      "gemaakt": "2026-12-17",
       "pdfs": false
     },
     {

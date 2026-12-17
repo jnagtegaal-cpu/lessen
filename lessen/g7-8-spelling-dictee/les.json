@@ -1,6 +1,6 @@
 {
   "id": "g7-8-spelling-dictee",
-  "titel": "Dictee: groep 8 werkwoorden die in de tegenwoordige tijd hetzelfde klinken als het voltooid deelwoord, groep 7 woorden met th en ch als sj",
+  "titel": "Dictee: groep 8 afkortingen en werkwoorden die hetzelfde klinken als het voltooid deelwoord, groep 7 namen met een hoofdletter en woorden met th",
   "groep": "7-8",
   "vak": "Spelling",
   "onderwerp": "Dictee",
@@ -8,19 +8,20 @@
   "trefwoorden": [
     "dictee",
     "spelling",
+    "afkortingen",
     "werkwoordspelling",
     "tegenwoordige tijd",
     "voltooid deelwoord",
-    "th",
-    "ch als sj"
+    "hoofdletters",
+    "namen",
+    "th"
   ],
-  "gemaakt": "2026-12-14",
+  "gemaakt": "2026-12-17",
   "pdfs": false,
   "schermen": [
     {
       "fase": "Dictee groep 8",
       "achtergrond": "leeg",
-      "notitie": "Groep 8. Werkwoorden die in de tegenwoordige tijd hetzelfde klinken als het voltooid deelwoord. Dicteer het onderwerp en het hulpwerkwoord erbij (bijvoorbeeld \"hij heeft beloofd\"), anders weten ze niet welke vorm je bedoelt. Drie voltooid deelwoorden en twee tegenwoordige tijd. In de zin: vertelt (tegenwoordige tijd) en bewaard (voltooid deelwoord). Uit deze categorie staan geen toetswoorden in de lijst; je koos bewust vijf woorden over dit onderwerp.",
       "blokken": [
         {
           "type": "kop",
@@ -32,11 +33,11 @@
           "stapsgewijs": true,
           "stijl": "font-size:48px;font-weight:700",
           "items": [
-            "hij heeft beloofd",
-            "jij verdient",
-            "het is gebeurd",
-            "hij beantwoordt",
-            "jij hebt versierd"
+            "ong.",
+            "blz.",
+            "info",
+            "hij herinnert",
+            "zij beschildert"
           ]
         },
         {
@@ -47,14 +48,14 @@
           "type": "tekst",
           "verborgen": true,
           "stijl": "font-size:48px;font-weight:700;line-height:1.3",
-          "tekst": "Opa vertelt dat hij de oude brief heeft bewaard."
+          "tekst": "Opa ontmoet a.s. zondag de man die zijn fiets herstelt."
         }
-      ]
+      ],
+      "notitie": "Zeg de afkortingen voluit: ongeveer, bladzijde, informatie. In de zin zeg je \"aanstaande\". Toetswoorden: ong., blz., info."
     },
     {
       "fase": "Dictee groep 7",
       "achtergrond": "leeg",
-      "notitie": "Groep 7. Tik elk woord en daarna de zin aan om ze te laten zien. Woorden met th en met ch die klinkt als sj. Toetswoorden (blok 4): thermometer, methode.",
       "blokken": [
         {
           "type": "kop",
@@ -66,11 +67,11 @@
           "stapsgewijs": true,
           "stijl": "font-size:48px;font-weight:700",
           "items": [
-            "thermometer",
-            "capuchon",
-            "methode",
-            "orthodontist",
-            "chagrijnig"
+            "theorie",
+            "apotheek",
+            "De Vries",
+            "Kees van den Heuvel",
+            "meneer Van den Heuvel"
           ]
         },
         {
@@ -81,9 +82,10 @@
           "type": "tekst",
           "verborgen": true,
           "stijl": "font-size:48px;font-weight:700;line-height:1.3",
-          "tekst": "De chirurg zet de thermostaat in de bibliotheek hoger."
+          "tekst": "Joost Kempen drinkt thee bij mevrouw De Laat in Athene."
         }
-      ]
+      ],
+      "notitie": "Let op: Kees van den Heuvel (voornaam ervoor, dus kleine v), meneer Van den Heuvel (geen voornaam, dus hoofdletter V). Toetswoorden: theorie, De Vries, Joost Kempen."
     }
   ]
 }
