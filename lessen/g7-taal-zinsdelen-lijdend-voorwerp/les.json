@@ -16,7 +16,7 @@
     "incheck",
     "ruimte"
   ],
-  "gemaakt": "2026-12-07",
+  "gemaakt": "2027-01-04",
   "voorbereiding": {
     "faseKop": "Onderdeel",
     "verloop": [
@@ -26,7 +26,7 @@
       },
       {
         "fase": "Voordoen en samen",
-        "wat": "Eén voorbeeldzin, alle drie de stappen voordoen op schrijfpapier met hulplijnen (stap 1 en 2 vlot, de nadruk op stap 3: het lijdend voorwerp). Daarna samen drie zinnen."
+        "wat": "Twee voorbeeldzinnen voordoen op schrijfpapier met hulplijnen, alle drie de stappen (stap 1 en 2 vlot, de nadruk op stap 3: het lijdend voorwerp). In de tweede zin staat het lijdend voorwerp vooraan. Daarna samen drie zinnen, met drie extra zinnen voor als het nodig is."
       },
       {
         "fase": "Stap 3: jullie",
@@ -35,6 +35,10 @@
       {
         "fase": "Stap 3: jij",
         "wat": "Drie zinnen, alleen op het wisbordje."
+      },
+      {
+        "fase": "Extra oefenen",
+        "wat": "Vier extra zinnen op het wisbordje, voor als het nodig is."
       },
       {
         "fase": "Afsluiting",
@@ -170,7 +174,45 @@
       ]
     },
     {
-      "fase": "Samen oefenen: stap 1, 2 en 3",
+      "fase": "Voordoen: lijdend voorwerp vooraan",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "notitie": "Doe het hardop voor. Let op: het lijdend voorwerp staat vooraan, dus het eerste zinsdeel is niet altijd het onderwerp.\nStap 1: persoonsvorm = heeft, rest = gemaakt.\nStap 2: Wie/wat heeft gemaakt? Onderwerp = mijn tante.\nStap 3: Wie/wat heeft mijn tante gemaakt? Lijdend voorwerp = die prachtige foto van Saturnus.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Voorbeeld"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:40px;font-weight:700;line-height:1.35;background:#fff8e1;border:3px solid #f2b53a;border-radius:14px;padding:14px 22px\">Die prachtige foto van Saturnus heeft mijn tante gemaakt.</div>"
+              },
+              {
+                "type": "html",
+                "html": "<div class=\"onthul\" style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:30px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">1</span><span>Zoek de <b style=\"color:#1f3fae\">persoonsvorm</b> en de <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>.</span></div></div><div class=\"onthul\" style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:30px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">2</span><span>Zoek het <b style=\"color:#d6453d\">onderwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div><div class=\"onthul\" style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:30px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">3</span><span>Zoek het <b style=\"color:#2f9e63\">lijdend voorwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#d6453d\">onderwerp</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div>",
+                "stijl": "margin-top:22px"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"height:780px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),url(&quot;data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2710%27 height=%2796%27%3E%3Crect x=%270%27 y=%2739%27 width=%2710%27 height=%2718%27 fill=%27%23eef5fc%27/%3E%3Cline x1=%270%27 x2=%2710%27 y1=%2712.5%27 y2=%2712.5%27 stroke=%27%23c3d6ea%27 stroke-width=%271.5%27 stroke-dasharray=%274 3%27/%3E%3Cline x1=%270%27 x2=%2710%27 y1=%2739%27 y2=%2739%27 stroke=%27%237fa6cf%27 stroke-width=%271.5%27/%3E%3Cline x1=%270%27 x2=%2710%27 y1=%2757%27 y2=%2757%27 stroke=%27%233f74b0%27 stroke-width=%272.5%27/%3E%3Cline x1=%270%27 x2=%2710%27 y1=%2783.5%27 y2=%2783.5%27 stroke=%27%23c3d6ea%27 stroke-width=%271.5%27 stroke-dasharray=%274 3%27/%3E%3C/svg%3E&quot;);background-size:100% 100%,10px 96px;background-repeat:no-repeat,repeat;background-position:0 0,0 8px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Samen oefenen: stap 1, 2 en 3 (1)",
       "achtergrond": "leeg",
       "ruim": true,
       "notitie": "Tik de zinnen één voor één aan en doe alle drie de stappen.\n1: pv repareert · onderwerp de astronaut · lijdend voorwerp het zonnepaneel.\n2: pv heeft · rest gekocht · onderwerp mijn opa · lijdend voorwerp een nieuwe telescoop.\n3: pv zagen · onderwerp wij · lijdend voorwerp een vallende ster.",
@@ -202,6 +244,58 @@
               {
                 "type": "html",
                 "html": "<div style=\"font-size:30px;font-weight:700;line-height:1.35;background:#fff8e1;border:3px solid #f2b53a;border-radius:14px;padding:14px 22px\">Vannacht zagen wij een vallende ster.</div>",
+                "verborgen": true,
+                "stijl": "margin-bottom:16px"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:20px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">1</span><span>Zoek de <b style=\"color:#1f3fae\">persoonsvorm</b> en de <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>.</span></div></div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:20px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">2</span><span>Zoek het <b style=\"color:#d6453d\">onderwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:20px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">3</span><span>Zoek het <b style=\"color:#2f9e63\">lijdend voorwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#d6453d\">onderwerp</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div>",
+                "stijl": "margin-top:4px"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"height:780px;border:2px solid #b9d3c3;border-radius:12px;background-color:#fff;background-image:linear-gradient(90deg,transparent 86px,#d6453d 86px,#d6453d 89px,transparent 89px),url(&quot;data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2710%27 height=%2796%27%3E%3Crect x=%270%27 y=%2739%27 width=%2710%27 height=%2718%27 fill=%27%23eef5fc%27/%3E%3Cline x1=%270%27 x2=%2710%27 y1=%2712.5%27 y2=%2712.5%27 stroke=%27%23c3d6ea%27 stroke-width=%271.5%27 stroke-dasharray=%274 3%27/%3E%3Cline x1=%270%27 x2=%2710%27 y1=%2739%27 y2=%2739%27 stroke=%27%237fa6cf%27 stroke-width=%271.5%27/%3E%3Cline x1=%270%27 x2=%2710%27 y1=%2757%27 y2=%2757%27 stroke=%27%233f74b0%27 stroke-width=%272.5%27/%3E%3Cline x1=%270%27 x2=%2710%27 y1=%2783.5%27 y2=%2783.5%27 stroke=%27%23c3d6ea%27 stroke-width=%271.5%27 stroke-dasharray=%274 3%27/%3E%3C/svg%3E&quot;);background-size:100% 100%,10px 96px;background-repeat:no-repeat,repeat;background-position:0 0,0 8px\"></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Samen oefenen: stap 1, 2 en 3 (2)",
+      "achtergrond": "leeg",
+      "ruim": true,
+      "notitie": "Extra zinnen: gebruik ze als het nodig is, sla ze anders over. Tik ze één voor één aan.\n1: pv bestudeert · onderwerp de onderzoekster · lijdend voorwerp een oude maansteen.\n2: pv gaat · rest bezoeken · onderwerp onze klas · lijdend voorwerp het planetarium.\n3: pv heeft · rest gelezen · onderwerp mijn broer · lijdend voorwerp dat boek over planeten (staat vooraan!).",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "5fr",
+            "6fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Doe mee: stap 1, 2 en 3"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:30px;font-weight:700;line-height:1.35;background:#fff8e1;border:3px solid #f2b53a;border-radius:14px;padding:14px 22px\">De onderzoekster bestudeert een oude maansteen.</div>",
+                "verborgen": true,
+                "stijl": "margin-bottom:16px"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:30px;font-weight:700;line-height:1.35;background:#fff8e1;border:3px solid #f2b53a;border-radius:14px;padding:14px 22px\">Morgen gaat onze klas het planetarium bezoeken.</div>",
+                "verborgen": true,
+                "stijl": "margin-bottom:16px"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:30px;font-weight:700;line-height:1.35;background:#fff8e1;border:3px solid #f2b53a;border-radius:14px;padding:14px 22px\">Dat boek over planeten heeft mijn broer gelezen.</div>",
                 "verborgen": true,
                 "stijl": "margin-bottom:16px"
               },
@@ -426,6 +520,170 @@
                 "type": "html",
                 "verborgen": true,
                 "html": "<div style=\"font-size:30px;line-height:1.45;background:#f3f8f5;border-left:6px solid #2f9e63;border-radius:10px;padding:10px 20px\"><div style=\"font-size:.7em;font-weight:800;color:#2f9e63;text-transform:uppercase;letter-spacing:.05em\">Antwoord</div><div><span style=\"color:#5b6b63\">onderwerp:</span> <b style=\"color:#d6453d\">mijn buurman</b></div><div><span style=\"color:#5b6b63\">lijdend voorwerp:</span> <b style=\"color:#2f9e63\">de maan</b></div></div>"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:24px;font-weight:800;color:#5b6b63;margin-bottom:10px\">STAPPENPLAN</div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">1</span><span>Zoek de <b style=\"color:#1f3fae\">persoonsvorm</b> en de <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>.</span></div></div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">2</span><span>Zoek het <b style=\"color:#d6453d\">onderwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">3</span><span>Zoek het <b style=\"color:#2f9e63\">lijdend voorwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#d6453d\">onderwerp</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Extra oefenen (1)",
+      "achtergrond": "leeg",
+      "notitie": "Iedereen schrijft op het wisbordje. Op mijn teken: bordjes omhoog. Tik daarna het antwoord aan. Extra zin: gebruik hem als het nodig is.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "3fr",
+            "2fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jij alleen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:42px;font-weight:700;line-height:1.35;background:#fff8e1;border:3px solid #f2b53a;border-radius:14px;padding:14px 22px\">De astronauten eten gedroogde soep.</div>"
+              },
+              {
+                "type": "vraag",
+                "tekst": "Schrijf op je wisbordje: het **onderwerp** en het **lijdend voorwerp**."
+              },
+              {
+                "type": "html",
+                "verborgen": true,
+                "html": "<div style=\"font-size:30px;line-height:1.45;background:#f3f8f5;border-left:6px solid #2f9e63;border-radius:10px;padding:10px 20px\"><div style=\"font-size:.7em;font-weight:800;color:#2f9e63;text-transform:uppercase;letter-spacing:.05em\">Antwoord</div><div><span style=\"color:#5b6b63\">onderwerp:</span> <b style=\"color:#d6453d\">de astronauten</b></div><div><span style=\"color:#5b6b63\">lijdend voorwerp:</span> <b style=\"color:#2f9e63\">gedroogde soep</b></div></div>"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:24px;font-weight:800;color:#5b6b63;margin-bottom:10px\">STAPPENPLAN</div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">1</span><span>Zoek de <b style=\"color:#1f3fae\">persoonsvorm</b> en de <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>.</span></div></div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">2</span><span>Zoek het <b style=\"color:#d6453d\">onderwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">3</span><span>Zoek het <b style=\"color:#2f9e63\">lijdend voorwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#d6453d\">onderwerp</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Extra oefenen (2)",
+      "achtergrond": "leeg",
+      "notitie": "Iedereen schrijft op het wisbordje. Op mijn teken: bordjes omhoog. Tik daarna het antwoord aan. Extra zin: gebruik hem als het nodig is. In het museum hoort er niet bij: je vraagt niet 'waar'.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "3fr",
+            "2fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jij alleen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:42px;font-weight:700;line-height:1.35;background:#fff8e1;border:3px solid #f2b53a;border-radius:14px;padding:14px 22px\">In het museum hebben wij een echte raket gezien.</div>"
+              },
+              {
+                "type": "vraag",
+                "tekst": "Schrijf op je wisbordje: het **onderwerp** en het **lijdend voorwerp**."
+              },
+              {
+                "type": "html",
+                "verborgen": true,
+                "html": "<div style=\"font-size:30px;line-height:1.45;background:#f3f8f5;border-left:6px solid #2f9e63;border-radius:10px;padding:10px 20px\"><div style=\"font-size:.7em;font-weight:800;color:#2f9e63;text-transform:uppercase;letter-spacing:.05em\">Antwoord</div><div><span style=\"color:#5b6b63\">onderwerp:</span> <b style=\"color:#d6453d\">wij</b></div><div><span style=\"color:#5b6b63\">lijdend voorwerp:</span> <b style=\"color:#2f9e63\">een echte raket</b></div></div>"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:24px;font-weight:800;color:#5b6b63;margin-bottom:10px\">STAPPENPLAN</div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">1</span><span>Zoek de <b style=\"color:#1f3fae\">persoonsvorm</b> en de <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>.</span></div></div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">2</span><span>Zoek het <b style=\"color:#d6453d\">onderwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">3</span><span>Zoek het <b style=\"color:#2f9e63\">lijdend voorwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#d6453d\">onderwerp</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Extra oefenen (3)",
+      "achtergrond": "leeg",
+      "notitie": "Iedereen schrijft op het wisbordje. Op mijn teken: bordjes omhoog. Tik daarna het antwoord aan. Extra zin: gebruik hem als het nodig is. Volgende week hoort er niet bij: je vraagt niet 'wanneer'.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "3fr",
+            "2fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jij alleen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:42px;font-weight:700;line-height:1.35;background:#fff8e1;border:3px solid #f2b53a;border-radius:14px;padding:14px 22px\">Volgende week gaat mijn nichtje een sterrenkijker lenen.</div>"
+              },
+              {
+                "type": "vraag",
+                "tekst": "Schrijf op je wisbordje: het **onderwerp** en het **lijdend voorwerp**."
+              },
+              {
+                "type": "html",
+                "verborgen": true,
+                "html": "<div style=\"font-size:30px;line-height:1.45;background:#f3f8f5;border-left:6px solid #2f9e63;border-radius:10px;padding:10px 20px\"><div style=\"font-size:.7em;font-weight:800;color:#2f9e63;text-transform:uppercase;letter-spacing:.05em\">Antwoord</div><div><span style=\"color:#5b6b63\">onderwerp:</span> <b style=\"color:#d6453d\">mijn nichtje</b></div><div><span style=\"color:#5b6b63\">lijdend voorwerp:</span> <b style=\"color:#2f9e63\">een sterrenkijker</b></div></div>"
+              }
+            ],
+            [
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:24px;font-weight:800;color:#5b6b63;margin-bottom:10px\">STAPPENPLAN</div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">1</span><span>Zoek de <b style=\"color:#1f3fae\">persoonsvorm</b> en de <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>.</span></div></div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">2</span><span>Zoek het <b style=\"color:#d6453d\">onderwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div><div style=\"display:block;margin-bottom:14px\"><div style=\"display:flex;gap:16px;align-items:flex-start;background:#f3f8f5;border-radius:14px;padding:12px 18px;font-size:22px;line-height:1.3\"><span style=\"flex:none;width:52px;height:52px;border-radius:50%;background:#1d2b24;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center\">3</span><span>Zoek het <b style=\"color:#2f9e63\">lijdend voorwerp</b>.<br><span style='font-size:.8em'>Wie/wat + <b style=\"color:#1f3fae\">persoonsvorm</b> + <b style=\"color:#d6453d\">onderwerp</b> + <b style=\"color:#1f3fae\">rest van het werkwoordelijk gezegde</b>?</span></span></div></div>"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "Extra oefenen (4)",
+      "achtergrond": "leeg",
+      "notitie": "Iedereen schrijft op het wisbordje. Op mijn teken: bordjes omhoog. Tik daarna het antwoord aan. Extra zin: gebruik hem als het nodig is. Let op: het lijdend voorwerp staat vooraan.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "verhouding": [
+            "3fr",
+            "2fr"
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "subkop",
+                "tekst": "Jij alleen"
+              },
+              {
+                "type": "html",
+                "html": "<div style=\"font-size:42px;font-weight:700;line-height:1.35;background:#fff8e1;border:3px solid #f2b53a;border-radius:14px;padding:14px 22px\">Die zware ruimtepakken dragen de astronauten buiten.</div>"
+              },
+              {
+                "type": "vraag",
+                "tekst": "Schrijf op je wisbordje: het **onderwerp** en het **lijdend voorwerp**."
+              },
+              {
+                "type": "html",
+                "verborgen": true,
+                "html": "<div style=\"font-size:30px;line-height:1.45;background:#f3f8f5;border-left:6px solid #2f9e63;border-radius:10px;padding:10px 20px\"><div style=\"font-size:.7em;font-weight:800;color:#2f9e63;text-transform:uppercase;letter-spacing:.05em\">Antwoord</div><div><span style=\"color:#5b6b63\">onderwerp:</span> <b style=\"color:#d6453d\">de astronauten</b></div><div><span style=\"color:#5b6b63\">lijdend voorwerp:</span> <b style=\"color:#2f9e63\">die zware ruimtepakken</b></div></div>"
               }
             ],
             [
