@@ -739,7 +739,33 @@
         "getallenlijn",
         "stappenplan"
       ],
-      "gemaakt": "2026-10-11"
+      "gemaakt": "2027-01-04"
+    },
+    {
+      "id": "g7-rekenen-lengtematen-omzetten",
+      "titel": "Lengtematen omzetten",
+      "groep": "7",
+      "vak": "Rekenen",
+      "onderwerp": "Lengtematen",
+      "edi": true,
+      "samenvatting": "Lengtematen omzetten van kilometer tot millimeter, met de onthoudzin 'Kan het dametje met de centimeter meten?' en drie stappen. Vooral veel oefenen.",
+      "trefwoorden": [
+        "lengtematen",
+        "lengte",
+        "metriek stelsel",
+        "omzetten",
+        "omrekenen",
+        "kilometer",
+        "hectometer",
+        "decameter",
+        "meter",
+        "decimeter",
+        "centimeter",
+        "millimeter",
+        "dametje",
+        "stappenplan"
+      ],
+      "gemaakt": "2027-01-04"
     },
     {
       "id": "g7-rekenen-passende-kubieke-maat",

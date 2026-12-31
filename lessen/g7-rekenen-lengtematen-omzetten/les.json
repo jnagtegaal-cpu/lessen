@@ -1,7 +1,7 @@
 {
-  "id": "g7-8-rekenen-lengtematen-omzetten",
+  "id": "g7-rekenen-lengtematen-omzetten",
   "titel": "Lengtematen omzetten",
-  "groep": "7-8",
+  "groep": "7",
   "vak": "Rekenen",
   "onderwerp": "Lengtematen",
   "edi": true,
@@ -22,7 +22,7 @@
     "dametje",
     "stappenplan"
   ],
-  "gemaakt": "2026-12-31",
+  "gemaakt": "2027-01-04",
   "lesdoel": "Ik kan alle lengtematen omzetten.",
   "lesdoelInHoek": true,
   "schermen": [
