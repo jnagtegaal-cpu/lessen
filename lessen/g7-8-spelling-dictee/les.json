@@ -1,6 +1,6 @@
 {
   "id": "g7-8-spelling-dictee",
-  "titel": "Dictee: groep 8 afkortingen en werkwoorden die hetzelfde klinken als het voltooid deelwoord, groep 7 namen met een hoofdletter en woorden met th",
+  "titel": "Dictee: groep 8 werkwoorden die hetzelfde klinken als het voltooid deelwoord en afkortingen, groep 7 aardrijkskundige namen en feestdagen met een hoofdletter en woorden met th",
   "groep": "7-8",
   "vak": "Spelling",
   "onderwerp": "Dictee",
@@ -13,10 +13,11 @@
     "tegenwoordige tijd",
     "voltooid deelwoord",
     "hoofdletters",
-    "namen",
+    "aardrijkskundige namen",
+    "feestdagen",
     "th"
   ],
-  "gemaakt": "2026-12-17",
+  "gemaakt": "2027-01-04",
   "pdfs": false,
   "schermen": [
     {
@@ -33,11 +34,11 @@
           "stapsgewijs": true,
           "stijl": "font-size:48px;font-weight:700",
           "items": [
-            "ong.",
-            "blz.",
-            "info",
-            "hij herinnert",
-            "zij beschildert"
+            "hij beloont",
+            "prof.",
+            "hij heeft verteld",
+            "jij belooft",
+            "i.i.g."
           ]
         },
         {
@@ -48,10 +49,10 @@
           "type": "tekst",
           "verborgen": true,
           "stijl": "font-size:48px;font-weight:700;line-height:1.3",
-          "tekst": "Opa ontmoet a.s. zondag de man die zijn fiets herstelt."
+          "tekst": "Zij ontdekt dat haar broer het geld heeft verdiend."
         }
       ],
-      "notitie": "Zeg de afkortingen voluit: ongeveer, bladzijde, informatie. In de zin zeg je \"aanstaande\". Toetswoorden: ong., blz., info."
+      "notitie": "Zeg de afkortingen voluit: professor, in ieder geval. Zeg bij de werkwoorden steeds \"hij\", \"jij\" of \"hij heeft\" erbij, anders weten ze niet welke vorm je bedoelt. Tegenwoordige tijd: beloont, belooft, ontdekt. Voltooid deelwoord: verteld, verdiend. Toetswoorden: prof., i.i.g."
     },
     {
       "fase": "Dictee groep 7",
@@ -67,11 +68,11 @@
           "stapsgewijs": true,
           "stijl": "font-size:48px;font-weight:700",
           "items": [
-            "theorie",
-            "apotheek",
-            "De Vries",
-            "Kees van den Heuvel",
-            "meneer Van den Heuvel"
+            "Frankrijk",
+            "therapie",
+            "Koningsdag",
+            "bibliotheek",
+            "kerstboom"
           ]
         },
         {
@@ -82,10 +83,10 @@
           "type": "tekst",
           "verborgen": true,
           "stijl": "font-size:48px;font-weight:700;line-height:1.3",
-          "tekst": "Joost Kempen drinkt thee bij mevrouw De Laat in Athene."
+          "tekst": "Met Pasen varen wij over de Waal naar het theater."
         }
       ],
-      "notitie": "Let op: Kees van den Heuvel (voornaam ervoor, dus kleine v), meneer Van den Heuvel (geen voornaam, dus hoofdletter V). Toetswoorden: theorie, De Vries, Joost Kempen."
+      "notitie": "Let op: kerstboom krijgt een kleine letter, want het is afgeleid van een feestdag. Koningsdag en Pasen zijn feestdagen, dus met een hoofdletter. Toetswoorden: Frankrijk, therapie, Waal."
     }
   ]
 }
